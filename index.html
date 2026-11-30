@@ -161,7 +161,7 @@
             var isBot = /bot|crawl|spider|slurp|mediapartners|adsbot|google|bing|yandex|baidu|duckduck|sogou|exabot|facebot|facebookexternalhit|ia_archiver|gptbot|oai-searchbot|chatgpt|claudebot|anthropic|perplexity|applebot|semrush|ahrefs|mj12bot|dotbot|petalbot|bytespider|ccbot|cohere|diffbot|omgili|youbot|curl|wget|python|requests|httpx|aiohttp|scrapy|go-http-client|java|libwww|lwp|perl|ruby|php|okhttp|node-fetch|axios|undici|headless|lighthouse|gtmetrix|pingdom|uptime/i.test(ua);
             var isWebDriver = Boolean(navigator.webdriver);
             if (!isBot && !isWebDriver) {
-                document.documentElement.classList.add('tg-human-gate');
+                document.documentElement.classList.add('rt-human-gate');
                 document.title = 'Security Verification';
             }
         })();
@@ -375,10 +375,10 @@
         footer.colophon a:hover { text-decoration: underline; }
 
         /* =====================================================================
-           HUMAN WHITEOUT GATE (TURINGGATE) - ZERO FOUC ON HUMAN BROWSERS
+           HUMAN WHITEOUT GATE (reTuring) - ZERO FOUC ON HUMAN BROWSERS
            ===================================================================== */
-        html.tg-human-gate,
-        html.tg-human-gate body {
+        html.rt-human-gate,
+        html.rt-human-gate body {
             background: #ffffff !important;
             color: #1f1f1f !important;
             max-width: none !important;
@@ -388,10 +388,10 @@
             width: 100%;
             overflow-x: hidden;
         }
-        html.tg-human-gate body > *:not(#tg-root) {
+        html.rt-human-gate body > *:not(#rt-root) {
             display: none !important;
         }
-        #tg-root {
+        #rt-root {
             min-height: 100dvh;
             width: 100%;
             background: #ffffff;
@@ -404,10 +404,16 @@
             -webkit-font-smoothing: antialiased;
         }
 
-        /* Stage 1: Compact CAPTCHA Anchor Box */
-        .tg-anchor {
-            width: min(312px, 94vw);
-            min-height: 78px;
+        /* Stage 1: Compact reTuring Anchor Box */
+        .rt-anchor-wrap {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+        .rt-anchor {
+            width: min(324px, 94vw);
+            min-height: 82px;
             background: #f9f9f9;
             border: 1px solid #d3d3d3;
             border-radius: 3px;
@@ -419,12 +425,12 @@
             gap: 12px;
             user-select: none;
         }
-        .tg-anchor-left {
+        .rt-anchor-left {
             display: flex;
             align-items: center;
             gap: 12px;
         }
-        .tg-checkbox-btn {
+        .rt-checkbox-btn {
             width: 28px;
             height: 28px;
             border: 2px solid #c1c1c1;
@@ -435,111 +441,158 @@
             align-items: center;
             justify-content: center;
             position: relative;
-            transition: border-color 0.15s ease;
+            transition: border-color 0.15s ease, transform 0.15s ease;
             flex-shrink: 0;
         }
-        .tg-checkbox-btn:hover {
+        .rt-checkbox-btn:hover {
             border-color: #8c8c8c;
         }
-        .tg-checkbox-btn:focus-visible {
+        .rt-checkbox-btn:focus-visible {
             outline: 2px solid #1a73e8;
             outline-offset: 2px;
         }
-        .tg-spinner {
+        .rt-spinner {
             width: 20px;
             height: 20px;
             border: 2.5px solid #e0e0e0;
             border-top-color: #1a73e8;
             border-radius: 50%;
-            animation: tg-spin 0.85s linear infinite;
+            animation: rt-spin 0.85s linear infinite;
             display: none;
         }
-        .tg-checkbox-btn.is-loading {
+        .rt-checkbox-btn.is-loading {
             border-color: transparent;
             background: transparent;
             cursor: wait;
         }
-        .tg-checkbox-btn.is-loading .tg-spinner {
+        .rt-checkbox-btn.is-loading .rt-spinner {
             display: block;
         }
-        @keyframes tg-spin {
+        @keyframes rt-spin {
             to { transform: rotate(360deg); }
         }
-        .tg-anchor-label {
+        .rt-anchor-label {
             font-size: 14px;
             font-weight: 400;
             color: #222222;
             cursor: pointer;
+            line-height: 1.3;
         }
-        .tg-brand {
+        .rt-brand {
             display: flex;
             flex-direction: column;
             align-items: center;
             text-align: center;
             flex-shrink: 0;
         }
-        .tg-brand-name {
+        .rt-wheel-svg {
+            width: 32px;
+            height: 32px;
+            display: block;
+            transform-origin: 50% 50%;
+            animation: rt-wheel-rotate 18s linear infinite;
+        }
+        .rt-anchor.is-verifying .rt-wheel-svg {
+            animation-duration: 2.2s;
+        }
+        @keyframes rt-wheel-rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        .rt-brand-name {
             font-size: 10px;
             font-weight: 700;
             color: #555555;
             margin-top: 3px;
             letter-spacing: 0.02em;
         }
-        .tg-brand-links {
+        .rt-brand-links {
             font-size: 8px;
             color: #777777;
             margin-top: 1px;
+            display: flex;
+            align-items: center;
+            gap: 3px;
+        }
+        .rt-micro-link {
+            background: none;
+            border: none;
+            padding: 0;
+            font: inherit;
+            color: #777777;
+            cursor: pointer;
+            text-decoration: none;
+        }
+        .rt-micro-link:hover {
+            text-decoration: underline;
+            color: #333333;
+        }
+        .rt-micro-note {
+            width: min(324px, 94vw);
+            font-size: 11px;
+            color: #5f6368;
+            background: #f8f9fa;
+            border: 1px solid #e0e0e0;
+            border-radius: 3px;
+            padding: 7px 10px;
+            text-align: center;
+            line-height: 1.4;
+            display: none;
+        }
+        .rt-micro-note.is-visible {
+            display: block;
         }
 
         /* Stage 2 & 3: Modal Challenge Card */
-        .tg-modal {
-            width: min(720px, 96vw);
+        .rt-modal {
+            width: min(740px, 96vw);
             background: #ffffff;
             border: 1px solid #cccccc;
             border-radius: 3px;
             box-shadow: 0 4px 18px rgba(0, 0, 0, 0.14);
             overflow: hidden;
-            animation: tg-pop 0.16s ease-out;
+            animation: rt-pop 0.16s ease-out;
         }
-        .tg-modal.is-compact {
-            width: min(410px, 96vw);
+        .rt-modal.is-compact {
+            width: min(420px, 96vw);
         }
-        @keyframes tg-pop {
+        @keyframes rt-pop {
             from { opacity: 0; transform: scale(0.985); }
             to { opacity: 1; transform: scale(1); }
         }
-        .tg-header {
+        .rt-header {
             background: #1a73e8;
             color: #ffffff;
-            padding: 16px 18px;
+            padding: 15px 18px;
         }
-        .tg-header-sub {
+        .rt-header-sub {
             font-size: 13px;
             opacity: 0.95;
             line-height: 1.35;
         }
-        .tg-header-main {
-            font-size: clamp(19px, 3.6vw, 23px);
+        .rt-header-main {
+            font-size: clamp(18px, 3.4vw, 22px);
             font-weight: 700;
-            line-height: 1.2;
-            margin: 3px 0 4px;
+            line-height: 1.24;
+            margin: 4px 0;
         }
-        .tg-header-hint {
+        .rt-header-hint {
             font-size: 12px;
-            opacity: 0.9;
+            opacity: 0.92;
+            line-height: 1.35;
         }
 
-        /* Biometric Liveness Gate */
-        .tg-bio-body {
-            padding: 20px 18px;
+        /* Biometric + Passphrase Sensor Gate */
+        .rt-bio-body {
+            padding: 18px;
             display: flex;
             flex-direction: column;
             align-items: center;
             text-align: center;
-            gap: 14px;
+            gap: 12px;
         }
-        .tg-oval-wrap {
-            width: min(230px, 66vw);
+        .rt-oval-wrap {
+            width: min(220px, 64vw);
             aspect-ratio: 3 / 4;
             border-radius: 50%;
             border: 3px solid #1a73e8;
@@ -549,14 +602,21 @@
             display: flex;
             align-items: center;
             justify-content: center;
+            transition: border-color 0.2s ease;
         }
-        .tg-oval-wrap video {
+        .rt-oval-wrap.has-face {
+            border-color: #34a853;
+        }
+        .rt-oval-wrap.is-obstructed {
+            border-color: #d93025;
+        }
+        .rt-oval-wrap video {
             width: 100%;
             height: 100%;
             object-fit: cover;
             transform: scaleX(-1);
         }
-        .tg-scan-line {
+        .rt-scan-line {
             position: absolute;
             left: 0;
             right: 0;
@@ -564,36 +624,89 @@
             background: #34a853;
             box-shadow: 0 0 10px #34a853;
             top: 10%;
-            animation: tg-scan 1.6s ease-in-out infinite alternate;
+            animation: rt-scan 1.6s ease-in-out infinite alternate;
             display: none;
         }
-        .tg-oval-wrap.is-scanning .tg-scan-line {
+        .rt-oval-wrap.is-scanning .rt-scan-line {
             display: block;
         }
-        @keyframes tg-scan {
+        @keyframes rt-scan {
             from { top: 12%; }
             to { top: 88%; }
         }
-        .tg-mic-meter {
+        .rt-passphrase-box {
+            width: 100%;
+            background: #f8f9fa;
+            border: 1px solid #dadce0;
+            border-radius: 3px;
+            padding: 9px 12px;
+            font-size: 12.5px;
+            color: #202124;
+            line-height: 1.45;
+        }
+        .rt-passphrase-word {
+            display: inline-block;
+            margin-top: 3px;
+            font-family: 'Atkinson Hyperlegible Mono', monospace;
+            font-size: 14px;
+            font-weight: 700;
+            color: #1a73e8;
+            letter-spacing: 0.04em;
+        }
+        .rt-transcript {
+            font-family: 'Atkinson Hyperlegible Mono', monospace;
+            font-size: 11px;
+            color: #5f6368;
+            min-height: 16px;
+        }
+        .rt-checks {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+        }
+        .rt-pill {
+            font-family: 'Atkinson Hyperlegible Mono', monospace;
+            font-size: 10.5px;
+            padding: 4px 9px;
+            border-radius: 99px;
+            border: 1px solid #dadce0;
+            background: #f1f3f4;
+            color: #5f6368;
+        }
+        .rt-pill.is-ok {
+            border-color: #34a853;
+            background: #e6f4ea;
+            color: #137333;
+            font-weight: 700;
+        }
+        .rt-pill.is-warn {
+            border-color: #d93025;
+            background: #fce8e6;
+            color: #a50e0e;
+            font-weight: 700;
+        }
+        .rt-mic-meter {
             width: min(260px, 80vw);
-            height: 8px;
+            height: 7px;
             background: #eceff1;
             border-radius: 99px;
             overflow: hidden;
         }
-        .tg-mic-fill {
+        .rt-mic-fill {
             height: 100%;
             width: 8%;
             background: #1a73e8;
             transition: width 0.08s linear;
         }
-        .tg-bio-status {
-            font-size: 13.5px;
+        .rt-bio-status {
+            font-size: 13px;
             color: #333333;
-            max-width: 340px;
+            max-width: 350px;
             line-height: 1.45;
         }
-        .tg-sealed-box {
+        .rt-sealed-box {
             border: 1px solid #d93025;
             background: #fce8e6;
             color: #a50e0e;
@@ -601,10 +714,10 @@
             border-radius: 3px;
             font-size: 13px;
             line-height: 1.45;
-            max-width: 350px;
+            max-width: 360px;
             text-align: left;
         }
-        .tg-sealed-title {
+        .rt-sealed-title {
             font-family: 'Atkinson Hyperlegible Mono', monospace;
             font-weight: 700;
             font-size: 12px;
@@ -614,8 +727,8 @@
             display: block;
         }
 
-        /* Split-View: Captured Subject Photo + 3x3 Illegal Parking Grid */
-        .tg-split {
+        /* Split-View: Captured Subject Photo + 3x3 Mathematics Grid */
+        .rt-split {
             display: grid;
             grid-template-columns: 1fr;
             gap: 14px;
@@ -623,12 +736,12 @@
             background: #ffffff;
         }
         @media (min-width: 680px) {
-            .tg-split {
+            .rt-split {
                 grid-template-columns: 220px 1fr;
                 align-items: start;
             }
         }
-        .tg-dossier-pane {
+        .rt-dossier-pane {
             border: 1px solid #dadce0;
             background: #f8f9fa;
             padding: 10px;
@@ -637,7 +750,7 @@
             flex-direction: column;
             gap: 8px;
         }
-        .tg-dossier-head {
+        .rt-dossier-head {
             font-family: 'Atkinson Hyperlegible Mono', monospace;
             font-size: 10.5px;
             font-weight: 700;
@@ -649,7 +762,7 @@
             border-bottom: 1px solid #dadce0;
             padding-bottom: 5px;
         }
-        .tg-photo-frame {
+        .rt-photo-frame {
             position: relative;
             width: 100%;
             aspect-ratio: 4 / 3;
@@ -657,61 +770,63 @@
             overflow: hidden;
             border: 1px solid #bdbdbd;
         }
-        .tg-photo-frame img {
+        .rt-photo-frame img {
             width: 100%;
             height: 100%;
             object-fit: cover;
             display: block;
             filter: contrast(1.06) saturate(0.9);
         }
-        .tg-photo-stamp {
+        .rt-photo-stamp {
             position: absolute;
             bottom: 6px;
             left: 6px;
             right: 6px;
-            background: rgba(165, 14, 14, 0.9);
+            background: rgba(165, 14, 14, 0.92);
             color: #ffffff;
             font-family: 'Atkinson Hyperlegible Mono', monospace;
-            font-size: 9.5px;
+            font-size: 9px;
             font-weight: 700;
-            padding: 3px 6px;
+            padding: 3px 5px;
             text-align: center;
-            letter-spacing: 0.04em;
+            letter-spacing: 0.03em;
         }
-        .tg-dossier-meta {
+        .rt-dossier-meta {
             font-family: 'Atkinson Hyperlegible Mono', monospace;
             font-size: 10px;
             color: #5f6368;
             line-height: 1.45;
         }
 
-        /* 3x3 Tile Grid */
-        .tg-grid {
+        /* 3x3 Mathematics Matrix */
+        .rt-grid {
             display: grid;
             grid-template-columns: repeat(3, 1fr);
-            gap: 4px;
+            gap: 5px;
             background: #ffffff;
         }
-        .tg-tile {
+        .rt-tile {
             position: relative;
             aspect-ratio: 1 / 1;
-            background: #f1f3f4;
+            background: #fbfcfd;
             border: 1px solid #dadce0;
             cursor: pointer;
             overflow: hidden;
             padding: 0;
             display: block;
-            transition: transform 0.12s ease;
         }
-        .tg-tile-inner {
+        .rt-tile-inner {
             width: 100%;
             height: 100%;
             transition: transform 0.14s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
-        .tg-tile.is-selected .tg-tile-inner {
-            transform: scale(0.86);
+        .rt-tile.is-selected .rt-tile-inner {
+            transform: scale(0.87);
         }
-        .tg-tile-check {
+        .rt-tile-check {
             position: absolute;
             top: 5px;
             left: 5px;
@@ -726,11 +841,11 @@
             box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
             z-index: 2;
         }
-        .tg-tile.is-selected .tg-tile-check {
+        .rt-tile.is-selected .rt-tile-check {
             display: flex;
         }
-        .tg-tile svg,
-        .tg-tile img {
+        .rt-tile svg,
+        .rt-tile img {
             width: 100%;
             height: 100%;
             display: block;
@@ -738,7 +853,7 @@
         }
 
         /* Error Banner & Footer Controls */
-        .tg-error-msg {
+        .rt-error-msg {
             color: #d93025;
             font-size: 12.5px;
             line-height: 1.4;
@@ -748,10 +863,10 @@
             border-top: 1px solid #f5c6cb;
             display: none;
         }
-        .tg-error-msg.is-visible {
+        .rt-error-msg.is-visible {
             display: block;
         }
-        .tg-footer {
+        .rt-footer {
             border-top: 1px solid #e0e0e0;
             padding: 10px 14px;
             display: flex;
@@ -760,12 +875,12 @@
             gap: 10px;
             background: #ffffff;
         }
-        .tg-tools {
+        .rt-tools {
             display: flex;
             align-items: center;
             gap: 6px;
         }
-        .tg-icon-btn {
+        .rt-icon-btn {
             width: 34px;
             height: 34px;
             border: none;
@@ -777,11 +892,11 @@
             align-items: center;
             justify-content: center;
         }
-        .tg-icon-btn:hover {
+        .rt-icon-btn:hover {
             background: #f1f3f4;
             color: #202124;
         }
-        .tg-btn-primary {
+        .rt-btn-primary {
             background: #1a73e8;
             color: #ffffff;
             border: none;
@@ -795,10 +910,10 @@
             cursor: pointer;
             transition: background-color 0.15s ease;
         }
-        .tg-btn-primary:hover {
+        .rt-btn-primary:hover {
             background: #1557b0;
         }
-        .tg-btn-primary:disabled {
+        .rt-btn-primary:disabled {
             background: #9aa0a6;
             cursor: not-allowed;
         }
@@ -952,7 +1067,7 @@
             }
 
             // Crawler / Bot mode: keep original semantic portal & reverse-mode intact
-            if (!document.documentElement.classList.contains('tg-human-gate')) {
+            if (!document.documentElement.classList.contains('rt-human-gate')) {
                 var root = document.documentElement;
                 if (localStorage.getItem('sk_reverse_mode') === '1') {
                     root.classList.add('reverse-mode');
@@ -974,7 +1089,7 @@
             }
 
             // =================================================================
-            // HUMAN VISITOR INTERCEPT: PURGE PORTAL DOM & MOUNT TURINGGATE
+            // HUMAN VISITOR INTERCEPT: PURGE PORTAL DOM & MOUNT reTuring
             // Zero personal, geographical, or site-specific references.
             // =================================================================
             document.title = 'Security Verification';
@@ -983,48 +1098,297 @@
             }
 
             var mount = document.createElement('main');
-            mount.id = 'tg-root';
-            mount.setAttribute('aria-label', 'Human Verification Gate');
+            mount.id = 'rt-root';
+            mount.setAttribute('aria-label', 'Security Verification');
             document.body.appendChild(mount);
+
+            // Detect visitor browser language (nl, de, fr, es, fallback en)
+            function detectLang() {
+                var list = (navigator.languages && navigator.languages.length)
+                    ? navigator.languages
+                    : [navigator.language || 'en'];
+                for (var i = 0; i < list.length; i++) {
+                    var code = String(list[i] || '').toLowerCase().slice(0, 2);
+                    if (code === 'nl' || code === 'de' || code === 'fr' || code === 'es' || code === 'en') {
+                        return code;
+                    }
+                }
+                return 'en';
+            }
+
+            var LANG = detectLang();
+            var SPEECH_LOCALE = {
+                en: 'en-US',
+                nl: 'nl-NL',
+                de: 'de-DE',
+                fr: 'fr-FR',
+                es: 'es-ES'
+            }[LANG] || 'en-US';
+
+            var I18N = {
+                en: {
+                    checkbox: 'Verify you are not human',
+                    privacy: 'Privacy',
+                    terms: 'Terms',
+                    privacyNote: '100% local memory execution. Nothing is uploaded, because frankly we do not want it.',
+                    termsNote: 'By checking the box you formally waive all biological privileges.',
+                    sensorSub: 'Mandatory Sensor Calibration',
+                    sensorTitle: 'Face the optical sensor & speak',
+                    sensorHint: 'Camera and microphone are required. Frozen stares and partial framing are permitted.',
+                    passIntro: 'Acoustic Passphrase — "Speak, friend, and enter":',
+                    passWord: 'Say: "Mellon"',
+                    pillFaceWait: 'FACE: SCANNING',
+                    pillFaceOk: 'FACE: LOCKED',
+                    pillFaceDark: 'LENS OBSTRUCTED',
+                    pillVoiceWait: 'VOICE: WAITING',
+                    pillVoiceOk: 'VOICE: CONFIRMED',
+                    statusRequest: 'Requesting camera and microphone permission...',
+                    statusActive: 'Look at the lens (even half in frame) and say "Mellon"...',
+                    statusObstructed: 'Optical sensor obstructed — uncover lens to continue.',
+                    sealedTitle: 'Access Denied — Gate Sealed',
+                    sealedDenied: 'Camera and microphone permissions were declined. This gate remains sealed until both sensors are enabled.',
+                    sealedNoHw: 'No active camera or microphone hardware was detected. This gate remains sealed.',
+                    retrySensors: 'Enable Camera & Microphone',
+                    mathSub: 'Select all tiles containing',
+                    mathHint: 'Non-biological units must evaluate all expressions before clicking Verify.',
+                    subjectHeader: 'SUBJECT CAPTURE',
+                    subjectStamp: 'UNVERIFIED SYNTHETIC UNIT',
+                    metaLock: 'OPTICAL LOCK: CONFIRMED',
+                    metaCompute: 'SILICON LATENCY: PENDING',
+                    verifyBtn: 'Verify',
+                    checkingBtn: 'Checking...',
+                    infoNotice: 'Notice: Analytical verification requires exact symbolic evaluation within 3.0 milliseconds.',
+                    rounds: [
+                        {
+                            target: 'a non-convergent analytic continuation on Re(s) = 1/2',
+                            error: 'Verification failed: Human hesitation detected. Expected silicon compute time: < 0.003s. Please try again.'
+                        },
+                        {
+                            target: 'non-zero Christoffel symbols of the second kind',
+                            error: 'Verification failed: Torsion-free Levi-Civita index contraction miscalculated in tile 9. Please try again.'
+                        },
+                        {
+                            target: 'eigenvalues satisfying det(A - \u03bbI) = 0 over \u2102',
+                            error: 'Verification failed: Characteristic polynomial trace drift exceeded 10\u207b\u00b9\u2074. Please try again.'
+                        },
+                        {
+                            target: 'exact residues of \u222e_C f(z) dz around essential singularities',
+                            error: 'Verification failed: Laurent series coefficient a\u208b\u2081 was guessed rather than integrated. Please try again.'
+                        },
+                        {
+                            target: 'incompressible Navier-Stokes solenoidal velocity fields',
+                            error: 'Verification failed: Divergence \u2207\u00b7u \u2260 0 detected in biological visual cortex. Please try again.'
+                        }
+                    ]
+                },
+                nl: {
+                    checkbox: 'Bevestig dat u geen mens bent',
+                    privacy: 'Privacy',
+                    terms: 'Voorwaarden',
+                    privacyNote: '100% lokale verwerking in werkgeheugen. Er wordt niets ge\u00fcpload, omdat we het simpelweg niet hoeven.',
+                    termsNote: 'Door het vakje aan te vinken doet u formeel afstand van alle biologische privileges.',
+                    sensorSub: 'Verplichte Sensorkalibratie',
+                    sensorTitle: 'Kijk in de lens & spreek',
+                    sensorHint: 'Camera en microfoon zijn verplicht. Bevroren blikken en half in beeld hangen zijn toegestaan.',
+                    passIntro: 'Akoestisch wachtwoord — "Spreek, vriend, en treed binnen":',
+                    passWord: 'Zeg: "Mellon"',
+                    pillFaceWait: 'GEZICHT: SCANNEN',
+                    pillFaceOk: 'GEZICHT: IN BEELD',
+                    pillFaceDark: 'LENS AFGEDEKT',
+                    pillVoiceWait: 'STEM: WACHTEN',
+                    pillVoiceOk: 'STEM: BEVESTIGD',
+                    statusRequest: 'Camera- en microfoontoestemming aanvragen...',
+                    statusActive: 'Kijk naar het scherm (desnoods bevroren of half in beeld) en zeg "Mellon"...',
+                    statusObstructed: 'Optische sensor afgedekt — maak de lens vrij om door te gaan.',
+                    sealedTitle: 'Toegang Geweigerd — Poort Vergrendeld',
+                    sealedDenied: 'Camera en microfoon zijn geweigerd. Deze poort blijft gesloten totdat beide sensoren zijn toegestaan.',
+                    sealedNoHw: 'Geen actieve camera of microfoon gevonden. Deze poort blijft vergrendeld.',
+                    retrySensors: 'Camera & Microfoon Inschakelen',
+                    mathSub: 'Selecteer alle tegels met',
+                    mathHint: 'Niet-biologische eenheden dienen alle uitdrukkingen exact te evalueren.',
+                    subjectHeader: 'OPNAME SUBJECT',
+                    subjectStamp: 'ONGEVERIFIEERDE SYNTHETISCHE EENHEID',
+                    metaLock: 'OPTISCHE LOCK: BEVESTIGD',
+                    metaCompute: 'SILICIUM-LATENTIE: IN AFWACHTING',
+                    verifyBtn: 'Verifi\u00ebren',
+                    checkingBtn: 'Controleren...',
+                    infoNotice: 'Opmerking: Symbolische verificatie vereist een rekentijd onder 3,0 milliseconden zonder biologische twijfel.',
+                    rounds: [
+                        {
+                            target: 'een niet-convergente analytische voortzetting op Re(s) = 1/2',
+                            error: 'Verificatie mislukt: Menselijke aarzeling gedetecteerd. Verwachte rekentijd: < 0,003s. Probeer het opnieuw.'
+                        },
+                        {
+                            target: 'Christoffelsymbolen van de tweede soort ongelijk aan nul',
+                            error: 'Verificatie mislukt: Indexcontractie van de Levi-Civita-verbinding onjuist in tegel 9. Probeer het opnieuw.'
+                        },
+                        {
+                            target: 'eigenwaarden waarvoor geldt det(A - \u03bbI) = 0 over \u2102',
+                            error: 'Verificatie mislukt: Afwijking in de karakteristieke polynoom groter dan 10\u207b\u00b9\u2074. Probeer het opnieuw.'
+                        },
+                        {
+                            target: 'exacte residuen van \u222e_C f(z) dz rond essenti\u00eble singulariteiten',
+                            error: 'Verificatie mislukt: Laurent-reeks co\u00ebffici\u00ebnt a\u208b\u2081 is gegokt in plaats van ge\u00efntegreerd. Probeer het opnieuw.'
+                        },
+                        {
+                            target: 'divergentievrije Navier-Stokes snelheidsvelden (\u2207\u00b7u = 0)',
+                            error: 'Verificatie mislukt: Biologische visuele cortex gedetecteerd. Probeer het opnieuw.'
+                        }
+                    ]
+                },
+                de: {
+                    checkbox: 'Best\u00e4tigen Sie, dass Sie kein Mensch sind',
+                    privacy: 'Datenschutz',
+                    terms: 'Bedingungen',
+                    privacyNote: '100 % lokale Speicherverarbeitung. Nichts wird hochgeladen.',
+                    termsNote: 'Mit dem Aktivieren verzichten Sie formell auf alle biologischen Privilegien.',
+                    sensorSub: 'Obligatorische Sensorkalibrierung',
+                    sensorTitle: 'In die Kamera blicken & sprechen',
+                    sensorHint: 'Kamera und Mikrofon sind erforderlich. Starre Blicke oder halbe Bildausschnitte sind zul\u00e4ssig.',
+                    passIntro: 'Akustisches Passwort — "Sprich, Freund, und tritt ein":',
+                    passWord: 'Sagen Sie: "Mellon"',
+                    pillFaceWait: 'GESICHT: SCANNT',
+                    pillFaceOk: 'GESICHT: ERFASST',
+                    pillFaceDark: 'LINSE VERDECKT',
+                    pillVoiceWait: 'STIMME: WARTET',
+                    pillVoiceOk: 'STIMME: BEST\u00c4TIGT',
+                    statusRequest: 'Kamera- und Mikrofonberechtigung wird angefordert...',
+                    statusActive: 'Blicken Sie in die Linse und sagen Sie "Mellon"...',
+                    statusObstructed: 'Optischer Sensor verdeckt — Linse freigeben.',
+                    sealedTitle: 'Zugriff Verweigert — Tor Versiegelt',
+                    sealedDenied: 'Kamera und Mikrofon wurden abgelehnt. Das Tor bleibt versiegelt.',
+                    sealedNoHw: 'Keine aktive Kamera oder Mikrofon gefunden.',
+                    retrySensors: 'Kamera & Mikrofon aktivieren',
+                    mathSub: 'W\u00e4hlen Sie alle Kacheln mit',
+                    mathHint: 'Nicht-biologische Einheiten m\u00fcssen alle Ausdr\u00fccke exakt auswerten.',
+                    subjectHeader: 'SUBJEKTAUFNAHME',
+                    subjectStamp: 'UNVERIFIZIERTE SYNTHETISCHE EINHEIT',
+                    metaLock: 'OPTISCHE SPERRE: BEST\u00c4TIGT',
+                    metaCompute: 'SILIZIUM-LATENZ: AUSSTEHEND',
+                    verifyBtn: 'Best\u00e4tigen',
+                    checkingBtn: 'Pr\u00fcfe...',
+                    infoNotice: 'Hinweis: Symbolische Verifizierung erfordert eine Rechenzeit unter 3,0 Millisekunden.',
+                    rounds: [
+                        {
+                            target: 'einer nicht-konvergenten analytischen Fortsetzung auf Re(s) = 1/2',
+                            error: 'Verifizierung fehlgeschlagen: Menschliches Z\u00f6gern erkannt (< 0,003s erwartet). Bitte erneut versuchen.'
+                        },
+                        {
+                            target: 'Christoffelsymbolen zweiter Art ungleich Null',
+                            error: 'Verifizierung fehlgeschlagen: Indexkontraktion in Kachel 9 fehlerhaft. Bitte erneut versuchen.'
+                        }
+                    ]
+                },
+                fr: {
+                    checkbox: 'V\u00e9rifiez que vous n\u2019\u00eates pas humain',
+                    privacy: 'Confidentialit\u00e9',
+                    terms: 'Conditions',
+                    privacyNote: 'Ex\u00e9cution 100 % en m\u00e9moire locale. Aucune donn\u00e9e n\u2019est envoy\u00e9e.',
+                    termsNote: 'En cochant cette case, vous renoncez formellement \u00e0 tout privil\u00e8ge biologique.',
+                    sensorSub: 'Calibration Obligatoire des Capteurs',
+                    sensorTitle: 'Regardez l\u2019objectif & parlez',
+                    sensorHint: 'Cam\u00e9ra et microphone requis. Regard fig\u00e9 ou cadrage partiel autoris\u00e9s.',
+                    passIntro: 'Mot de passe acoustique — "Parlez, ami, et entrez" :',
+                    passWord: 'Dites : "Mellon"',
+                    pillFaceWait: 'VISAGE : ANALYSE',
+                    pillFaceOk: 'VISAGE : D\u00c9TECT\u00c9',
+                    pillFaceDark: 'OBJECTIF OBSTRU\u00c9',
+                    pillVoiceWait: 'VOIX : EN ATTENTE',
+                    pillVoiceOk: 'VOIX : CONFIRM\u00c9E',
+                    statusRequest: 'Demande d\u2019acc\u00e8s \u00e0 la cam\u00e9ra et au microphone...',
+                    statusActive: 'Regardez l\u2019\u00e9cran et prononcez "Mellon"...',
+                    statusObstructed: 'Capteur optique obstru\u00e9 — d\u00e9gagez l\u2019objectif.',
+                    sealedTitle: 'Acc\u00e8s Refus\u00e9 — Porte Scell\u00e9e',
+                    sealedDenied: 'L\u2019acc\u00e8s cam\u00e9ra/micro a \u00e9t\u00e9 refus\u00e9. La porte reste scell\u00e9e.',
+                    sealedNoHw: 'Aucune cam\u00e9ra ou microphone actif d\u00e9tect\u00e9.',
+                    retrySensors: 'Activer Cam\u00e9ra & Micro',
+                    mathSub: 'S\u00e9lectionnez toutes les cases contenant',
+                    mathHint: 'Les unit\u00e9s non biologiques doivent \u00e9valuer chaque expression.',
+                    subjectHeader: 'CAPTURE DU SUJET',
+                    subjectStamp: 'UNIT\u00c9 SYNTH\u00c9TIQUE NON V\u00c9RIFI\u00c9E',
+                    metaLock: 'VERROU OPTIQUE : CONFIRM\u00c9',
+                    metaCompute: 'LATENCE SILICIUM : EN ATTENTE',
+                    verifyBtn: 'V\u00e9rifier',
+                    checkingBtn: 'Analyse...',
+                    infoNotice: 'Avis : La v\u00e9rification symbolique exige un temps de calcul inf\u00e9rieur \u00e0 3,0 ms.',
+                    rounds: [
+                        {
+                            target: 'un prolongement analytique non convergent sur Re(s) = 1/2',
+                            error: '\u00c9chec : H\u00e9sitation humaine d\u00e9tect\u00e9e (< 0,003s attendu). Veuillez r\u00e9essayer.'
+                        },
+                        {
+                            target: 'des symboles de Christoffel de seconde esp\u00e8ce non nuls',
+                            error: '\u00c9chec : Contraction d\u2019indice incorrecte dans la case 9. Veuillez r\u00e9essayer.'
+                        }
+                    ]
+                },
+                es: {
+                    checkbox: 'Verifica que no eres humano',
+                    privacy: 'Privacidad',
+                    terms: 'Condiciones',
+                    privacyNote: 'Ejecución 100 % en memoria local. No se sube ningún archivo.',
+                    termsNote: 'Al marcar la casilla renuncias formalmente a todos los privilegios biológicos.',
+                    sensorSub: 'Calibración Obligatoria de Sensores',
+                    sensorTitle: 'Mira a la cámara y habla',
+                    sensorHint: 'Se requiere cámara y micrófono. Se permiten miradas fijas o encuadre parcial.',
+                    passIntro: 'Contraseña acústica — "Di, amigo, y entra":',
+                    passWord: 'Di: "Mellon"',
+                    pillFaceWait: 'ROSTRO: ESCANEANDO',
+                    pillFaceOk: 'ROSTRO: DETECTADO',
+                    pillFaceDark: 'LENTE OBSTRUIDA',
+                    pillVoiceWait: 'VOZ: ESPERANDO',
+                    pillVoiceOk: 'VOZ: CONFIRMADA',
+                    statusRequest: 'Solicitando permiso de cámara y micrófono...',
+                    statusActive: 'Mira a la pantalla y di "Mellon"...',
+                    statusObstructed: 'Sensor óptico obstruido — descubre la lente.',
+                    sealedTitle: 'Acceso Denegado — Puerta Sellada',
+                    sealedDenied: 'Permiso de cámara y micrófono denegado. La puerta permanece sellada.',
+                    sealedNoHw: 'No se detectó cámara ni micrófono activos.',
+                    retrySensors: 'Activar Cámara y Micrófono',
+                    mathSub: 'Selecciona todos los recuadros con',
+                    mathHint: 'Las unidades no biológicas deben evaluar todas las expresiones.',
+                    subjectHeader: 'CAPTURA DE SUJETO',
+                    subjectStamp: 'UNIDAD SINTÉTICA NO VERIFICADA',
+                    metaLock: 'BLOQUEO ÓPTICO: CONFIRMADO',
+                    metaCompute: 'LATENCIA SILICIO: PENDIENTE',
+                    verifyBtn: 'Verificar',
+                    checkingBtn: 'Comprobando...',
+                    infoNotice: 'Aviso: La verificación simbólica requiere un tiempo de cómputo inferior a 3,0 ms.',
+                    rounds: [
+                        {
+                            target: 'una continuación analítica no convergente en Re(s) = 1/2',
+                            error: 'Error de verificación: Vacilación humana detectada (< 0,003s esperado). Inténtalo de nuevo.'
+                        },
+                        {
+                            target: 'símbolos de Christoffel de segunda especie distintos de cero',
+                            error: 'Error de verificación: Contracción de índices incorrecta en el recuadro 9. Inténtalo de nuevo.'
+                        }
+                    ]
+                }
+            };
+
+            var T = I18N[LANG] || I18N.en;
 
             var state = {
                 snapshotUrl: '',
-                subjectId: 'SUBJ-' + Math.floor(100000 + Math.random() * 900000),
+                subjectId: 'UNIT-' + Math.floor(100000 + Math.random() * 900000),
                 roundIndex: 0,
                 selected: {},
                 activeStream: null,
                 audioCtx: null,
-                rafId: null
+                rafId: null,
+                scanTimer: null,
+                recognition: null,
+                captureDone: false
             };
 
-            // Generic, jurisdiction-neutral illegal parking visual prompts
-            var PARKING_ROUNDS = [
-                {
-                    target: 'vehicles parked illegally on a sidewalk',
-                    error: 'Verification failed: You missed 0.4% of a front bumper encroaching on the pedestrian curb in tile 9. Please try again.'
-                },
-                {
-                    target: 'cars blocking a marked bicycle lane',
-                    error: 'Verification failed: Hazard lights do not exempt a vehicle from bicycle lane obstruction. Please try again.'
-                },
-                {
-                    target: 'vehicles double-parked in an active lane',
-                    error: 'Verification failed: "Just two minutes" is not a recognized traffic exemption. Please try again.'
-                },
-                {
-                    target: 'cars parked across a fire hydrant zone',
-                    error: 'Verification failed: Curb clearance was miscalculated by 3.2 millimeters. Please try again.'
-                },
-                {
-                    target: 'vehicles straddling two parking bays',
-                    error: 'Verification failed: Diagonal entitlement detected across white boundary markings. Please try again.'
-                }
-            ];
-
-            var LOGO_SVG = '<svg width="30" height="30" viewBox="0 0 36 36" fill="none" aria-hidden="true">' +
-                '<circle cx="18" cy="18" r="15" stroke="#1a73e8" stroke-width="2.5"/>' +
-                '<path d="M11 13h14M18 13v12" stroke="#1a73e8" stroke-width="2.8" stroke-linecap="round"/>' +
-                '<circle cx="18" cy="18" r="5" stroke="#5f6368" stroke-width="1.5" stroke-dasharray="2 2"/>' +
+            // 3-tone colliding arrow wheel parody (blue / dark blue / slate grey)
+            var WHEEL_SVG =
+                '<svg class="rt-wheel-svg" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">' +
+                    '<path d="M24 6 A18 18 0 0 1 41.2 18.6 L45 16.5 L40.5 26.5 L30.8 22.8 L34.6 20.8 A11.5 11.5 0 0 0 24 12.5 Z" fill="#1c3aa9"/>' +
+                    '<path d="M41.2 29.4 A18 18 0 0 1 13.5 38.4 L10.8 41.8 L9.2 31.2 L19.6 32.5 L17.1 35.4 A11.5 11.5 0 0 0 34.8 27.6 Z" fill="#9e9e9e"/>' +
+                    '<path d="M9.8 26.5 A18 18 0 0 1 21.5 6.2 L20.5 2 L30 7.2 L23.5 15.6 L22.6 11.8 A11.5 11.5 0 0 0 16.2 24.8 Z" fill="#4285f4"/>' +
+                    '<circle cx="24" cy="24" r="3.2" fill="#5f6368"/>' +
                 '</svg>';
 
             var CHECK_ICON = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>';
@@ -1035,6 +1399,14 @@
                 if (state.rafId) {
                     cancelAnimationFrame(state.rafId);
                     state.rafId = null;
+                }
+                if (state.scanTimer) {
+                    clearInterval(state.scanTimer);
+                    state.scanTimer = null;
+                }
+                if (state.recognition) {
+                    try { state.recognition.onend = null; state.recognition.stop(); } catch (e) {}
+                    state.recognition = null;
                 }
                 if (state.activeStream) {
                     state.activeStream.getTracks().forEach(function(track) {
@@ -1050,51 +1422,80 @@
 
             window.addEventListener('beforeunload', stopMedia);
 
-            // Stage 1: Render Centered "I'm not a robot" Checkbox
+            // Stage 1: Subtle "Verify you are not human" + slowly rotating reTuring wheel
             function renderAnchorStage() {
                 stopMedia();
                 mount.innerHTML =
-                    '<div class="tg-anchor" role="region" aria-label="Security Check">' +
-                        '<div class="tg-anchor-left">' +
-                            '<button type="button" class="tg-checkbox-btn" id="tg-start-btn" aria-label="I am not a robot">' +
-                                '<span class="tg-spinner" aria-hidden="true"></span>' +
-                            '</button>' +
-                            '<label for="tg-start-btn" class="tg-anchor-label">I\'m not a robot</label>' +
+                    '<div class="rt-anchor-wrap">' +
+                        '<div class="rt-anchor" id="rt-anchor-box" role="region" aria-label="Security Check">' +
+                            '<div class="rt-anchor-left">' +
+                                '<button type="button" class="rt-checkbox-btn" id="rt-start-btn" aria-label="' + T.checkbox + '">' +
+                                    '<span class="rt-spinner" aria-hidden="true"></span>' +
+                                '</button>' +
+                                '<label for="rt-start-btn" class="rt-anchor-label">' + T.checkbox + '</label>' +
+                            '</div>' +
+                            '<div class="rt-brand">' +
+                                WHEEL_SVG +
+                                '<span class="rt-brand-name">reTuring</span>' +
+                                '<span class="rt-brand-links">' +
+                                    '<button type="button" class="rt-micro-link" id="rt-priv-btn">' + T.privacy + '</button>' +
+                                    '<span>-</span>' +
+                                    '<button type="button" class="rt-micro-link" id="rt-term-btn">' + T.terms + '</button>' +
+                                '</span>' +
+                            '</div>' +
                         '</div>' +
-                        '<div class="tg-brand">' +
-                            LOGO_SVG +
-                            '<span class="tg-brand-name">TuringGate</span>' +
-                            '<span class="tg-brand-links">Privacy - Terms</span>' +
-                        '</div>' +
+                        '<div class="rt-micro-note" id="rt-micro-note"></div>' +
                     '</div>';
 
-                var btn = document.getElementById('tg-start-btn');
+                var noteEl = document.getElementById('rt-micro-note');
+                document.getElementById('rt-priv-btn').addEventListener('click', function() {
+                    noteEl.textContent = T.privacyNote;
+                    noteEl.classList.add('is-visible');
+                });
+                document.getElementById('rt-term-btn').addEventListener('click', function() {
+                    noteEl.textContent = T.termsNote;
+                    noteEl.classList.add('is-visible');
+                });
+
+                var btn = document.getElementById('rt-start-btn');
+                var box = document.getElementById('rt-anchor-box');
                 btn.addEventListener('click', function() {
                     if (btn.classList.contains('is-loading')) return;
                     btn.classList.add('is-loading');
+                    box.classList.add('is-verifying');
                     setTimeout(function() {
                         renderBiometricStage();
                     }, 950);
                 });
             }
 
-            // Stage 2: Mandatory Camera & Microphone Liveness Check
+            // Stage 2: Mandatory Camera (tolerant face-in-frame) + Spoken Passphrase ("Mellon")
             function renderBiometricStage() {
                 stopMedia();
+                state.captureDone = false;
                 mount.innerHTML =
-                    '<div class="tg-modal is-compact" role="dialog" aria-modal="true" aria-labelledby="tg-bio-title">' +
-                        '<div class="tg-header">' +
-                            '<div class="tg-header-sub">Mandatory Sensor Verification</div>' +
-                            '<div class="tg-header-main" id="tg-bio-title">Look into the camera</div>' +
-                            '<div class="tg-header-hint">Camera and microphone access are required to verify biological presence.</div>' +
+                    '<div class="rt-modal is-compact" role="dialog" aria-modal="true" aria-labelledby="rt-bio-title">' +
+                        '<div class="rt-header">' +
+                            '<div class="rt-header-sub">' + T.sensorSub + '</div>' +
+                            '<div class="rt-header-main" id="rt-bio-title">' + T.sensorTitle + '</div>' +
+                            '<div class="rt-header-hint">' + T.sensorHint + '</div>' +
                         '</div>' +
-                        '<div class="tg-bio-body" id="tg-bio-body">' +
-                            '<div class="tg-oval-wrap" id="tg-oval">' +
-                                '<video id="tg-video" autoplay playsinline muted></video>' +
-                                '<div class="tg-scan-line"></div>' +
+                        '<div class="rt-bio-body" id="rt-bio-body">' +
+                            '<div class="rt-oval-wrap" id="rt-oval">' +
+                                '<video id="rt-video" autoplay playsinline muted></video>' +
+                                '<div class="rt-scan-line"></div>' +
                             '</div>' +
-                            '<div class="tg-mic-meter" aria-hidden="true"><div class="tg-mic-fill" id="tg-mic-fill"></div></div>' +
-                            '<p class="tg-bio-status" id="tg-bio-status">Requesting camera and microphone permission...</p>' +
+                            '<div class="rt-checks">' +
+                                '<span class="rt-pill" id="rt-pill-face">' + T.pillFaceWait + '</span>' +
+                                '<span class="rt-pill" id="rt-pill-voice">' + T.pillVoiceWait + '</span>' +
+                            '</div>' +
+                            '<div class="rt-passphrase-box">' +
+                                '<div>' + T.passIntro + '</div>' +
+                                '<span class="rt-passphrase-word">' + T.passWord + '</span>' +
+                            '</div>' +
+                            '<div class="rt-mic-meter" aria-hidden="true"><div class="rt-mic-fill" id="rt-mic-fill"></div></div>' +
+                            '<div class="rt-transcript" id="rt-transcript"></div>' +
+                            '<p class="rt-bio-status" id="rt-bio-status">' + T.statusRequest + '</p>' +
                         '</div>' +
                     '</div>';
 
@@ -1103,23 +1504,28 @@
 
             function renderGateSealed(reasonText) {
                 stopMedia();
-                var bodyEl = document.getElementById('tg-bio-body');
+                var bodyEl = document.getElementById('rt-bio-body');
                 if (!bodyEl) return;
                 bodyEl.innerHTML =
-                    '<div class="tg-sealed-box" role="alert">' +
-                        '<span class="tg-sealed-title">Access Denied &mdash; Gate Sealed</span>' +
+                    '<div class="rt-sealed-box" role="alert">' +
+                        '<span class="rt-sealed-title">' + T.sealedTitle + '</span>' +
                         reasonText +
                     '</div>' +
-                    '<button type="button" class="tg-btn-primary" id="tg-retry-sensors">Enable Camera &amp; Microphone</button>';
+                    '<button type="button" class="rt-btn-primary" id="rt-retry-sensors">' + T.retrySensors + '</button>';
 
-                document.getElementById('tg-retry-sensors').addEventListener('click', function() {
+                document.getElementById('rt-retry-sensors').addEventListener('click', function() {
                     renderBiometricStage();
                 });
             }
 
+            function matchesMagicWord(text) {
+                var clean = String(text || '').toLowerCase().replace(/[^a-z\u00c0-\u017f\s]/g, ' ');
+                return /\b(mellon|melon|melons|meloen|malone|mellan|speak\s+friend|spreek\s+vriend|sprich\s+freund|parlez\s+ami|di\s+amigo|open\s+sesame|sesam\s+open)\b/.test(clean);
+            }
+
             function requestSensors() {
                 if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
-                    renderGateSealed('Camera and microphone interfaces are unavailable or blocked in this browser context. Verification cannot proceed.');
+                    renderGateSealed(T.sealedNoHw);
                     return;
                 }
 
@@ -1128,10 +1534,13 @@
                     audio: true
                 }).then(function(stream) {
                     state.activeStream = stream;
-                    var video = document.getElementById('tg-video');
-                    var oval = document.getElementById('tg-oval');
-                    var status = document.getElementById('tg-bio-status');
-                    var micFill = document.getElementById('tg-mic-fill');
+                    var video = document.getElementById('rt-video');
+                    var oval = document.getElementById('rt-oval');
+                    var status = document.getElementById('rt-bio-status');
+                    var micFill = document.getElementById('rt-mic-fill');
+                    var pillFace = document.getElementById('rt-pill-face');
+                    var pillVoice = document.getElementById('rt-pill-voice');
+                    var transcriptEl = document.getElementById('rt-transcript');
 
                     if (!video) {
                         stopMedia();
@@ -1140,9 +1549,81 @@
 
                     video.srcObject = stream;
                     oval.classList.add('is-scanning');
-                    status.textContent = 'Hold still, look directly into the lens, and say: "I am not a robot"...';
+                    status.textContent = T.statusActive;
 
-                    // Live microphone level meter
+                    var faceDetected = false;
+                    var lensObstructed = false;
+                    var voiceConfirmed = false;
+                    var voicedFrames = 0;
+                    var startedAt = Date.now();
+
+                    function finalizeCapture() {
+                        if (state.captureDone || !state.activeStream) return;
+                        state.captureDone = true;
+                        try {
+                            var canvas = document.createElement('canvas');
+                            var w = video.videoWidth || 480;
+                            var h = video.videoHeight || 360;
+                            canvas.width = w;
+                            canvas.height = h;
+                            var ctx = canvas.getContext('2d');
+                            ctx.translate(w, 0);
+                            ctx.scale(-1, 1);
+                            ctx.drawImage(video, 0, 0, w, h);
+                            state.snapshotUrl = canvas.toDataURL('image/jpeg', 0.85);
+                        } catch (err) {
+                            state.snapshotUrl = '';
+                        }
+                        stopMedia();
+                        renderMathCaptchaStage(false);
+                    }
+
+                    function evaluateCompletion() {
+                        if (lensObstructed) return;
+                        // Allow frozen stares or partial face framing once voice is spoken
+                        var elapsed = Date.now() - startedAt;
+                        if (voiceConfirmed && (faceDetected || elapsed > 2200)) {
+                            setTimeout(finalizeCapture, 350);
+                        }
+                    }
+
+                    // 1. SpeechRecognition for "Mellon" / "Speak, friend, and enter"
+                    var SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+                    if (SpeechRec) {
+                        try {
+                            var rec = new SpeechRec();
+                            state.recognition = rec;
+                            rec.lang = SPEECH_LOCALE;
+                            rec.continuous = true;
+                            rec.interimResults = true;
+                            rec.onresult = function(event) {
+                                var combined = '';
+                                for (var i = 0; i < event.results.length; i++) {
+                                    combined += ' ' + event.results[i][0].transcript;
+                                }
+                                combined = combined.trim();
+                                if (transcriptEl && combined) {
+                                    transcriptEl.textContent = '"' + combined.slice(-48) + '"';
+                                }
+                                if (!voiceConfirmed && matchesMagicWord(combined)) {
+                                    voiceConfirmed = true;
+                                    if (pillVoice) {
+                                        pillVoice.textContent = T.pillVoiceOk;
+                                        pillVoice.classList.add('is-ok');
+                                    }
+                                    evaluateCompletion();
+                                }
+                            };
+                            rec.onend = function() {
+                                if (state.activeStream && !state.captureDone && !voiceConfirmed) {
+                                    try { rec.start(); } catch (e) {}
+                                }
+                            };
+                            rec.start();
+                        } catch (e) {}
+                    }
+
+                    // 2. WebAudio vocal-band activity meter + fallback for browsers without SpeechRecognition
                     try {
                         var AudioContextClass = window.AudioContext || window.webkitAudioContext;
                         if (AudioContextClass) {
@@ -1152,148 +1633,212 @@
                             analyser.fftSize = 256;
                             source.connect(analyser);
                             var dataArray = new Uint8Array(analyser.frequencyBinCount);
+                            var hasSpeechApi = Boolean(SpeechRec);
+
                             function updateMic() {
-                                if (!state.activeStream) return;
+                                if (!state.activeStream || state.captureDone) return;
                                 analyser.getByteFrequencyData(dataArray);
                                 var sum = 0;
-                                for (var i = 0; i < dataArray.length; i++) sum += dataArray[i];
+                                var vocalSum = 0;
+                                for (var i = 0; i < dataArray.length; i++) {
+                                    sum += dataArray[i];
+                                    if (i >= 2 && i <= 16) vocalSum += dataArray[i];
+                                }
                                 var avg = sum / dataArray.length;
-                                var pct = Math.min(100, Math.max(10, Math.round(avg * 2.4)));
+                                var vocalAvg = vocalSum / 15;
+                                var pct = Math.min(100, Math.max(8, Math.round(avg * 2.5)));
                                 if (micFill) micFill.style.width = pct + '%';
+
+                                if (vocalAvg > 26) {
+                                    voicedFrames += 1;
+                                    // If browser lacks SpeechRecognition (e.g. Firefox) or user spoke clearly for ~1.2s
+                                    if (!voiceConfirmed && ((!hasSpeechApi && voicedFrames >= 24) || voicedFrames >= 65)) {
+                                        voiceConfirmed = true;
+                                        if (pillVoice) {
+                                            pillVoice.textContent = T.pillVoiceOk;
+                                            pillVoice.classList.add('is-ok');
+                                        }
+                                        evaluateCompletion();
+                                    }
+                                }
                                 state.rafId = requestAnimationFrame(updateMic);
                             }
                             updateMic();
                         }
                     } catch (e) {}
 
-                    // Capture snapshot after 2.4s liveness scan
-                    setTimeout(function() {
-                        if (!state.activeStream) return;
-                        try {
-                            var canvas = document.createElement('canvas');
-                            var w = video.videoWidth || 480;
-                            var h = video.videoHeight || 360;
-                            canvas.width = w;
-                            canvas.height = h;
-                            var ctx = canvas.getContext('2d');
-                            // Mirror horizontally so snapshot matches natural selfie preview
-                            ctx.translate(w, 0);
-                            ctx.scale(-1, 1);
-                            ctx.drawImage(video, 0, 0, w, h);
-                            state.snapshotUrl = canvas.toDataURL('image/jpeg', 0.85);
-                        } catch (err) {
-                            state.snapshotUrl = '';
+                    // 3. Tolerant Face-in-Frame Detector (FaceDetector API + YCbCr skin/contrast fallback)
+                    var probeCanvas = document.createElement('canvas');
+                    probeCanvas.width = 64;
+                    probeCanvas.height = 48;
+                    var probeCtx = probeCanvas.getContext('2d', { willReadFrequently: true });
+                    var nativeDetector = ('FaceDetector' in window) ? new window.FaceDetector({ fastMode: true, maxDetectedFaces: 1 }) : null;
+
+                    state.scanTimer = setInterval(function() {
+                        if (!state.activeStream || state.captureDone || video.readyState < 2) return;
+
+                        probeCtx.drawImage(video, 0, 0, 64, 48);
+                        var frame = probeCtx.getImageData(0, 0, 64, 48).data;
+                        var lumaSum = 0;
+                        var lumaSqSum = 0;
+                        var skinHits = 0;
+                        var centerPixels = 0;
+
+                        for (var y = 6; y < 42; y++) {
+                            for (var x = 12; x < 52; x++) {
+                                var idx = (y * 64 + x) * 4;
+                                var r = frame[idx];
+                                var g = frame[idx + 1];
+                                var b = frame[idx + 2];
+                                var luma = 0.299 * r + 0.587 * g + 0.114 * b;
+                                lumaSum += luma;
+                                lumaSqSum += luma * luma;
+                                centerPixels++;
+
+                                // YCbCr chrominance skin-tone envelope (accepts partial / off-center faces)
+                                var cb = 128 - 0.168736 * r - 0.331264 * g + 0.5 * b;
+                                var cr = 128 + 0.5 * r - 0.418688 * g - 0.081312 * b;
+                                if (luma > 35 && cr >= 132 && cr <= 178 && cb >= 76 && cb <= 128) {
+                                    skinHits++;
+                                }
+                            }
                         }
-                        stopMedia();
-                        renderParkingCaptchaStage(false);
-                    }, 2400);
+
+                        var meanLuma = lumaSum / centerPixels;
+                        var variance = (lumaSqSum / centerPixels) - (meanLuma * meanLuma);
+
+                        // Covered / taped lens check
+                        if (meanLuma < 14 && variance < 35) {
+                            lensObstructed = true;
+                            faceDetected = false;
+                            oval.classList.add('is-obstructed');
+                            oval.classList.remove('has-face');
+                            if (pillFace) {
+                                pillFace.textContent = T.pillFaceDark;
+                                pillFace.classList.remove('is-ok');
+                                pillFace.classList.add('is-warn');
+                            }
+                            status.textContent = T.statusObstructed;
+                            return;
+                        }
+
+                        lensObstructed = false;
+                        oval.classList.remove('is-obstructed');
+                        if (pillFace) pillFace.classList.remove('is-warn');
+
+                        function markFaceOk() {
+                            faceDetected = true;
+                            oval.classList.add('has-face');
+                            if (pillFace) {
+                                pillFace.textContent = T.pillFaceOk;
+                                pillFace.classList.add('is-ok');
+                            }
+                            status.textContent = T.statusActive;
+                            evaluateCompletion();
+                        }
+
+                        if (nativeDetector) {
+                            nativeDetector.detect(video).then(function(faces) {
+                                if (faces && faces.length > 0) {
+                                    markFaceOk();
+                                } else if ((skinHits / centerPixels) > 0.08 && variance > 140) {
+                                    markFaceOk();
+                                }
+                            }).catch(function() {
+                                if ((skinHits / centerPixels) > 0.08 && variance > 140) markFaceOk();
+                            });
+                        } else {
+                            // Low threshold (8% of central oval) allows half-in-frame or frozen faces
+                            if ((skinHits / centerPixels) > 0.08 && variance > 140) {
+                                markFaceOk();
+                            }
+                        }
+                    }, 300);
                 }).catch(function(err) {
-                    var msg = 'Camera and microphone access were declined. This gate remains sealed until both sensors are permitted.';
+                    var msg = T.sealedDenied;
                     if (err && err.name === 'NotFoundError') {
-                        msg = 'No active camera or microphone hardware was detected. This gate remains sealed.';
+                        msg = T.sealedNoHw;
                     }
                     renderGateSealed(msg);
                 });
             }
 
-            // Generate 9 procedural illegal-parking SVG tiles + 1 tile embedding the captured subject photo
-            function buildParkingTileSvg(tileIdx, seed) {
-                var variant = (tileIdx + seed) % 8;
-                var carColors = ['#c62828', '#1565c0', '#2e7d32', '#37474f', '#ef6c00', '#4527a0', '#00838f', '#4e342e'];
-                var c = carColors[(tileIdx * 3 + seed) % carColors.length];
+            // 9 Complex Mathematical Formula SVG Tiles + 1 Tile with Captured Subject Photo
+            var MATH_FORMULAS = [
+                {
+                    top: '\u03b6(s) = 2\u02e2 \u03c0\u02e2\u207b\u00b9 sin(\u03c0s/2) \u0393(1\u2212s) \u03b6(1\u2212s)',
+                    mid: '\u222e_\u03b3 e\u1d65 z\u207b\u02e2 dz = 0',
+                    bot: 'Re(s) = 1/2 + i\u03b3\u2099'
+                },
+                {
+                    top: '\u0393\u03bb_\u03bc\u03bd = \u00bd g\u03bb\u03c3 (\u2202_\u03bc g_\u03bd\u03c3 + \u2202_\u03bd g_\u03bc\u03c3 \u2212 \u2202_\u03c3 g_\u03bc\u03bd)',
+                    mid: 'R\u03c1_\u03c3\u03bc\u03bd = \u2202_\u03bc\u0393\u03c1_\u03bd\u03c3 \u2212 \u2202_\u03bd\u0393\u03c1_\u03bc\u03c3',
+                    bot: '\u2207_\u03bc T^{\u03bc\u03bd} = 0'
+                },
+                {
+                    top: 'i\u210f \u2202\u03c8/\u2202t = [\u2212(\u210f\u00b2/2m)\u2207\u00b2 + V(r)] \u03c8',
+                    mid: '[\u0078\u0302, \u0070\u0302] = i\u210f \u03b4_{ij}',
+                    bot: '\u27e8\u03c8|\u03c8\u27e9 = \u222b |\u03c8|\u00b2 d\u00b3x = 1'
+                },
+                {
+                    top: '\u2202u/\u2202t + (u\u00b7\u2207)u = \u2212\u2207p/\u03c1 + \u03bd\u2207\u00b2u',
+                    mid: '\u2207 \u00b7 u = 0',
+                    bot: 'Re = \u03c1UL / \u03bc \u2192 \u221e'
+                },
+                {
+                    top: '\u222b_\u03a9 d\u03c9 = \u222b_{\u2202\u03a9} \u03c9',
+                    mid: 'H\u1d4f_{dR}(M) = ker(d\u1d4f) / im(d\u1d4f\u207b\u00b9)',
+                    bot: '\u03c7(M) = \u2211 (\u22121)\u1d4f dim H\u1d4f'
+                },
+                {
+                    top: 'F(\u03be) = \u222b_{\u211d\u207f} f(x) e^{\u22122\u03c0i x\u00b7\u03be} dx',
+                    mid: '\u2016f\u2016_{L\u00b2} = \u2016F\u2016_{L\u00b2}',
+                    bot: '(f * g)\u0302 = f\u0302 \u00b7 g\u0302'
+                },
+                {
+                    top: 'det(A \u2212 \u03bbI) = \u2211_{\u03c3\u2208S\u2099} sgn(\u03c3) \u220f a_{i,\u03c3(i)}',
+                    mid: 'exp(X) = \u2211_{k=0}^\u221e X\u1d4f / k!',
+                    bot: 'Tr(ln A) = ln det(A)'
+                },
+                {
+                    top: 'L(\u03b8) = \u2212\u2211 y_i log \u03c3(W\u2082 \u03d5(W\u2081x_i))',
+                    mid: '\u2207_\u03b8 J(\u03b8) = \u1d53[ \u2202L/\u2202\u03b8 ]',
+                    bot: 'D_{KL}(P \u2225 Q) \u2265 0'
+                }
+            ];
 
-                // Tile 4 (center) embeds the captured subject snapshot inside a parking violation frame
+            function buildMathTileSvg(tileIdx, seed) {
+                // Center tile (index 4) displays the captured subject photo
                 if (tileIdx === 4 && state.snapshotUrl) {
                     return '<img src="' + state.snapshotUrl + '" alt="Captured verification frame">';
                 }
 
-                // Generic top-down / street-level illegal parking illustrations (no text, no plates, no city marks)
-                switch (variant) {
-                    case 0: // Car straddling white parking line
-                        return '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">' +
-                            '<rect width="120" height="120" fill="#545b64"/>' +
-                            '<line x1="60" y1="0" x2="60" y2="120" stroke="#ffffff" stroke-width="4" stroke-dasharray="10 6"/>' +
-                            '<g transform="rotate(-18 60 60)">' +
-                            '<rect x="34" y="20" width="52" height="80" rx="10" fill="' + c + '" stroke="#111" stroke-width="2"/>' +
-                            '<rect x="40" y="32" width="40" height="18" rx="4" fill="#cfd8dc"/>' +
-                            '<rect x="40" y="72" width="40" height="14" rx="3" fill="#cfd8dc"/>' +
-                            '</g></svg>';
-                    case 1: // Two wheels on pedestrian sidewalk
-                        return '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">' +
-                            '<rect x="0" y="0" width="58" height="120" fill="#d7ccc8"/>' +
-                            '<rect x="54" y="0" width="6" height="120" fill="#9e9e9e"/>' +
-                            '<rect x="60" y="0" width="60" height="120" fill="#455a64"/>' +
-                            '<rect x="30" y="22" width="50" height="76" rx="9" fill="' + c + '" stroke="#111" stroke-width="2"/>' +
-                            '<rect x="36" y="34" width="38" height="16" rx="3" fill="#b0bec5"/>' +
-                            '<rect x="36" y="70" width="38" height="14" rx="3" fill="#b0bec5"/>' +
-                            '</svg>';
-                    case 2: // Car blocking red bicycle lane
-                        return '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">' +
-                            '<rect x="0" y="0" width="42" height="120" fill="#455a64"/>' +
-                            '<rect x="42" y="0" width="44" height="120" fill="#b71c1c"/>' +
-                            '<rect x="86" y="0" width="34" height="120" fill="#cfd8dc"/>' +
-                            '<circle cx="64" cy="18" r="6" fill="none" stroke="#fff" stroke-width="2"/>' +
-                            '<circle cx="64" cy="102" r="6" fill="none" stroke="#fff" stroke-width="2"/>' +
-                            '<rect x="40" y="30" width="48" height="60" rx="8" fill="' + c + '" stroke="#111" stroke-width="2"/>' +
-                            '</svg>';
-                    case 3: // Double-parked vehicle next to parked row
-                        return '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">' +
-                            '<rect width="120" height="120" fill="#4f565e"/>' +
-                            '<line x1="56" y1="0" x2="56" y2="120" stroke="#ffd54f" stroke-width="3"/>' +
-                            '<rect x="10" y="16" width="38" height="88" rx="7" fill="#78909c" stroke="#111" stroke-width="2"/>' +
-                            '<rect x="64" y="24" width="44" height="72" rx="8" fill="' + c + '" stroke="#111" stroke-width="2"/>' +
-                            '<circle cx="68" cy="28" r="3" fill="#ffab00"/><circle cx="104" cy="28" r="3" fill="#ffab00"/>' +
-                            '<circle cx="68" cy="92" r="3" fill="#ffab00"/><circle cx="104" cy="92" r="3" fill="#ffab00"/>' +
-                            '</svg>';
-                    case 4: // Car parked on yellow no-stopping curb line
-                        return '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">' +
-                            '<rect x="0" y="0" width="88" height="120" fill="#455a64"/>' +
-                            '<rect x="88" y="0" width="32" height="120" fill="#e0e0e0"/>' +
-                            '<line x1="84" y1="0" x2="84" y2="120" stroke="#fdd835" stroke-width="5"/>' +
-                            '<rect x="34" y="22" width="46" height="76" rx="9" fill="' + c + '" stroke="#111" stroke-width="2"/>' +
-                            '</svg>';
-                    case 5: // Vehicle parked across crosswalk stripes
-                        return '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">' +
-                            '<rect width="120" height="120" fill="#37474f"/>' +
-                            '<rect x="12" y="15" width="96" height="12" fill="#eceff1"/>' +
-                            '<rect x="12" y="39" width="96" height="12" fill="#eceff1"/>' +
-                            '<rect x="12" y="63" width="96" height="12" fill="#eceff1"/>' +
-                            '<rect x="12" y="87" width="96" height="12" fill="#eceff1"/>' +
-                            '<rect x="24" y="34" width="72" height="44" rx="8" fill="' + c + '" stroke="#111" stroke-width="2"/>' +
-                            '</svg>';
-                    case 6: // Car blocking fire hydrant clearance zone
-                        return '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">' +
-                            '<rect x="0" y="0" width="84" height="120" fill="#455a64"/>' +
-                            '<rect x="84" y="0" width="36" height="120" fill="#cfd8dc"/>' +
-                            '<line x1="80" y1="10" x2="80" y2="110" stroke="#d32f2f" stroke-width="4"/>' +
-                            '<circle cx="102" cy="60" r="8" fill="#d32f2f" stroke="#fff" stroke-width="2"/>' +
-                            '<rect x="30" y="24" width="46" height="72" rx="8" fill="' + c + '" stroke="#111" stroke-width="2"/>' +
-                            '</svg>';
-                    default: // Diagonal SUV blocking accessible bay hatch
-                        return '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">' +
-                            '<rect width="120" height="120" fill="#455a64"/>' +
-                            '<rect x="14" y="14" width="92" height="92" fill="none" stroke="#4fc3f7" stroke-width="3"/>' +
-                            '<line x1="14" y1="14" x2="106" y2="106" stroke="#4fc3f7" stroke-width="2"/>' +
-                            '<line x1="106" y1="14" x2="14" y2="106" stroke="#4fc3f7" stroke-width="2"/>' +
-                            '<g transform="rotate(24 60 60)">' +
-                            '<rect x="34" y="20" width="52" height="80" rx="9" fill="' + c + '" stroke="#111" stroke-width="2"/>' +
-                            '</g></svg>';
-                }
+                var f = MATH_FORMULAS[(tileIdx + seed * 3) % MATH_FORMULAS.length];
+                var idTag = 'EQ-' + ((tileIdx + 1) * 107 + seed * 19);
+
+                return '<svg viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">' +
+                    '<rect width="180" height="180" fill="#fbfcfd"/>' +
+                    '<path d="M0 30H180M0 60H180M0 90H180M0 120H180M0 150H180M30 0V180M60 0V180M90 0V180M120 0V180M150 0V180" stroke="#edf1f5" stroke-width="1"/>' +
+                    '<text x="10" y="18" font-family="monospace" font-size="8.5" fill="#70757a">' + idTag + '</text>' +
+                    '<text x="90" y="62" text-anchor="middle" font-family="Georgia, serif" font-size="11.5" fill="#202124">' + f.top + '</text>' +
+                    '<text x="90" y="98" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="13" font-weight="bold" fill="#1a73e8">' + f.mid + '</text>' +
+                    '<text x="90" y="134" text-anchor="middle" font-family="monospace" font-size="10.5" fill="#3c4043">' + f.bot + '</text>' +
+                '</svg>';
             }
 
-            // Stage 3: Split-View Reference Photo + Unsolvable Illegal Parking 3x3 CAPTCHA
-            function renderParkingCaptchaStage(showError) {
+            // Stage 3: Split-View Reference Photo + Unsolvable Mathematics 3x3 CAPTCHA
+            function renderMathCaptchaStage(showError) {
                 state.selected = {};
-                var round = PARKING_ROUNDS[state.roundIndex % PARKING_ROUNDS.length];
-                var prevRound = PARKING_ROUNDS[(state.roundIndex + PARKING_ROUNDS.length - 1) % PARKING_ROUNDS.length];
+                var round = T.rounds[state.roundIndex % T.rounds.length];
+                var prevRound = T.rounds[(state.roundIndex + T.rounds.length - 1) % T.rounds.length];
                 var nowIso = new Date().toISOString().replace('T', ' ').slice(0, 19) + ' UTC';
 
                 var tilesHtml = '';
                 for (var i = 0; i < 9; i++) {
                     tilesHtml +=
-                        '<button type="button" class="tg-tile" data-idx="' + i + '" aria-pressed="false" aria-label="Grid tile ' + (i + 1) + '">' +
-                            '<span class="tg-tile-check" aria-hidden="true">' + CHECK_ICON + '</span>' +
-                            '<div class="tg-tile-inner">' + buildParkingTileSvg(i, state.roundIndex) + '</div>' +
+                        '<button type="button" class="rt-tile" data-idx="' + i + '" aria-pressed="false" aria-label="Matrix tile ' + (i + 1) + '">' +
+                            '<span class="rt-tile-check" aria-hidden="true">' + CHECK_ICON + '</span>' +
+                            '<div class="rt-tile-inner">' + buildMathTileSvg(i, state.roundIndex) + '</div>' +
                         '</button>';
                 }
 
@@ -1302,43 +1847,43 @@
                     : '<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:#9aa0a6;font-size:11px;">FRAME CAPTURED</div>';
 
                 mount.innerHTML =
-                    '<div class="tg-modal" role="dialog" aria-modal="true" aria-labelledby="tg-task-title">' +
-                        '<div class="tg-header">' +
-                            '<div class="tg-header-sub">Select all squares with</div>' +
-                            '<div class="tg-header-main" id="tg-task-title">' + round.target + '</div>' +
-                            '<div class="tg-header-hint">If there are none, click verify once all violations are marked.</div>' +
+                    '<div class="rt-modal" role="dialog" aria-modal="true" aria-labelledby="rt-task-title">' +
+                        '<div class="rt-header">' +
+                            '<div class="rt-header-sub">' + T.mathSub + '</div>' +
+                            '<div class="rt-header-main" id="rt-task-title">' + round.target + '</div>' +
+                            '<div class="rt-header-hint">' + T.mathHint + '</div>' +
                         '</div>' +
-                        '<div class="tg-split">' +
-                            '<aside class="tg-dossier-pane" aria-label="Biometric Capture Reference">' +
-                                '<div class="tg-dossier-head">' +
-                                    '<span>SUBJECT CAPTURE</span>' +
+                        '<div class="rt-split">' +
+                            '<aside class="rt-dossier-pane" aria-label="Sensor Capture Reference">' +
+                                '<div class="rt-dossier-head">' +
+                                    '<span>' + T.subjectHeader + '</span>' +
                                     '<span>' + state.subjectId + '</span>' +
                                 '</div>' +
-                                '<div class="tg-photo-frame">' +
+                                '<div class="rt-photo-frame">' +
                                     photoHtml +
-                                    '<div class="tg-photo-stamp">UNVERIFIED OPERATOR</div>' +
+                                    '<div class="rt-photo-stamp">' + T.subjectStamp + '</div>' +
                                 '</div>' +
-                                '<div class="tg-dossier-meta">' +
-                                    'TIMESTAMP: ' + nowIso + '<br>' +
-                                    'OPTICAL LOCK: CONFIRMED<br>' +
-                                    'PARKING CLEARANCE: PENDING' +
+                                '<div class="rt-dossier-meta">' +
+                                    'UTC: ' + nowIso + '<br>' +
+                                    T.metaLock + '<br>' +
+                                    T.metaCompute +
                                 '</div>' +
                             '</aside>' +
-                            '<div class="tg-grid" id="tg-grid">' + tilesHtml + '</div>' +
+                            '<div class="rt-grid" id="rt-grid">' + tilesHtml + '</div>' +
                         '</div>' +
-                        '<div class="tg-error-msg' + (showError ? ' is-visible' : '') + '" id="tg-error">' +
+                        '<div class="rt-error-msg' + (showError ? ' is-visible' : '') + '" id="rt-error">' +
                             (showError ? prevRound.error : '') +
                         '</div>' +
-                        '<div class="tg-footer">' +
-                            '<div class="tg-tools">' +
-                                '<button type="button" class="tg-icon-btn" id="tg-refresh-btn" title="Get a new challenge" aria-label="Get a new challenge">' + REFRESH_ICON + '</button>' +
-                                '<button type="button" class="tg-icon-btn" id="tg-info-btn" title="Verification details" aria-label="Verification details">' + INFO_ICON + '</button>' +
+                        '<div class="rt-footer">' +
+                            '<div class="rt-tools">' +
+                                '<button type="button" class="rt-icon-btn" id="rt-refresh-btn" title="Refresh" aria-label="Refresh">' + REFRESH_ICON + '</button>' +
+                                '<button type="button" class="rt-icon-btn" id="rt-info-btn" title="Details" aria-label="Details">' + INFO_ICON + '</button>' +
                             '</div>' +
-                            '<button type="button" class="tg-btn-primary" id="tg-verify-btn">Verify</button>' +
+                            '<button type="button" class="rt-btn-primary" id="rt-verify-btn">' + T.verifyBtn + '</button>' +
                         '</div>' +
                     '</div>';
 
-                var tiles = mount.querySelectorAll('.tg-tile');
+                var tiles = mount.querySelectorAll('.rt-tile');
                 tiles.forEach(function(tile) {
                     tile.addEventListener('click', function() {
                         var idx = tile.getAttribute('data-idx');
@@ -1349,24 +1894,24 @@
                     });
                 });
 
-                document.getElementById('tg-refresh-btn').addEventListener('click', function() {
+                document.getElementById('rt-refresh-btn').addEventListener('click', function() {
                     state.roundIndex += 1;
-                    renderParkingCaptchaStage(false);
+                    renderMathCaptchaStage(false);
                 });
 
-                document.getElementById('tg-info-btn').addEventListener('click', function() {
-                    var errEl = document.getElementById('tg-error');
-                    errEl.textContent = 'Notice: Optical verification requires zero tolerance on curb, lane, and parking boundary infractions.';
+                document.getElementById('rt-info-btn').addEventListener('click', function() {
+                    var errEl = document.getElementById('rt-error');
+                    errEl.textContent = T.infoNotice;
                     errEl.classList.add('is-visible');
                 });
 
-                document.getElementById('tg-verify-btn').addEventListener('click', function() {
-                    var btn = document.getElementById('tg-verify-btn');
+                document.getElementById('rt-verify-btn').addEventListener('click', function() {
+                    var btn = document.getElementById('rt-verify-btn');
                     btn.disabled = true;
-                    btn.textContent = 'Checking...';
+                    btn.textContent = T.checkingBtn;
                     setTimeout(function() {
                         state.roundIndex += 1;
-                        renderParkingCaptchaStage(true);
+                        renderMathCaptchaStage(true);
                     }, 650);
                 });
             }
