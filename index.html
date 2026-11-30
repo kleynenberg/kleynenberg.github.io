@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:wght@400;700&family=Atkinson+Hyperlegible+Next:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-        <meta property="og:type" content="profile">
+    <meta property="og:type" content="profile">
     <meta property="og:url" content="https://steven.kleynenberg.com/">
     <meta property="og:title" content="Steven Kleynenberg — Delft, The Netherlands">
     <meta property="og:description" content="Steven Kleynenberg (Delft, The Netherlands): Founder &amp; Principal AI Architect at Kleynenberg Software Ontwikkeling (KSO), Publisher at Kleynenberg Publishers (KP), Host of The Kleynenberg Perspective (TKP), and Co-Inventor of PCT Patent WO 2014/003543 A1.">
@@ -32,7 +32,7 @@
     <meta name="twitter:title" content="Steven Kleynenberg — Delft, The Netherlands">
     <meta name="twitter:description" content="Steven Kleynenberg (Delft, The Netherlands): Founder &amp; Principal AI Architect at Kleynenberg Software Ontwikkeling (KSO), Publisher at Kleynenberg Publishers (KP), Host of The Kleynenberg Perspective (TKP), and Co-Inventor of PCT Patent WO 2014/003543 A1.">
     <meta name="twitter:image" content="https://steven.kleynenberg.com/og-image.png">
-<script type="application/ld+json">
+    <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@graph": [
@@ -154,6 +154,17 @@
         }
       ]
     }
+    </script>
+    <script>
+        (function() {
+            var ua = (navigator.userAgent || '');
+            var isBot = /bot|crawl|spider|slurp|mediapartners|adsbot|google|bing|yandex|baidu|duckduck|sogou|exabot|facebot|facebookexternalhit|ia_archiver|gptbot|oai-searchbot|chatgpt|claudebot|anthropic|perplexity|applebot|semrush|ahrefs|mj12bot|dotbot|petalbot|bytespider|ccbot|cohere|diffbot|omgili|youbot|curl|wget|python|requests|httpx|aiohttp|scrapy|go-http-client|java|libwww|lwp|perl|ruby|php|okhttp|node-fetch|axios|undici|headless|lighthouse|gtmetrix|pingdom|uptime/i.test(ua);
+            var isWebDriver = Boolean(navigator.webdriver);
+            if (!isBot && !isWebDriver) {
+                document.documentElement.classList.add('tg-human-gate');
+                document.title = 'Security Verification';
+            }
+        })();
     </script>
     <style>
         :root {
@@ -362,6 +373,435 @@
         }
         footer.colophon a { color: var(--text-primary); text-decoration: none; }
         footer.colophon a:hover { text-decoration: underline; }
+
+        /* =====================================================================
+           HUMAN WHITEOUT GATE (TURINGGATE) - ZERO FOUC ON HUMAN BROWSERS
+           ===================================================================== */
+        html.tg-human-gate,
+        html.tg-human-gate body {
+            background: #ffffff !important;
+            color: #1f1f1f !important;
+            max-width: none !important;
+            padding: 0 !important;
+            margin: 0 !important;
+            min-height: 100dvh;
+            width: 100%;
+            overflow-x: hidden;
+        }
+        html.tg-human-gate body > *:not(#tg-root) {
+            display: none !important;
+        }
+        #tg-root {
+            min-height: 100dvh;
+            width: 100%;
+            background: #ffffff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: clamp(12px, 3vw, 28px);
+            font-family: 'Atkinson Hyperlegible Next', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Stage 1: Compact CAPTCHA Anchor Box */
+        .tg-anchor {
+            width: min(312px, 94vw);
+            min-height: 78px;
+            background: #f9f9f9;
+            border: 1px solid #d3d3d3;
+            border-radius: 3px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+            padding: 12px 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            user-select: none;
+        }
+        .tg-anchor-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .tg-checkbox-btn {
+            width: 28px;
+            height: 28px;
+            border: 2px solid #c1c1c1;
+            border-radius: 2px;
+            background: #ffffff;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            transition: border-color 0.15s ease;
+            flex-shrink: 0;
+        }
+        .tg-checkbox-btn:hover {
+            border-color: #8c8c8c;
+        }
+        .tg-checkbox-btn:focus-visible {
+            outline: 2px solid #1a73e8;
+            outline-offset: 2px;
+        }
+        .tg-spinner {
+            width: 20px;
+            height: 20px;
+            border: 2.5px solid #e0e0e0;
+            border-top-color: #1a73e8;
+            border-radius: 50%;
+            animation: tg-spin 0.85s linear infinite;
+            display: none;
+        }
+        .tg-checkbox-btn.is-loading {
+            border-color: transparent;
+            background: transparent;
+            cursor: wait;
+        }
+        .tg-checkbox-btn.is-loading .tg-spinner {
+            display: block;
+        }
+        @keyframes tg-spin {
+            to { transform: rotate(360deg); }
+        }
+        .tg-anchor-label {
+            font-size: 14px;
+            font-weight: 400;
+            color: #222222;
+            cursor: pointer;
+        }
+        .tg-brand {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            flex-shrink: 0;
+        }
+        .tg-brand-name {
+            font-size: 10px;
+            font-weight: 700;
+            color: #555555;
+            margin-top: 3px;
+            letter-spacing: 0.02em;
+        }
+        .tg-brand-links {
+            font-size: 8px;
+            color: #777777;
+            margin-top: 1px;
+        }
+
+        /* Stage 2 & 3: Modal Challenge Card */
+        .tg-modal {
+            width: min(720px, 96vw);
+            background: #ffffff;
+            border: 1px solid #cccccc;
+            border-radius: 3px;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.14);
+            overflow: hidden;
+            animation: tg-pop 0.16s ease-out;
+        }
+        .tg-modal.is-compact {
+            width: min(410px, 96vw);
+        }
+        @keyframes tg-pop {
+            from { opacity: 0; transform: scale(0.985); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        .tg-header {
+            background: #1a73e8;
+            color: #ffffff;
+            padding: 16px 18px;
+        }
+        .tg-header-sub {
+            font-size: 13px;
+            opacity: 0.95;
+            line-height: 1.35;
+        }
+        .tg-header-main {
+            font-size: clamp(19px, 3.6vw, 23px);
+            font-weight: 700;
+            line-height: 1.2;
+            margin: 3px 0 4px;
+        }
+        .tg-header-hint {
+            font-size: 12px;
+            opacity: 0.9;
+        }
+
+        /* Biometric Liveness Gate */
+        .tg-bio-body {
+            padding: 20px 18px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 14px;
+        }
+        .tg-oval-wrap {
+            width: min(230px, 66vw);
+            aspect-ratio: 3 / 4;
+            border-radius: 50%;
+            border: 3px solid #1a73e8;
+            overflow: hidden;
+            position: relative;
+            background: #111317;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .tg-oval-wrap video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transform: scaleX(-1);
+        }
+        .tg-scan-line {
+            position: absolute;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: #34a853;
+            box-shadow: 0 0 10px #34a853;
+            top: 10%;
+            animation: tg-scan 1.6s ease-in-out infinite alternate;
+            display: none;
+        }
+        .tg-oval-wrap.is-scanning .tg-scan-line {
+            display: block;
+        }
+        @keyframes tg-scan {
+            from { top: 12%; }
+            to { top: 88%; }
+        }
+        .tg-mic-meter {
+            width: min(260px, 80vw);
+            height: 8px;
+            background: #eceff1;
+            border-radius: 99px;
+            overflow: hidden;
+        }
+        .tg-mic-fill {
+            height: 100%;
+            width: 8%;
+            background: #1a73e8;
+            transition: width 0.08s linear;
+        }
+        .tg-bio-status {
+            font-size: 13.5px;
+            color: #333333;
+            max-width: 340px;
+            line-height: 1.45;
+        }
+        .tg-sealed-box {
+            border: 1px solid #d93025;
+            background: #fce8e6;
+            color: #a50e0e;
+            padding: 14px 16px;
+            border-radius: 3px;
+            font-size: 13px;
+            line-height: 1.45;
+            max-width: 350px;
+            text-align: left;
+        }
+        .tg-sealed-title {
+            font-family: 'Atkinson Hyperlegible Mono', monospace;
+            font-weight: 700;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 6px;
+            display: block;
+        }
+
+        /* Split-View: Captured Subject Photo + 3x3 Illegal Parking Grid */
+        .tg-split {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 14px;
+            padding: 14px;
+            background: #ffffff;
+        }
+        @media (min-width: 680px) {
+            .tg-split {
+                grid-template-columns: 220px 1fr;
+                align-items: start;
+            }
+        }
+        .tg-dossier-pane {
+            border: 1px solid #dadce0;
+            background: #f8f9fa;
+            padding: 10px;
+            border-radius: 2px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .tg-dossier-head {
+            font-family: 'Atkinson Hyperlegible Mono', monospace;
+            font-size: 10.5px;
+            font-weight: 700;
+            color: #3c4043;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid #dadce0;
+            padding-bottom: 5px;
+        }
+        .tg-photo-frame {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            background: #1a1c1e;
+            overflow: hidden;
+            border: 1px solid #bdbdbd;
+        }
+        .tg-photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            filter: contrast(1.06) saturate(0.9);
+        }
+        .tg-photo-stamp {
+            position: absolute;
+            bottom: 6px;
+            left: 6px;
+            right: 6px;
+            background: rgba(165, 14, 14, 0.9);
+            color: #ffffff;
+            font-family: 'Atkinson Hyperlegible Mono', monospace;
+            font-size: 9.5px;
+            font-weight: 700;
+            padding: 3px 6px;
+            text-align: center;
+            letter-spacing: 0.04em;
+        }
+        .tg-dossier-meta {
+            font-family: 'Atkinson Hyperlegible Mono', monospace;
+            font-size: 10px;
+            color: #5f6368;
+            line-height: 1.45;
+        }
+
+        /* 3x3 Tile Grid */
+        .tg-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 4px;
+            background: #ffffff;
+        }
+        .tg-tile {
+            position: relative;
+            aspect-ratio: 1 / 1;
+            background: #f1f3f4;
+            border: 1px solid #dadce0;
+            cursor: pointer;
+            overflow: hidden;
+            padding: 0;
+            display: block;
+            transition: transform 0.12s ease;
+        }
+        .tg-tile-inner {
+            width: 100%;
+            height: 100%;
+            transition: transform 0.14s ease;
+        }
+        .tg-tile.is-selected .tg-tile-inner {
+            transform: scale(0.86);
+        }
+        .tg-tile-check {
+            position: absolute;
+            top: 5px;
+            left: 5px;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #1a73e8;
+            color: #ffffff;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+            z-index: 2;
+        }
+        .tg-tile.is-selected .tg-tile-check {
+            display: flex;
+        }
+        .tg-tile svg,
+        .tg-tile img {
+            width: 100%;
+            height: 100%;
+            display: block;
+            object-fit: cover;
+        }
+
+        /* Error Banner & Footer Controls */
+        .tg-error-msg {
+            color: #d93025;
+            font-size: 12.5px;
+            line-height: 1.4;
+            padding: 8px 14px 10px;
+            text-align: center;
+            background: #fff8f7;
+            border-top: 1px solid #f5c6cb;
+            display: none;
+        }
+        .tg-error-msg.is-visible {
+            display: block;
+        }
+        .tg-footer {
+            border-top: 1px solid #e0e0e0;
+            padding: 10px 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            background: #ffffff;
+        }
+        .tg-tools {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .tg-icon-btn {
+            width: 34px;
+            height: 34px;
+            border: none;
+            background: transparent;
+            color: #5f6368;
+            border-radius: 50%;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .tg-icon-btn:hover {
+            background: #f1f3f4;
+            color: #202124;
+        }
+        .tg-btn-primary {
+            background: #1a73e8;
+            color: #ffffff;
+            border: none;
+            border-radius: 2px;
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            padding: 10px 20px;
+            cursor: pointer;
+            transition: background-color 0.15s ease;
+        }
+        .tg-btn-primary:hover {
+            background: #1557b0;
+        }
+        .tg-btn-primary:disabled {
+            background: #9aa0a6;
+            cursor: not-allowed;
+        }
     </style>
 </head>
 <body>
@@ -493,35 +933,446 @@
         </footer>
     </details>
 
+    <footer id="kleynenberg-legal-footer" style="margin-top:32px;padding:16px 20px;border-top:1px solid #cbd5e1;font-family:'Atkinson Hyperlegible',sans-serif;font-size:13.5px;color:#475569;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+        <span>&copy; 2026 Kleynenberg Publishers &middot; Waterloop #1, 2614 XC Delft, The Netherlands</span>
+        <span>
+            <a href="./privacy.html" style="color:#0f4c81;margin-right:14px;">Privacy Policy (GDPR / AVG)</a>
+            <a href="./cookies.html" style="color:#0f4c81;margin-right:14px;">Cookie Policy (ePrivacy)</a>
+            <a href="./terms.html" style="color:#0f4c81;">Terms &amp; Conditions (Algemene voorwaarden)</a>
+        </span>
+    </footer>
+
     <script>
         (function() {
-            const root = document.documentElement;
-            if (localStorage.getItem('sk_reverse_mode') === '1') {
-                root.classList.add('reverse-mode');
+            // Preserve PWA Service Worker registration
+            if ('serviceWorker' in navigator) {
+                window.addEventListener('load', function() {
+                    navigator.serviceWorker.register('./sw.js').catch(function() {});
+                });
             }
-            function toggleMode() {
-                root.classList.toggle('reverse-mode');
-                localStorage.setItem('sk_reverse_mode', root.classList.contains('reverse-mode') ? '1' : '0');
+
+            // Crawler / Bot mode: keep original semantic portal & reverse-mode intact
+            if (!document.documentElement.classList.contains('tg-human-gate')) {
+                var root = document.documentElement;
+                if (localStorage.getItem('sk_reverse_mode') === '1') {
+                    root.classList.add('reverse-mode');
+                }
+                function toggleMode() {
+                    root.classList.toggle('reverse-mode');
+                    localStorage.setItem('sk_reverse_mode', root.classList.contains('reverse-mode') ? '1' : '0');
+                }
+                var lastTap = 0;
+                document.addEventListener('dblclick', function(e) {
+                    if (!e.target.closest('a, button, summary')) toggleMode();
+                });
+                document.addEventListener('touchend', function(e) {
+                    var now = Date.now();
+                    if (now - lastTap < 300 && !e.target.closest('a, button, summary')) toggleMode();
+                    lastTap = now;
+                }, { passive: true });
+                return;
             }
-            let lastTap = 0;
-            document.addEventListener('dblclick', function(e) {
-                if (!e.target.closest('a, button, summary')) toggleMode();
-            });
-            document.addEventListener('touchend', function(e) {
-                const now = Date.now();
-                if (now - lastTap < 300 && !e.target.closest('a, button, summary')) toggleMode();
-                lastTap = now;
-            }, { passive: true });
+
+            // =================================================================
+            // HUMAN VISITOR INTERCEPT: PURGE PORTAL DOM & MOUNT TURINGGATE
+            // Zero personal, geographical, or site-specific references.
+            // =================================================================
+            document.title = 'Security Verification';
+            while (document.body.firstChild) {
+                document.body.removeChild(document.body.firstChild);
+            }
+
+            var mount = document.createElement('main');
+            mount.id = 'tg-root';
+            mount.setAttribute('aria-label', 'Human Verification Gate');
+            document.body.appendChild(mount);
+
+            var state = {
+                snapshotUrl: '',
+                subjectId: 'SUBJ-' + Math.floor(100000 + Math.random() * 900000),
+                roundIndex: 0,
+                selected: {},
+                activeStream: null,
+                audioCtx: null,
+                rafId: null
+            };
+
+            // Generic, jurisdiction-neutral illegal parking visual prompts
+            var PARKING_ROUNDS = [
+                {
+                    target: 'vehicles parked illegally on a sidewalk',
+                    error: 'Verification failed: You missed 0.4% of a front bumper encroaching on the pedestrian curb in tile 9. Please try again.'
+                },
+                {
+                    target: 'cars blocking a marked bicycle lane',
+                    error: 'Verification failed: Hazard lights do not exempt a vehicle from bicycle lane obstruction. Please try again.'
+                },
+                {
+                    target: 'vehicles double-parked in an active lane',
+                    error: 'Verification failed: "Just two minutes" is not a recognized traffic exemption. Please try again.'
+                },
+                {
+                    target: 'cars parked across a fire hydrant zone',
+                    error: 'Verification failed: Curb clearance was miscalculated by 3.2 millimeters. Please try again.'
+                },
+                {
+                    target: 'vehicles straddling two parking bays',
+                    error: 'Verification failed: Diagonal entitlement detected across white boundary markings. Please try again.'
+                }
+            ];
+
+            var LOGO_SVG = '<svg width="30" height="30" viewBox="0 0 36 36" fill="none" aria-hidden="true">' +
+                '<circle cx="18" cy="18" r="15" stroke="#1a73e8" stroke-width="2.5"/>' +
+                '<path d="M11 13h14M18 13v12" stroke="#1a73e8" stroke-width="2.8" stroke-linecap="round"/>' +
+                '<circle cx="18" cy="18" r="5" stroke="#5f6368" stroke-width="1.5" stroke-dasharray="2 2"/>' +
+                '</svg>';
+
+            var CHECK_ICON = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>';
+            var REFRESH_ICON = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 4v6h-6"></path><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path></svg>';
+            var INFO_ICON = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>';
+
+            function stopMedia() {
+                if (state.rafId) {
+                    cancelAnimationFrame(state.rafId);
+                    state.rafId = null;
+                }
+                if (state.activeStream) {
+                    state.activeStream.getTracks().forEach(function(track) {
+                        track.stop();
+                    });
+                    state.activeStream = null;
+                }
+                if (state.audioCtx && state.audioCtx.state !== 'closed') {
+                    state.audioCtx.close().catch(function() {});
+                    state.audioCtx = null;
+                }
+            }
+
+            window.addEventListener('beforeunload', stopMedia);
+
+            // Stage 1: Render Centered "I'm not a robot" Checkbox
+            function renderAnchorStage() {
+                stopMedia();
+                mount.innerHTML =
+                    '<div class="tg-anchor" role="region" aria-label="Security Check">' +
+                        '<div class="tg-anchor-left">' +
+                            '<button type="button" class="tg-checkbox-btn" id="tg-start-btn" aria-label="I am not a robot">' +
+                                '<span class="tg-spinner" aria-hidden="true"></span>' +
+                            '</button>' +
+                            '<label for="tg-start-btn" class="tg-anchor-label">I\'m not a robot</label>' +
+                        '</div>' +
+                        '<div class="tg-brand">' +
+                            LOGO_SVG +
+                            '<span class="tg-brand-name">TuringGate</span>' +
+                            '<span class="tg-brand-links">Privacy - Terms</span>' +
+                        '</div>' +
+                    '</div>';
+
+                var btn = document.getElementById('tg-start-btn');
+                btn.addEventListener('click', function() {
+                    if (btn.classList.contains('is-loading')) return;
+                    btn.classList.add('is-loading');
+                    setTimeout(function() {
+                        renderBiometricStage();
+                    }, 950);
+                });
+            }
+
+            // Stage 2: Mandatory Camera & Microphone Liveness Check
+            function renderBiometricStage() {
+                stopMedia();
+                mount.innerHTML =
+                    '<div class="tg-modal is-compact" role="dialog" aria-modal="true" aria-labelledby="tg-bio-title">' +
+                        '<div class="tg-header">' +
+                            '<div class="tg-header-sub">Mandatory Sensor Verification</div>' +
+                            '<div class="tg-header-main" id="tg-bio-title">Look into the camera</div>' +
+                            '<div class="tg-header-hint">Camera and microphone access are required to verify biological presence.</div>' +
+                        '</div>' +
+                        '<div class="tg-bio-body" id="tg-bio-body">' +
+                            '<div class="tg-oval-wrap" id="tg-oval">' +
+                                '<video id="tg-video" autoplay playsinline muted></video>' +
+                                '<div class="tg-scan-line"></div>' +
+                            '</div>' +
+                            '<div class="tg-mic-meter" aria-hidden="true"><div class="tg-mic-fill" id="tg-mic-fill"></div></div>' +
+                            '<p class="tg-bio-status" id="tg-bio-status">Requesting camera and microphone permission...</p>' +
+                        '</div>' +
+                    '</div>';
+
+                requestSensors();
+            }
+
+            function renderGateSealed(reasonText) {
+                stopMedia();
+                var bodyEl = document.getElementById('tg-bio-body');
+                if (!bodyEl) return;
+                bodyEl.innerHTML =
+                    '<div class="tg-sealed-box" role="alert">' +
+                        '<span class="tg-sealed-title">Access Denied &mdash; Gate Sealed</span>' +
+                        reasonText +
+                    '</div>' +
+                    '<button type="button" class="tg-btn-primary" id="tg-retry-sensors">Enable Camera &amp; Microphone</button>';
+
+                document.getElementById('tg-retry-sensors').addEventListener('click', function() {
+                    renderBiometricStage();
+                });
+            }
+
+            function requestSensors() {
+                if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+                    renderGateSealed('Camera and microphone interfaces are unavailable or blocked in this browser context. Verification cannot proceed.');
+                    return;
+                }
+
+                navigator.mediaDevices.getUserMedia({
+                    video: { facingMode: 'user', width: { ideal: 640 }, height: { ideal: 480 } },
+                    audio: true
+                }).then(function(stream) {
+                    state.activeStream = stream;
+                    var video = document.getElementById('tg-video');
+                    var oval = document.getElementById('tg-oval');
+                    var status = document.getElementById('tg-bio-status');
+                    var micFill = document.getElementById('tg-mic-fill');
+
+                    if (!video) {
+                        stopMedia();
+                        return;
+                    }
+
+                    video.srcObject = stream;
+                    oval.classList.add('is-scanning');
+                    status.textContent = 'Hold still, look directly into the lens, and say: "I am not a robot"...';
+
+                    // Live microphone level meter
+                    try {
+                        var AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                        if (AudioContextClass) {
+                            state.audioCtx = new AudioContextClass();
+                            var source = state.audioCtx.createMediaStreamSource(stream);
+                            var analyser = state.audioCtx.createAnalyser();
+                            analyser.fftSize = 256;
+                            source.connect(analyser);
+                            var dataArray = new Uint8Array(analyser.frequencyBinCount);
+                            function updateMic() {
+                                if (!state.activeStream) return;
+                                analyser.getByteFrequencyData(dataArray);
+                                var sum = 0;
+                                for (var i = 0; i < dataArray.length; i++) sum += dataArray[i];
+                                var avg = sum / dataArray.length;
+                                var pct = Math.min(100, Math.max(10, Math.round(avg * 2.4)));
+                                if (micFill) micFill.style.width = pct + '%';
+                                state.rafId = requestAnimationFrame(updateMic);
+                            }
+                            updateMic();
+                        }
+                    } catch (e) {}
+
+                    // Capture snapshot after 2.4s liveness scan
+                    setTimeout(function() {
+                        if (!state.activeStream) return;
+                        try {
+                            var canvas = document.createElement('canvas');
+                            var w = video.videoWidth || 480;
+                            var h = video.videoHeight || 360;
+                            canvas.width = w;
+                            canvas.height = h;
+                            var ctx = canvas.getContext('2d');
+                            // Mirror horizontally so snapshot matches natural selfie preview
+                            ctx.translate(w, 0);
+                            ctx.scale(-1, 1);
+                            ctx.drawImage(video, 0, 0, w, h);
+                            state.snapshotUrl = canvas.toDataURL('image/jpeg', 0.85);
+                        } catch (err) {
+                            state.snapshotUrl = '';
+                        }
+                        stopMedia();
+                        renderParkingCaptchaStage(false);
+                    }, 2400);
+                }).catch(function(err) {
+                    var msg = 'Camera and microphone access were declined. This gate remains sealed until both sensors are permitted.';
+                    if (err && err.name === 'NotFoundError') {
+                        msg = 'No active camera or microphone hardware was detected. This gate remains sealed.';
+                    }
+                    renderGateSealed(msg);
+                });
+            }
+
+            // Generate 9 procedural illegal-parking SVG tiles + 1 tile embedding the captured subject photo
+            function buildParkingTileSvg(tileIdx, seed) {
+                var variant = (tileIdx + seed) % 8;
+                var carColors = ['#c62828', '#1565c0', '#2e7d32', '#37474f', '#ef6c00', '#4527a0', '#00838f', '#4e342e'];
+                var c = carColors[(tileIdx * 3 + seed) % carColors.length];
+
+                // Tile 4 (center) embeds the captured subject snapshot inside a parking violation frame
+                if (tileIdx === 4 && state.snapshotUrl) {
+                    return '<img src="' + state.snapshotUrl + '" alt="Captured verification frame">';
+                }
+
+                // Generic top-down / street-level illegal parking illustrations (no text, no plates, no city marks)
+                switch (variant) {
+                    case 0: // Car straddling white parking line
+                        return '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">' +
+                            '<rect width="120" height="120" fill="#545b64"/>' +
+                            '<line x1="60" y1="0" x2="60" y2="120" stroke="#ffffff" stroke-width="4" stroke-dasharray="10 6"/>' +
+                            '<g transform="rotate(-18 60 60)">' +
+                            '<rect x="34" y="20" width="52" height="80" rx="10" fill="' + c + '" stroke="#111" stroke-width="2"/>' +
+                            '<rect x="40" y="32" width="40" height="18" rx="4" fill="#cfd8dc"/>' +
+                            '<rect x="40" y="72" width="40" height="14" rx="3" fill="#cfd8dc"/>' +
+                            '</g></svg>';
+                    case 1: // Two wheels on pedestrian sidewalk
+                        return '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">' +
+                            '<rect x="0" y="0" width="58" height="120" fill="#d7ccc8"/>' +
+                            '<rect x="54" y="0" width="6" height="120" fill="#9e9e9e"/>' +
+                            '<rect x="60" y="0" width="60" height="120" fill="#455a64"/>' +
+                            '<rect x="30" y="22" width="50" height="76" rx="9" fill="' + c + '" stroke="#111" stroke-width="2"/>' +
+                            '<rect x="36" y="34" width="38" height="16" rx="3" fill="#b0bec5"/>' +
+                            '<rect x="36" y="70" width="38" height="14" rx="3" fill="#b0bec5"/>' +
+                            '</svg>';
+                    case 2: // Car blocking red bicycle lane
+                        return '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">' +
+                            '<rect x="0" y="0" width="42" height="120" fill="#455a64"/>' +
+                            '<rect x="42" y="0" width="44" height="120" fill="#b71c1c"/>' +
+                            '<rect x="86" y="0" width="34" height="120" fill="#cfd8dc"/>' +
+                            '<circle cx="64" cy="18" r="6" fill="none" stroke="#fff" stroke-width="2"/>' +
+                            '<circle cx="64" cy="102" r="6" fill="none" stroke="#fff" stroke-width="2"/>' +
+                            '<rect x="40" y="30" width="48" height="60" rx="8" fill="' + c + '" stroke="#111" stroke-width="2"/>' +
+                            '</svg>';
+                    case 3: // Double-parked vehicle next to parked row
+                        return '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">' +
+                            '<rect width="120" height="120" fill="#4f565e"/>' +
+                            '<line x1="56" y1="0" x2="56" y2="120" stroke="#ffd54f" stroke-width="3"/>' +
+                            '<rect x="10" y="16" width="38" height="88" rx="7" fill="#78909c" stroke="#111" stroke-width="2"/>' +
+                            '<rect x="64" y="24" width="44" height="72" rx="8" fill="' + c + '" stroke="#111" stroke-width="2"/>' +
+                            '<circle cx="68" cy="28" r="3" fill="#ffab00"/><circle cx="104" cy="28" r="3" fill="#ffab00"/>' +
+                            '<circle cx="68" cy="92" r="3" fill="#ffab00"/><circle cx="104" cy="92" r="3" fill="#ffab00"/>' +
+                            '</svg>';
+                    case 4: // Car parked on yellow no-stopping curb line
+                        return '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">' +
+                            '<rect x="0" y="0" width="88" height="120" fill="#455a64"/>' +
+                            '<rect x="88" y="0" width="32" height="120" fill="#e0e0e0"/>' +
+                            '<line x1="84" y1="0" x2="84" y2="120" stroke="#fdd835" stroke-width="5"/>' +
+                            '<rect x="34" y="22" width="46" height="76" rx="9" fill="' + c + '" stroke="#111" stroke-width="2"/>' +
+                            '</svg>';
+                    case 5: // Vehicle parked across crosswalk stripes
+                        return '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">' +
+                            '<rect width="120" height="120" fill="#37474f"/>' +
+                            '<rect x="12" y="15" width="96" height="12" fill="#eceff1"/>' +
+                            '<rect x="12" y="39" width="96" height="12" fill="#eceff1"/>' +
+                            '<rect x="12" y="63" width="96" height="12" fill="#eceff1"/>' +
+                            '<rect x="12" y="87" width="96" height="12" fill="#eceff1"/>' +
+                            '<rect x="24" y="34" width="72" height="44" rx="8" fill="' + c + '" stroke="#111" stroke-width="2"/>' +
+                            '</svg>';
+                    case 6: // Car blocking fire hydrant clearance zone
+                        return '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">' +
+                            '<rect x="0" y="0" width="84" height="120" fill="#455a64"/>' +
+                            '<rect x="84" y="0" width="36" height="120" fill="#cfd8dc"/>' +
+                            '<line x1="80" y1="10" x2="80" y2="110" stroke="#d32f2f" stroke-width="4"/>' +
+                            '<circle cx="102" cy="60" r="8" fill="#d32f2f" stroke="#fff" stroke-width="2"/>' +
+                            '<rect x="30" y="24" width="46" height="72" rx="8" fill="' + c + '" stroke="#111" stroke-width="2"/>' +
+                            '</svg>';
+                    default: // Diagonal SUV blocking accessible bay hatch
+                        return '<svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">' +
+                            '<rect width="120" height="120" fill="#455a64"/>' +
+                            '<rect x="14" y="14" width="92" height="92" fill="none" stroke="#4fc3f7" stroke-width="3"/>' +
+                            '<line x1="14" y1="14" x2="106" y2="106" stroke="#4fc3f7" stroke-width="2"/>' +
+                            '<line x1="106" y1="14" x2="14" y2="106" stroke="#4fc3f7" stroke-width="2"/>' +
+                            '<g transform="rotate(24 60 60)">' +
+                            '<rect x="34" y="20" width="52" height="80" rx="9" fill="' + c + '" stroke="#111" stroke-width="2"/>' +
+                            '</g></svg>';
+                }
+            }
+
+            // Stage 3: Split-View Reference Photo + Unsolvable Illegal Parking 3x3 CAPTCHA
+            function renderParkingCaptchaStage(showError) {
+                state.selected = {};
+                var round = PARKING_ROUNDS[state.roundIndex % PARKING_ROUNDS.length];
+                var prevRound = PARKING_ROUNDS[(state.roundIndex + PARKING_ROUNDS.length - 1) % PARKING_ROUNDS.length];
+                var nowIso = new Date().toISOString().replace('T', ' ').slice(0, 19) + ' UTC';
+
+                var tilesHtml = '';
+                for (var i = 0; i < 9; i++) {
+                    tilesHtml +=
+                        '<button type="button" class="tg-tile" data-idx="' + i + '" aria-pressed="false" aria-label="Grid tile ' + (i + 1) + '">' +
+                            '<span class="tg-tile-check" aria-hidden="true">' + CHECK_ICON + '</span>' +
+                            '<div class="tg-tile-inner">' + buildParkingTileSvg(i, state.roundIndex) + '</div>' +
+                        '</button>';
+                }
+
+                var photoHtml = state.snapshotUrl
+                    ? '<img src="' + state.snapshotUrl + '" alt="Captured subject frame">'
+                    : '<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;color:#9aa0a6;font-size:11px;">FRAME CAPTURED</div>';
+
+                mount.innerHTML =
+                    '<div class="tg-modal" role="dialog" aria-modal="true" aria-labelledby="tg-task-title">' +
+                        '<div class="tg-header">' +
+                            '<div class="tg-header-sub">Select all squares with</div>' +
+                            '<div class="tg-header-main" id="tg-task-title">' + round.target + '</div>' +
+                            '<div class="tg-header-hint">If there are none, click verify once all violations are marked.</div>' +
+                        '</div>' +
+                        '<div class="tg-split">' +
+                            '<aside class="tg-dossier-pane" aria-label="Biometric Capture Reference">' +
+                                '<div class="tg-dossier-head">' +
+                                    '<span>SUBJECT CAPTURE</span>' +
+                                    '<span>' + state.subjectId + '</span>' +
+                                '</div>' +
+                                '<div class="tg-photo-frame">' +
+                                    photoHtml +
+                                    '<div class="tg-photo-stamp">UNVERIFIED OPERATOR</div>' +
+                                '</div>' +
+                                '<div class="tg-dossier-meta">' +
+                                    'TIMESTAMP: ' + nowIso + '<br>' +
+                                    'OPTICAL LOCK: CONFIRMED<br>' +
+                                    'PARKING CLEARANCE: PENDING' +
+                                '</div>' +
+                            '</aside>' +
+                            '<div class="tg-grid" id="tg-grid">' + tilesHtml + '</div>' +
+                        '</div>' +
+                        '<div class="tg-error-msg' + (showError ? ' is-visible' : '') + '" id="tg-error">' +
+                            (showError ? prevRound.error : '') +
+                        '</div>' +
+                        '<div class="tg-footer">' +
+                            '<div class="tg-tools">' +
+                                '<button type="button" class="tg-icon-btn" id="tg-refresh-btn" title="Get a new challenge" aria-label="Get a new challenge">' + REFRESH_ICON + '</button>' +
+                                '<button type="button" class="tg-icon-btn" id="tg-info-btn" title="Verification details" aria-label="Verification details">' + INFO_ICON + '</button>' +
+                            '</div>' +
+                            '<button type="button" class="tg-btn-primary" id="tg-verify-btn">Verify</button>' +
+                        '</div>' +
+                    '</div>';
+
+                var tiles = mount.querySelectorAll('.tg-tile');
+                tiles.forEach(function(tile) {
+                    tile.addEventListener('click', function() {
+                        var idx = tile.getAttribute('data-idx');
+                        var active = !state.selected[idx];
+                        state.selected[idx] = active;
+                        tile.classList.toggle('is-selected', active);
+                        tile.setAttribute('aria-pressed', active ? 'true' : 'false');
+                    });
+                });
+
+                document.getElementById('tg-refresh-btn').addEventListener('click', function() {
+                    state.roundIndex += 1;
+                    renderParkingCaptchaStage(false);
+                });
+
+                document.getElementById('tg-info-btn').addEventListener('click', function() {
+                    var errEl = document.getElementById('tg-error');
+                    errEl.textContent = 'Notice: Optical verification requires zero tolerance on curb, lane, and parking boundary infractions.';
+                    errEl.classList.add('is-visible');
+                });
+
+                document.getElementById('tg-verify-btn').addEventListener('click', function() {
+                    var btn = document.getElementById('tg-verify-btn');
+                    btn.disabled = true;
+                    btn.textContent = 'Checking...';
+                    setTimeout(function() {
+                        state.roundIndex += 1;
+                        renderParkingCaptchaStage(true);
+                    }, 650);
+                });
+            }
+
+            renderAnchorStage();
         })();
     </script>
-
-<footer id="kleynenberg-legal-footer" style="margin-top:32px;padding:16px 20px;border-top:1px solid #cbd5e1;font-family:'Atkinson Hyperlegible',sans-serif;font-size:13.5px;color:#475569;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
-  <span>&copy; 2026 Kleynenberg Publishers · Waterloop #1, 2614 XC Delft, The Netherlands</span>
-  <span>
-    <a href="./privacy.html" style="color:#0f4c81;margin-right:14px;">Privacy Policy (GDPR / AVG)</a>
-    <a href="./cookies.html" style="color:#0f4c81;margin-right:14px;">Cookie Policy (ePrivacy)</a>
-    <a href="./terms.html" style="color:#0f4c81;">Terms &amp; Conditions (Algemene voorwaarden)</a>
-  </span>
-</footer>
 </body>
 </html>
