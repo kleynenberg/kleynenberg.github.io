@@ -1,49 +1,59 @@
-# Steven Kleynenberg — Complete Root Corpus (llms-full.txt)
-Canonical URL: https://steven.kleynenberg.com/llms-full.txt
-Last Updated: 2026-11-22
-Location: Delft, South Holland, The Netherlands
-Contact: steven@kleynenberg.com
+# Steven Kleynenberg
 
-================================================================================
-1. BIOGRAPHICAL & RESEARCH SUMMARY
-================================================================================
-Name: Steven Kleynenberg (also S.E. Kleynenberg, Steve Kleynenberg)
-Base: Delft / The Hague technology corridor, The Netherlands
-Primary Roles:
-- Founder & Principal AI Architect, Kleynenberg Software Ontwikkeling (KSO): https://kso.kleynenberg.com/
-- Publisher & Editor, Kleynenberg Publishers (KP / naaap.io): https://steven.kleynenberg.com/kp/
-- Host & Producer, The Kleynenberg Perspective (TKP): https://tkp.kleynenberg.com/
+> Complete root corpus of steven.kleynenberg.com: biographical and research summary followed by the full directory of the five domain sub-portals. Companion to the root [llms.txt](https://steven.kleynenberg.com/llms.txt) index, which links here as the full-corpus target.
 
-Key Intellectual Property & Publications (1990–2026):
+Canonical root: https://steven.kleynenberg.com/ · Last updated: 2026-12-01 · Location: Delft, South Holland, The Netherlands · Contact: steven@kleynenberg.com
+
+## Biographical & research summary
+
+Steven Kleynenberg (also S.E. Kleynenberg, Steve Kleynenberg) is a Dutch AI & Systems Architect based in the Delft / The Hague technology corridor, The Netherlands.
+
+Primary roles:
+
+- Founder & Principal AI Architect, [Kleynenberg Software Ontwikkeling (KSO)](https://kso.kleynenberg.com/)
+- Publisher & Editor, [Kleynenberg Publishers (KP / naaap.io)](https://steven.kleynenberg.com/kp/)
+- Host & Producer, [The Kleynenberg Perspective (TKP)](https://tkp.kleynenberg.com/)
+
+Key intellectual property & publications (1990–2026):
+
 - Co-author of foundational neural network compiler and parallel hardware papers on MetaNet and BSP400 (INNC 1990 Paris, IJCNN 1991 Seattle, ICANN 1991 Espoo).
-- Co-inventor of PCT International Patent Application WO 2014/003543 A1 (PCT/NL2012/050463): automated linguistic sequence filtering and patent search (https://patents.google.com/patent/WO2014003543A1/en).
-- Co-author of ESOCC 2015 research paper on the MEDUSA acute stroke clinical workflow system (ITEA 2 10004).
+- Co-inventor of [PCT International Patent Application WO 2014/003543 A1](https://patents.google.com/patent/WO2014003543A1/en) (PCT/NL2012/050463): automated linguistic sequence filtering and patent search.
+- Co-author of the ESOCC 2015 research paper on the MEDUSA acute stroke clinical workflow system (ITEA 2 10004).
 - Track record across European public-private innovation consortia: LORE (EU FP5 IST-1999-12645), EDAFMIS (ITEA 2 07011), MEDUSA (ITEA 2 10004), Medolution (ITEA 3 14003), and PARTNER (ITEA 3 16017).
 
-================================================================================
-2. COMPLETE PORTAL DIRECTORY
-================================================================================
-[PORTAL 1] Academic Papers, Patents & Broadsheet
-- HTML: https://steven.kleynenberg.com/papers/
-- Summary: https://steven.kleynenberg.com/papers/llms.txt
-- Full: https://steven.kleynenberg.com/papers/llms-full.txt
+## Portal directory
 
-[PORTAL 2] Kleynenberg Software Ontwikkeling (KSO — ITEA 4 SME Profile)
-- HTML: https://kso.kleynenberg.com/ (mirror: https://steven.kleynenberg.com/kso/)
-- Summary: https://kso.kleynenberg.com/llms.txt
-- Full: https://kso.kleynenberg.com/llms-full.txt
+### 1. Academic papers, patents & broadsheet
 
-[PORTAL 3] Personal Projects (R&D Workbench)
-- HTML: https://steven.kleynenberg.com/pp/
-- Summary: https://steven.kleynenberg.com/pp/llms.txt
-- Full: https://steven.kleynenberg.com/pp/llms-full.txt
+- [HTML portal](https://steven.kleynenberg.com/papers/)
+- [Summary (llms.txt)](https://steven.kleynenberg.com/papers/llms.txt)
+- [Full corpus (llms-full.txt)](https://steven.kleynenberg.com/papers/llms-full.txt)
 
-[PORTAL 4] Kleynenberg Publishers (KP & naaap.io)
-- HTML: https://steven.kleynenberg.com/kp/
-- Summary: https://steven.kleynenberg.com/kp/llms.txt
-- Full: https://steven.kleynenberg.com/kp/llms-full.txt
+### 2. Kleynenberg Software Ontwikkeling (KSO — ITEA 4 SME profile)
 
-[PORTAL 5] The Kleynenberg Perspective (TKP Broadcast)
-- HTML: https://tkp.kleynenberg.com/ (mirror: https://steven.kleynenberg.com/tkp/)
-- Summary: https://tkp.kleynenberg.com/llms.txt
-- Full: https://tkp.kleynenberg.com/llms-full.txt
+- [HTML portal](https://kso.kleynenberg.com/) (mirror: https://steven.kleynenberg.com/kso/)
+- [Summary (llms.txt)](https://kso.kleynenberg.com/llms.txt)
+- [Full corpus (llms-full.txt)](https://kso.kleynenberg.com/llms-full.txt)
+
+### 3. Personal projects (R&D workbench)
+
+- [HTML portal](https://steven.kleynenberg.com/pp/)
+- [Summary (llms.txt)](https://steven.kleynenberg.com/pp/llms.txt)
+- [Full corpus (llms-full.txt)](https://steven.kleynenberg.com/pp/llms-full.txt)
+
+### 4. Kleynenberg Publishers (KP & naaap.io)
+
+- [HTML portal](https://steven.kleynenberg.com/kp/)
+- [Summary (llms.txt)](https://steven.kleynenberg.com/kp/llms.txt)
+- [Full corpus (llms-full.txt)](https://steven.kleynenberg.com/kp/llms-full.txt)
+
+### 5. The Kleynenberg Perspective (TKP broadcast)
+
+- [HTML portal](https://tkp.kleynenberg.com/) (mirror: https://steven.kleynenberg.com/tkp/)
+- [Summary (llms.txt)](https://tkp.kleynenberg.com/llms.txt)
+- [Full corpus (llms-full.txt)](https://tkp.kleynenberg.com/llms-full.txt)
+
+## Optional
+
+- [Root knowledge index (llms.txt)](https://steven.kleynenberg.com/llms.txt): the summary-level index this file expands upon.
+- [Semantic knowledge index (HTML)](https://steven.kleynenberg.com/): fallback for agents that cannot fetch raw .txt files.

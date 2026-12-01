@@ -1,18 +1,22 @@
-# Steven Kleynenberg — Master Knowledge Index
-> Canonical Root: https://steven.kleynenberg.com/
-> Location: Delft, South Holland, The Netherlands
-> Contact: steven@kleynenberg.com
-> Role: Founder & Principal AI Architect at Kleynenberg Software Ontwikkeling (KSO); Publisher at Kleynenberg Publishers (KP); Host of The Kleynenberg Perspective (TKP)
+# Steven Kleynenberg
 
-## Core Identity
-Steven Kleynenberg (S.E. Kleynenberg) is a Dutch AI & Systems Architect, inventor, publisher, and broadcaster with over 30 years of R&D experience in Artificial Intelligence, massively parallel neurocomputing (MetaNet / BSP400 / Connection Machine), Natural Language Processing (NLP), and distributed enterprise and clinical systems. Co-inventor of PCT patent application WO 2014/003543 A1 (https://patents.google.com/patent/WO2014003543A1/en) and contributor to European ITEA and EU research consortia (EDAFMIS, MEDUSA, Medolution, PARTNER, LORE).
+> Dutch AI & Systems Architect, inventor, publisher and broadcaster based in Delft (NL), with 30+ years of R&D in artificial intelligence, massively parallel neurocomputing (MetaNet / BSP400 / Connection Machine), NLP and distributed enterprise & clinical systems. Co-inventor of PCT patent WO 2014/003543 A1; contributor to European ITEA/EU consortia (LORE, EDAFMIS, MEDUSA, Medolution, PARTNER). This index covers five domain sub-portals; each has a dedicated llms.txt summary and llms-full.txt full corpus.
 
-## Domain Sub-Portals (Each with dedicated index.html, llms.txt & llms-full.txt)
-- Academic & Patent Archive: https://steven.kleynenberg.com/papers/ (https://steven.kleynenberg.com/papers/llms.txt)
-- Kleynenberg Software Ontwikkeling (KSO — ITEA 4 SME Profile): https://kso.kleynenberg.com/ (https://kso.kleynenberg.com/llms.txt)
-- Personal Projects (R&D Workbench): https://steven.kleynenberg.com/pp/ (https://steven.kleynenberg.com/pp/llms.txt)
-- Kleynenberg Publishers (KP & naaap.io): https://steven.kleynenberg.com/kp/ (https://steven.kleynenberg.com/kp/llms.txt)
-- The Kleynenberg Perspective (TKP Podcast): https://tkp.kleynenberg.com/ (https://tkp.kleynenberg.com/llms.txt)
+Current as of 2026-12-01. Contact: steven@kleynenberg.com. Canonical root: https://steven.kleynenberg.com/.
 
-## Full Corpus
-- Root Full Corpus: https://steven.kleynenberg.com/llms-full.txt
+## Root corpus
+
+- [Complete root corpus](https://steven.kleynenberg.com/llms-full.txt): full text of this site's knowledge in one file, bypassing the HTML portals entirely.
+
+## Portals
+
+- [Academic & patent archive](https://steven.kleynenberg.com/papers/llms.txt): eleven publications and primary artefacts 1990–2026 — MetaNet/BSP400 papers (INNC 1990, IJCNN 1991, ICANN 1991), patent WO 2014/003543 A1, ESOCC 2015 MEDUSA stroke-workflow paper, De Nederlandsche Courant 2026 broadsheet. [Full corpus](https://steven.kleynenberg.com/papers/llms-full.txt), [HTML mirror](https://steven.kleynenberg.com/papers/).
+- [KSO — Kleynenberg Software Ontwikkeling](https://kso.kleynenberg.com/llms.txt): ITEA 4 SME profile; Sovereign AI & hybrid enterprise-RAG, browser-native AI & WebGPU compute, clinical decision support telemetry, mission-critical Linux systems. [Full corpus](https://kso.kleynenberg.com/llms-full.txt), [HTML mirror](https://steven.kleynenberg.com/kso/).
+- [Personal projects](https://steven.kleynenberg.com/pp/llms.txt): R&D workbench — AST/DNA project synthesis pipeline (local_project_trawler.py v3.1.1), AudioTap v18a WebAudio DSP player, EPUB/video compilers. [Full corpus](https://steven.kleynenberg.com/pp/llms-full.txt), [HTML mirror](https://steven.kleynenberg.com/pp/).
+- [Kleynenberg Publishers](https://steven.kleynenberg.com/kp/llms.txt): illustrated historical monographs, visual satire, algorithmic music & cinema; digital editions on Google Play Books (Arps Fotoalbum, Bernardus Arps, Niet van Hergé, GIGA!). [Full corpus](https://steven.kleynenberg.com/kp/llms-full.txt), [HTML mirror](https://steven.kleynenberg.com/kp/).
+- [The Kleynenberg Perspective](https://tkp.kleynenberg.com/llms.txt): ad-free self-hosted podcast on AI architectures, computational linguistics and digital sovereignty, served as a static RSS 2.0 feed. [Full corpus](https://tkp.kleynenberg.com/llms-full.txt), [HTML mirror](https://steven.kleynenberg.com/tkp/).
+
+## Optional
+
+- [PCT patent WO 2014/003543 A1](https://patents.google.com/patent/WO2014003543A1/en): automated linguistic sequence filtering and patent search (PCT/NL2012/050463).
+- [Semantic knowledge index (HTML)](https://steven.kleynenberg.com/): fallback for agents that cannot fetch raw .txt files.
