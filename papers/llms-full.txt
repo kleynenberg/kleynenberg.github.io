@@ -1,8 +1,8 @@
 # Steven Kleynenberg — Papers, Patents & Preprints (Full Corpus)
 
-> Complete machine-readable corpus of the research archive at https://steven.kleynenberg.com/papers/: eleven publications and primary artefacts spanning 1990 to 2026, each with full bibliographic metadata, file URLs and abstract. Companion to the summary-level [llms.txt](https://steven.kleynenberg.com/papers/llms.txt) index of the same archive.
+> Complete machine-readable corpus of the research archive at https://steven.kleynenberg.com/papers/: nine publications and primary artefacts spanning 1990 to 2026, each with full bibliographic metadata, file URLs and abstract. Companion to the summary-level [llms.txt](https://steven.kleynenberg.com/papers/llms.txt) index of the same archive.
 
-Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://steven.kleynenberg.com/llms.txt · Author: Steven Kleynenberg (S.E. Kleynenberg, Steven Ernst Kleynenberg) · Affiliations: Kleynenberg Software Ontwikkeling (KSO, https://kso.kleynenberg.com/) & Kleynenberg Publishers (KP, https://steven.kleynenberg.com/kp/), Delft, South Holland, The Netherlands · Last synchronized: 2026-12-01 · Contact: steven@kleynenberg.com
+Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://steven.kleynenberg.com/llms.txt · Author: Steven Kleynenberg (S.E. Kleynenberg, Steven Ernst Kleynenberg) · Affiliations: Kleynenberg Software Ontwikkeling (KSO, https://kso.kleynenberg.com/) & Kleynenberg Publishers (KP, https://steven.kleynenberg.com/kp/), Delft, South Holland, The Netherlands · Last synchronized: 2026-12-17 · Contact: steven@kleynenberg.com
 
 ## 2026 preprints & vector AI reconstructions
 
@@ -48,26 +48,10 @@ Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://s
 - **Original 1991 scan PDF (15 MB):** https://steven.kleynenberg.com/papers/ICANN_1991_BSP400_extending_the_metanet_network_environment_process_control_and_machine_independence.pdf
 - **Abstract:** This paper examines the design of a general, parallel neurosimulator (GPN) capable of supporting evolving neural paradigms and parallel hardware architectures through the MetaNet Network Environment. It frames four core engineering challenges — representation, inter-object dependencies, concurrent process control, and machine independence — and proposes a four-level description hierarchy culminating in a low-level concurrent process representation treated as an ideal virtual parallel machine.
 
-### 5. Algorithmic versus Neural Typographic Taxonomy: A Comprehensive Comparative Evaluation of Deterministic Heuristics and Unsupervised Latent Space
-
-- **Type:** 2026 technical preprint
-- **Author:** Steven Kleynenberg
-- **Date:** 2026-11-22
-- **PDF (221 KB):** https://steven.kleynenberg.com/papers/algorithmic_versus_neural_typographic_taxonomy_a_comprehensive_comparative_evaluation_of_deterministic_heuristics_and_unsupervised_latent_space.pdf
-- **LaTeX source (15 KB):** https://steven.kleynenberg.com/papers/algorithmic_versus_neural_typographic_taxonomy_a_comprehensive_comparative_evaluation_of_deterministic_heuristics_and_unsupervised_latent_space.tex
-- **Abstract:** A comparative empirical study contrasting deterministic geometric contour and stroke-width heuristics against unsupervised neural latent-space embeddings for typographic classification, historical font archival indexing, and structural serif/sans-serif taxonomy.
-
-### 6. De Nederlandsche Courant — 19 November 2026 Special Archival Edition
-
-- **Type:** 2026 archival broadsheet publication
-- **Author & publisher:** Steven Kleynenberg (Kleynenberg Publishers, Delft)
-- **Date:** 2026-11-19
-- **PDF (2.6 MB):** https://steven.kleynenberg.com/papers/De-Nederlandsche-Courant-Steven-Kleynenberg-2026-11-19.pdf
-- **Abstract:** Special archival broadsheet edition published under Kleynenberg Publishers (https://steven.kleynenberg.com/kp/) in Delft, The Netherlands.
 
 ## Peer-reviewed papers & international patents (1990–2015)
 
-### 7. Remote Collaboration, Decision Support, and On-Demand Medical Image Analysis for Acute Stroke Care
+### 5. Remote Collaboration, Decision Support, and On-Demand Medical Image Analysis for Acute Stroke Care
 
 - **Type:** peer-reviewed conference paper
 - **Authors:** Erik J. Smit, Steven E. Kleynenberg, et al.
@@ -75,7 +59,7 @@ Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://s
 - **PDF (425 KB):** https://steven.kleynenberg.com/papers/ESOCC_2015_MEDUSA_lncs_9306_remote_collaboration_decision_support_and_on_demand_medical_image_analysis_for_acute_stroke_care.pdf
 - **Abstract:** Architecture and clinical deployment of the MEDUSA cloud platform enabling real-time remote collaboration, automated quantitative CT perfusion/angiography analysis, and decision support in acute ischemic stroke care.
 
-### 8. Method and System for Automated Linguistic Sequence Filtering and Patent Whitespace Search
+### 6. Method and System for Automated Linguistic Sequence Filtering and Patent Whitespace Search
 
 - **Type:** international patent publication (WIPO / PCT)
 - **Publication number:** WO 2014/003543 A1; application number PCT/NL2012/050463
@@ -85,14 +69,14 @@ Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://s
 - **XML (61 KB):** https://steven.kleynenberg.com/papers/WO2014003543A1_method_and_system_for_automated_linguistic_sequence_filtering_and_patent_whitespace_search_wo_2014_003543_a1_pct_nl2012_050463.xml
 - **Abstract:** Method and system for automated natural-language part-of-speech sequence filtering to extract functional technical concepts and identify innovation whitespace across large patent repositories.
 
-### 9. Extending the MetaNet Network Environment: Process Control and Machine Independence (Original 1991 Scan)
+### 7. Extending the MetaNet Network Environment: Process Control and Machine Independence (Original 1991 Scan)
 
 - **Type:** peer-reviewed conference paper (original scan)
 - **Authors:** Jacob M.J. Murre, Steven E. Kleynenberg
 - **Venue:** Proceedings of the International Conference on Artificial Neural Networks (ICANN-91), pp. 545–550, 1991
 - **PDF (15 MB):** https://steven.kleynenberg.com/papers/ICANN_1991_BSP400_extending_the_metanet_network_environment_process_control_and_machine_independence.pdf
 
-### 10. Integrating the BSP400 neurocomputer with the MetaNet Network Environment (Original 1991 Scan)
+### 8. Integrating the BSP400 neurocomputer with the MetaNet Network Environment (Original 1991 Scan)
 
 - **Type:** peer-reviewed conference paper (original scan)
 - **Authors:** Jacob M.J. Murre, Jan N.H. Heemskerk, Steven E. Kleynenberg, Patrick T.W. Hudson
@@ -100,7 +84,7 @@ Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://s
 - **PDF (373 KB):** https://steven.kleynenberg.com/papers/IJCNN_1991_MetaNet_integrating_the_bsp400_neurocomputer_with_the_metanet_network_environment_neural_networks_1991_1991_ieee_international_joint_conference_on.pdf
 - **OCR text (18 KB):** https://steven.kleynenberg.com/papers/IJCNN_1991_MetaNet_integrating_the_bsp400_neurocomputer_with_the_metanet_network_environment_neural_networks_1991_1991_ieee_international_joint_conference_on.txt
 
-### 11. The MetaNet Network Environment for the development of modular neural networks (Original 1990 Scan)
+### 9. The MetaNet Network Environment for the development of modular neural networks (Original 1990 Scan)
 
 - **Type:** peer-reviewed conference paper (original scan)
 - **Authors:** Jacob M.J. Murre, Steven E. Kleynenberg
