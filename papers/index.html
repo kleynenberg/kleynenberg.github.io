@@ -407,6 +407,13 @@ Description: Single Source of Truth (SSOT) Publications, Preprints, Patents & 20
     }
     footer a { color: var(--accent); }
     .meta a, footer a { overflow-wrap: anywhere; }
+    .card.published { border-left: 6px solid #1a7f37; }
+    .card.preprint { border-left: 6px dashed #d97706; }
+    .card.archival { border-left: 6px solid #6b7280; }
+    .badge-published { background:#dcfce7; color:#14532d; border-color:#1a7f37; }
+    .badge-preprint { background:#fef3c7; color:#78350f; border-color:#d97706; }
+    .badge-archival { background:#e5e7eb; color:#374151; border-color:#6b7280; }
+
   </style>
 </head>
 <body>
@@ -428,9 +435,9 @@ Description: Single Source of Truth (SSOT) Publications, Preprints, Patents & 20
 
   <main>
     <!-- 1. Fractal PWA 2026 -->
-    <article class="card" id="fractal-pwa-2026">
+    <article class="card preprint" id="fractal-pwa-2026">
       <div class="badge-row">
-        <span class="badge">2026 Preprint</span>
+        <span class="badge badge-preprint">PREPRINT — not peer-reviewed</span>
         <span class="badge">DOI: 10.13140/RG.2.2.15845.77289</span>
         <span class="badge">WebGL 2 &amp; Perturbation Theory</span>
       </div>
@@ -462,9 +469,9 @@ Description: Single Source of Truth (SSOT) Publications, Preprints, Patents & 20
     </article>
 
     <!-- 2. IJCNN 1991 BSP400 — 2026 Vector AI Reconstruction -->
-    <article class="card" id="ijcnn-1991-bsp400-ai-reconstructed">
+    <article class="card archival" id="ijcnn-1991-bsp400-ai-reconstructed">
       <div class="badge-row">
-        <span class="badge">2026 Vector AI Reconstruction</span>
+        <span class="badge badge-archival">Archival Reconstruction</span>
         <span class="badge">Author's Re-Typeset Archival Edition</span>
         <span class="badge">IJCNN 1991 (Singapore)</span>
       </div>
@@ -499,9 +506,9 @@ Description: Single Source of Truth (SSOT) Publications, Preprints, Patents & 20
     </article>
 
     <!-- 3. INNC 1990 MetaNet — 2026 Vector AI Reconstruction -->
-    <article class="card" id="innc-1990-metanet-ai-reconstructed">
+    <article class="card archival" id="innc-1990-metanet-ai-reconstructed">
       <div class="badge-row">
-        <span class="badge">2026 Vector AI Reconstruction</span>
+        <span class="badge badge-archival">Archival Reconstruction</span>
         <span class="badge">Author's Re-Typeset Archival Edition</span>
         <span class="badge">INNC 1990 (Paris)</span>
       </div>
@@ -537,9 +544,9 @@ Description: Single Source of Truth (SSOT) Publications, Preprints, Patents & 20
     </article>
 
     <!-- 4. ICANN 1991 Extending MetaNet — 2026 Vector AI Reconstruction -->
-    <article class="card" id="icann-1991-metanet-ai-reconstructed">
+    <article class="card archival" id="icann-1991-metanet-ai-reconstructed">
       <div class="badge-row">
-        <span class="badge">2026 Vector AI Reconstruction</span>
+        <span class="badge badge-archival">Archival Reconstruction</span>
         <span class="badge">ICANN 1991 (Espoo / Helsinki)</span>
       </div>
       <h2>Extending the MetaNet Network Environment: Process Control and Machine Independence (2026 Modern Vector AI Reconstruction)</h2>
@@ -570,7 +577,7 @@ Description: Single Source of Truth (SSOT) Publications, Preprints, Patents & 20
     </article>
 
     <!-- 5. ESOCC 2015 MEDUSA -->
-    <article class="card" id="esocc-2015-medusa">
+    <article class="card published" id="esocc-2015-medusa">
       <div class="badge-row">
         <span class="badge">2015 Peer-Reviewed Paper</span>
         <span class="badge">Springer LNCS 9306</span>
@@ -592,7 +599,7 @@ Description: Single Source of Truth (SSOT) Publications, Preprints, Patents & 20
     </article>
 
     <!-- 6. WO 2014/003543 A1 Patent -->
-    <article class="card" id="wo2014003543a1">
+    <article class="card published" id="wo2014003543a1">
       <div class="badge-row">
         <span class="badge">2014 International Patent (WIPO / PCT)</span>
         <span class="badge">WO 2014/003543 A1</span>
@@ -614,7 +621,7 @@ Description: Single Source of Truth (SSOT) Publications, Preprints, Patents & 20
     </article>
 
     <!-- 7. ICANN 1991 Original Scan -->
-    <article class="card" id="icann-1991-bsp400">
+    <article class="card published" id="icann-1991-bsp400">
       <div class="badge-row">
         <span class="badge">1991 Peer-Reviewed Paper (Original Scan)</span>
         <span class="badge">ICANN-91</span>
@@ -633,7 +640,7 @@ Description: Single Source of Truth (SSOT) Publications, Preprints, Patents & 20
     </article>
 
     <!-- 8. IJCNN 1991 Original Scan -->
-    <article class="card" id="ijcnn-1991-metanet">
+    <article class="card published" id="ijcnn-1991-metanet">
       <div class="badge-row">
         <span class="badge">1991 Peer-Reviewed Paper (Original Scan)</span>
         <span class="badge">IEEE IJCNN '91</span>
@@ -655,7 +662,7 @@ Description: Single Source of Truth (SSOT) Publications, Preprints, Patents & 20
     </article>
 
     <!-- 9. INNC 1990 Original Scan -->
-    <article class="card" id="innc-1990-metanet">
+    <article class="card published" id="innc-1990-metanet">
       <div class="badge-row">
         <span class="badge">1990 Peer-Reviewed Paper (Original Scan)</span>
         <span class="badge">INNC 90 Paris</span>
