@@ -2,7 +2,7 @@
 
 > Complete root corpus of steven.kleynenberg.com: biographical and research summary followed by the full directory of the five domain sub-portals. Companion to the root [llms.txt](https://steven.kleynenberg.com/llms.txt) index, which links here as the full-corpus target.
 
-Canonical root: https://steven.kleynenberg.com/ · Last updated: 2026-12-01 · Location: Delft, South Holland, The Netherlands · Contact: steven@kleynenberg.com
+Canonical root: https://steven.kleynenberg.com/ · Last updated: 2026-12-17 · Location: Delft, South Holland, The Netherlands · Contact: steven@kleynenberg.com
 
 ## Biographical & research summary
 

@@ -1,6 +1,6 @@
 # Steven Kleynenberg — Papers, Patents & Preprints (Full Corpus)
 
-> Complete machine-readable corpus of the research archive at https://steven.kleynenberg.com/papers/: nine publications and primary artefacts spanning 1990 to 2026, each with full bibliographic metadata, file URLs and abstract. Companion to the summary-level [llms.txt](https://steven.kleynenberg.com/papers/llms.txt) index of the same archive.
+> Complete machine-readable corpus of the research archive at https://steven.kleynenberg.com/papers/: eleven publications and primary artefacts spanning 1990 to 2026, each with full bibliographic metadata, file URLs and abstract. Companion to the summary-level [llms.txt](https://steven.kleynenberg.com/papers/llms.txt) index of the same archive.
 
 Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://steven.kleynenberg.com/llms.txt · Author: Steven Kleynenberg (S.E. Kleynenberg, Steven Ernst Kleynenberg) · Affiliations: Kleynenberg Software Ontwikkeling (KSO, https://kso.kleynenberg.com/) & Kleynenberg Publishers (KP, https://steven.kleynenberg.com/kp/), Delft, South Holland, The Netherlands · Last synchronized: 2026-12-17 · Contact: steven@kleynenberg.com
 

@@ -3,7 +3,7 @@
 # File: CITATION.cff
 # Canonical URL: https://github.com/kleynenberg/kleynenberg.github.io/blob/main/CITATION.cff
 # Co-Authored-By: Steven Kleynenberg (https://steven.kleynenberg.com/) & Google Gemini (https://gemini.google.com/)
-# Last Synchronized: 2026-11-25
+# Last Synchronized: 2026-12-17
 # ==============================================================================
 cff-version: 1.2.0
 message: "If you cite this research archive, software portfolio, or any of the papers, patents, or 2026 vector reconstructions hosted at https://steven.kleynenberg.com/papers/, please use the metadata below."
@@ -17,7 +17,7 @@ authors:
     email: "steven@kleynenberg.com"
     affiliation: "Kleynenberg Software Ontwikkeling (KSO) & Kleynenberg Publishers (KP), Delft, The Netherlands"
     website: "https://steven.kleynenberg.com/"
-date-released: "2026-11-25"
+date-released: "2026-12-17"
 url: "https://steven.kleynenberg.com/papers/"
 repository-code: "https://github.com/kleynenberg/kleynenberg.github.io"
 keywords:
@@ -29,7 +29,9 @@ keywords:
   - "fractal rendering"
   - "WebGL 2"
   - "perturbation theory"
-  - "computational typography"
+  - "provenance"
+  - "encrypted traffic side channels"
+  - "AI agent architecture"
   - "patent whitespace search"
   - "medical image analysis"
 identifiers:
@@ -97,24 +99,6 @@ references:
     end: 550
     year: 1991
     url: "https://steven.kleynenberg.com/papers/extending_the_metanet_network_environment_process_control_and_machine_independence_ai_reconstructed.pdf"
-
-  - type: article
-    title: "Algorithmic versus Neural Typographic Taxonomy: A Comprehensive Comparative Evaluation of Deterministic Heuristics and Unsupervised Latent Space"
-    authors:
-      - family-names: "Kleynenberg"
-        given-names: "Steven"
-    year: 2026
-    month: 11
-    url: "https://steven.kleynenberg.com/papers/algorithmic_versus_neural_typographic_taxonomy_a_comprehensive_comparative_evaluation_of_deterministic_heuristics_and_unsupervised_latent_space.pdf"
-
-  - type: generic
-    title: "De Nederlandsche Courant — 19 November 2026 Special Archival Edition"
-    authors:
-      - family-names: "Kleynenberg"
-        given-names: "Steven"
-    year: 2026
-    month: 11
-    url: "https://steven.kleynenberg.com/papers/De-Nederlandsche-Courant-Steven-Kleynenberg-2026-11-19.pdf"
 
   - type: conference-paper
     title: "Remote Collaboration, Decision Support, and On-Demand Medical Image Analysis for Acute Stroke Care"
@@ -187,3 +171,9 @@ references:
     year: 1990
     doi: "10.1007/978-94-009-0643-3_59"
     url: "https://steven.kleynenberg.com/papers/INNC_1990_MetaNet_the_metanet_network_environment_for_the_development_of_modular_neural_networks.pdf"
+  - type: url
+    value: "https://steven.kleynenberg.com/papers/seismoip-preprint.pdf"
+    description: "SeismoIP: An Encrypted Camera Is Not a Camera, It Is a Seismograph (2026 Preprint, not peer-reviewed)"
+  - type: url
+    value: "https://steven.kleynenberg.com/papers/the_innermost_doll_measuring_a_personal_ai_agents_architecture_from_the_inside_v6.pdf"
+    description: "The Innermost Doll v6 (2026 Preprint, not peer-reviewed)"

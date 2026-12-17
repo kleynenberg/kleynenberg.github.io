@@ -2,7 +2,7 @@
 
 > Dutch AI & Systems Architect, inventor, publisher and broadcaster based in Delft (NL), with 30+ years of R&D in artificial intelligence, massively parallel neurocomputing (MetaNet / BSP400 / Connection Machine), NLP and distributed enterprise & clinical systems. Co-inventor of PCT patent WO 2014/003543 A1; contributor to European ITEA/EU consortia (LORE, EDAFMIS, MEDUSA, Medolution, PARTNER). This index covers five domain sub-portals; each has a dedicated llms.txt summary and llms-full.txt full corpus.
 
-Current as of 2026-12-01. Contact: steven@kleynenberg.com. Canonical root: https://steven.kleynenberg.com/.
+Current as of 2026-12-17. Contact: steven@kleynenberg.com. Canonical root: https://steven.kleynenberg.com/.
 
 ## Root corpus
 
@@ -10,7 +10,7 @@ Current as of 2026-12-01. Contact: steven@kleynenberg.com. Canonical root: https
 
 ## Portals
 
-- [Academic & patent archive](https://steven.kleynenberg.com/papers/llms.txt): eleven publications and primary artefacts 1990–2026 — MetaNet/BSP400 papers (INNC 1990, IJCNN 1991, ICANN 1991), patent WO 2014/003543 A1, ESOCC 2015 MEDUSA stroke-workflow paper, De Nederlandsche Courant 2026 broadsheet. [Full corpus](https://steven.kleynenberg.com/papers/llms-full.txt), [HTML mirror](https://steven.kleynenberg.com/papers/).
+- [Academic & patent archive](https://steven.kleynenberg.com/papers/llms.txt): eleven publications and primary artefacts 1990–2026 — MetaNet/BSP400 papers (INNC 1990, IJCNN 1991, ICANN 1991), patent WO 2014/003543 A1, ESOCC 2015 MEDUSA stroke-workflow paper, SeismoIP and The Innermost Doll v6 preprints (not peer-reviewed). [Full corpus](https://steven.kleynenberg.com/papers/llms-full.txt), [HTML mirror](https://steven.kleynenberg.com/papers/).
 - [KSO — Kleynenberg Software Ontwikkeling](https://kso.kleynenberg.com/llms.txt): ITEA 4 SME profile; Sovereign AI & hybrid enterprise-RAG, browser-native AI & WebGPU compute, clinical decision support telemetry, mission-critical Linux systems. [Full corpus](https://kso.kleynenberg.com/llms-full.txt), [HTML mirror](https://steven.kleynenberg.com/kso/).
 - [Personal projects](https://steven.kleynenberg.com/pp/llms.txt): R&D workbench — AST/DNA project synthesis pipeline (local_project_trawler.py v3.1.1), AudioTap v18a WebAudio DSP player, EPUB/video compilers. [Full corpus](https://steven.kleynenberg.com/pp/llms-full.txt), [HTML mirror](https://steven.kleynenberg.com/pp/).
 - [Kleynenberg Publishers](https://steven.kleynenberg.com/kp/llms.txt): illustrated historical monographs, visual satire, algorithmic music & cinema; digital editions on Google Play Books (Arps Fotoalbum, Bernardus Arps, Niet van Hergé, GIGA!). [Full corpus](https://steven.kleynenberg.com/kp/llms-full.txt), [HTML mirror](https://steven.kleynenberg.com/kp/).
