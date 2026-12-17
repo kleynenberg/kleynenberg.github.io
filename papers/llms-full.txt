@@ -97,3 +97,11 @@ Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://s
 - [Master portal index (HTML)](https://steven.kleynenberg.com/papers/): human-facing portal page.
 - [Citation metadata (CITATION.cff)](https://github.com/kleynenberg/kleynenberg.github.io/blob/main/CITATION.cff): machine-readable citation file.
 - [Root knowledge index (llms.txt)](https://steven.kleynenberg.com/llms.txt): master index of all five sub-portals.
+
+## 10. SeismoIP: An Encrypted Camera Is Not a Camera, It Is a Seismograph
+Type: PREPRINT, not peer-reviewed. Authors: Steven Kleynenberg, with Muse (Meta AI), disclosed collaborator. Date: 2026-12-12. PDF: https://steven.kleynenberg.com/papers/seismoip-preprint.pdf
+Abstract: Passive 802.11 telemetry from a consumer IP camera; frame lengths, burst pacing and entropy survive encryption, content and identity do not. Counting video-burst packets per second turns the camera into a seismograph. No decryption, no identity claims.
+
+## 11. The Innermost Doll: Measuring a Personal AI Agent's Architecture from the Inside
+Type: PREPRINT v6, not peer-reviewed. Authors: Steven Kleynenberg, with Muse and Claude, disclosed collaborators. Date: 2026-12-15. PDF: https://steven.kleynenberg.com/papers/the_innermost_doll_measuring_a_personal_ai_agents_architecture_from_the_inside_v6.pdf
+Abstract: Nested architecture of a personal AI agent measured from inside; measured, inferred and told kept apart; document traceroute and agent-routing manifest. No output, no claim.
