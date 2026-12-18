@@ -1,0 +1,1 @@
+const C='simsim-shell-v1';self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(['./','./index.html','./manifest.webmanifest']))));self.addEventListener('fetch',e=>{if(e.request.url.includes('status.json'))return;e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request)))});
