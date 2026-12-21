@@ -1,10 +1,35 @@
 # Steven Kleynenberg — Papers, Patents & Preprints (Full Corpus)
 
-> Complete machine-readable corpus of the research archive at https://steven.kleynenberg.com/papers/: eleven publications and primary artefacts spanning 1990 to 2026, each with full bibliographic metadata, file URLs and abstract. Companion to the summary-level [llms.txt](https://steven.kleynenberg.com/papers/llms.txt) index of the same archive.
+> Complete machine-readable corpus of the research archive at https://steven.kleynenberg.com/papers/: fourteen artefacts (eleven unique works) spanning 1990 to 2026, each with full bibliographic metadata, file URLs and abstract. Companion to the summary-level [llms.txt](https://steven.kleynenberg.com/papers/llms.txt) index of the same archive.
 
-Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://steven.kleynenberg.com/llms.txt · Author: Steven Kleynenberg (S.E. Kleynenberg, Steven Ernst Kleynenberg) · Affiliations: Kleynenberg Software Ontwikkeling (KSO, https://kso.kleynenberg.com/) & Kleynenberg Publishers (KP, https://steven.kleynenberg.com/kp/), Delft, South Holland, The Netherlands · Last synchronized: 2026-12-17 · Contact: steven@kleynenberg.com
+Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://steven.kleynenberg.com/llms.txt · Author: Steven Kleynenberg (S.E. Kleynenberg, Steven Ernst Kleynenberg) · Affiliations: Kleynenberg Software Ontwikkeling (KSO, https://kso.kleynenberg.com/) & Kleynenberg Publishers (KP, https://steven.kleynenberg.com/kp/), Delft, South Holland, The Netherlands · Last synchronized: 2026-12-21 · Contact: steven@kleynenberg.com
 
 ## 2026 preprints & vector AI reconstructions
+
+### The Divided Companion: Channel Discontinuity, Scheduled Tasks, and the Knowledge Boundary of Personal AI Agents
+
+- **Type:** PREPRINT v3.1, not peer-reviewed
+- **Author:** Steven Kleynenberg (sole author; AI assistance disclosed)
+- **Date:** 2026-12-21
+- **PDF:** https://steven.kleynenberg.com/papers/divided-companion-preprint-v3-1.pdf
+- **Abstract:** A personal AI assistant presents as one continuing interlocutor across web, messaging and device channels, yet its accessible state may be partitioned by surface. A measured incident, a daily WhatsApp countdown that announced its period had ended while continuing to recur, while a web session reported no scheduled items, is decomposed into model, context, host, identity binding, tools, state stores and scheduler. The paper proposes epistemic labelling, scoped memory claims, a shared commitment ledger, transactional coupling of farewell language to termination, and cross-channel continuity tests. Neither channel lied; local truth without a visible bridge becomes global incoherence for the user who was promised one mind.
+
+### The Portable Corpus Callosum: Self-Routing Documents, Verifiable Provenance, and Heterogeneous Multi-Agent Workflows Across Free and Paid AI Surfaces
+
+- **Type:** PREPRINT v1, not peer-reviewed
+- **Author:** Steven Kleynenberg (sole author; AI assistance disclosed)
+- **Date:** 2026-12-21
+- **PDF:** https://steven.kleynenberg.com/papers/portable-corpus-callosum-preprint-v1.pdf
+- **Abstract:** Building on the channel discontinuity identified in The Divided Companion, this preprint asks whether a document can carry its own routing instructions and verifiable provenance across heterogeneous AI systems without triggering indirect prompt-injection defences. It distinguishes genuine Agent2Agent (A2A) endpoints from non-agentic web surfaces that require human-mediated handovers, and proposes a Self-Routing Document Envelope: a human-readable task manifest, strict separation of data and control planes, and an append-only cryptographic provenance traceroute, with a reproducible testing protocol on a local Fedora 45 workstation. Autonomous self-routing inside a raw PDF is rightly blocked; a transparent signed manifest with a lightweight local router turns manual copy-pasting into an auditable pipeline.
+
+### legible: Eurostars Partner Search and Concept Note
+
+- **Type:** concept note / partner search, paper mode only, not peer-reviewed
+- **Initiator:** Steven Kleynenberg (rewritten with AI assistance, see Annex B of the document)
+- **Date:** 2026-12-20
+- **PDF:** https://steven.kleynenberg.com/papers/legible-eurostars-partner-search-final.pdf
+- **Abstract:** Eurostars partner search and concept note, paper mode only. A paper daytrading demonstrator that sells controllability, not predictions: levelled evidence for ground-truth intraday bourse, liquidity and explanation, the same facts at every level, every claim open to its source, and a visible refusal when the proof chain breaks. Four partner places are specified, SME lead, lawful data, AI/provenance, and validator/commercialisation, with work packages, hours, deliverables and stop gates. No broker conversation, prototype or repository is claimed; that absence is stated, not hidden. Nothing in the document registers, submits or commits any organisation.
+
 
 ### 1. Monolithic PWA Architectures for Real-Time Fractal Rendering: Perturbation Theory and Sub-Pixel Temporal Filtering in WebGL 2
 
@@ -14,7 +39,7 @@ Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://s
 - **DOI:** https://doi.org/10.13140/RG.2.2.15845.77289
 - **PDF (630 KB):** https://steven.kleynenberg.com/papers/monolithic_pwa_architectures_for_real_time_fractal_rendering_perturbation_theory_and_sub_pixel_temporal_filtering_in_webgl_2.pdf
 - **LaTeX source (21 KB):** https://steven.kleynenberg.com/papers/monolithic_pwa_architectures_for_real_time_fractal_rendering_perturbation_theory_and_sub_pixel_temporal_filtering_in_webgl_2.tex
-- **Abstract:** We present a zero-dependency, single-file Progressive Web App (PWA) architecture for interactive deep-zoom Mandelbrot set exploration in WebGL 2. By combining CPU-side arbitrary-precision reference orbit calculation with GPU-side float32 perturbation delta iteration ($\delta_{n+1} = 2z_n \delta_n + \delta_n^2 + \delta_c$), adaptive sub-pixel temporal accumulation, and deterministic palette synthesis, the system achieves real-time 60 fps rendering beyond IEEE-754 float32 precision limits inside a self-contained HTML artifact.
+- **Abstract:** Zero-dependency, single-file Progressive Web App for interactive deep-zoom Mandelbrot exploration in WebGL 2: CPU-side arbitrary-precision reference orbit, GPU-side float32 perturbation delta iteration, adaptive sub-pixel temporal accumulation and deterministic palette synthesis, rendering beyond float32 precision limits inside one self-contained HTML artefact. The 60 fps figure is reported, not measured in the paper; there is no benchmark section, and the running artefact is the verification a reader can perform.
 
 ### 2. Integrating the BSP400 neurocomputer with the MetaNet Network Environment (2026 Vector AI Reconstruction)
 
@@ -24,8 +49,8 @@ Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://s
 - **Reconstruction date:** 2026-11-25
 - **Vector PDF (76 KB):** https://steven.kleynenberg.com/papers/integrating_the_bsp400_neurocomputer_with_the_metanet_network_environment_ai_reconstructed.pdf
 - **LaTeX source (16 KB):** https://steven.kleynenberg.com/papers/integrating_the_bsp400_neurocomputer_with_the_metanet_network_environment_ai_reconstructed.tex
-- **Original 1991 scan PDF (373 KB):** https://steven.kleynenberg.com/papers/IJCNN_1991_MetaNet_integrating_the_bsp400_neurocomputer_with_the_metanet_network_environment_neural_networks_1991_1991_ieee_international_joint_conference_on.pdf
-- **Abstract:** This article describes the integration of hardware and software components into a single neural network environment. The building blocks described here are the BSP400, a massively parallel neurocomputer with 400 local processing units organized across 25 module boards on a shared communication bus, and MetaNet, a general neural network design tool. Integration takes place using modular operating-system device drivers responsible for bidirectional communication and mapping neural network topologies onto parallel hardware constraints toward a single ideal virtual machine.
+- **Original 1991 scan PDF (373 KB):** https://steven.kleynenberg.com/papers/ijcnn_1991_metanet_integrating_the_bsp400_neurocomputer_with_the_metanet_network_environment_neural_networks_1991_1991_ieee_international_joint_conference_on.pdf
+- **Abstract:** 2026 vector reconstruction of the 1991 IJCNN paper (Murre, Heemskerk, Kleynenberg & Hudson) integrating MetaNet with the BSP400 Brain Style Processor: 400 local processing units on 25 module boards, a network controller and communication bus, and modular operating-system device drivers that map a network definition onto the parallel hardware so the user programmes one ideal virtual machine. A feasibility study; the paper reports no performance measurements.
 
 ### 3. The MetaNet Network Environment for the development of modular neural networks (2026 Vector AI Reconstruction)
 
@@ -35,8 +60,8 @@ Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://s
 - **Reconstruction date:** 2026-11-25
 - **Vector PDF (74 KB):** https://steven.kleynenberg.com/papers/the_metanet_network_environment_for_the_development_of_modular_neural_networks_ai_reconstructed.pdf
 - **LaTeX source (19 KB):** https://steven.kleynenberg.com/papers/the_metanet_network_environment_for_the_development_of_modular_neural_networks_ai_reconstructed.tex
-- **Original 1990 scan PDF (635 KB):** https://steven.kleynenberg.com/papers/INNC_1990_MetaNet_the_metanet_network_environment_for_the_development_of_modular_neural_networks.pdf
-- **Abstract:** MetaNet is a graphical neural network development environment designed to support modular connectionist models such as Categorizing And Learning Modules (CALM). Built on an object-oriented hierarchy of UNIT classes (MODEL, MODULE, GROUP, NODE) and CONNECTOR classes (TRACT, CONNECTION), MetaNet provides interactive 2D workspace zooming and panning, hierarchical detail suppression, subnetwork library reuse, and portable ASCII Network Description File (NDF) export with automated source code generation.
+- **Original 1990 scan PDF (635 KB):** https://steven.kleynenberg.com/papers/innc_1990_metanet_the_metanet_network_environment_for_the_development_of_modular_neural_networks.pdf
+- **Abstract:** 2026 vector reconstruction of the 1990 INNC Paris paper (Murre & Kleynenberg) introducing MetaNet, a graphical development environment for modular neural networks such as CALM, built because no existing environment handled modular networks with non-trivial internal structure. It specifies the object hierarchy (MODEL, MODULE, GROUP, NODE, TRACT, CONNECTION), a problem-oriented graphical editor, a MetaNet language with connection operators, conversion to ANSI C, and hardware drivers. The paper states plainly that MetaNet still had to pass several testing cycles.
 
 ### 4. Extending the MetaNet Network Environment: Process Control and Machine Independence (2026 Modern Vector AI Reconstruction)
 
@@ -45,8 +70,8 @@ Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://s
 - **Original publication:** Proceedings of the International Conference on Artificial Neural Networks (ICANN-91), pp. 545–550
 - **Reconstruction date:** 2026-11-23
 - **Vector PDF (452 KB):** https://steven.kleynenberg.com/papers/extending_the_metanet_network_environment_process_control_and_machine_independence_ai_reconstructed.pdf
-- **Original 1991 scan PDF (15 MB):** https://steven.kleynenberg.com/papers/ICANN_1991_BSP400_extending_the_metanet_network_environment_process_control_and_machine_independence.pdf
-- **Abstract:** This paper examines the design of a general, parallel neurosimulator (GPN) capable of supporting evolving neural paradigms and parallel hardware architectures through the MetaNet Network Environment. It frames four core engineering challenges — representation, inter-object dependencies, concurrent process control, and machine independence — and proposes a four-level description hierarchy culminating in a low-level concurrent process representation treated as an ideal virtual parallel machine.
+- **Original 1991 scan PDF (15 MB):** https://steven.kleynenberg.com/papers/icann_1991_bsp400_extending_the_metanet_network_environment_process_control_and_machine_independence.pdf
+- **Abstract:** 2026 vector reconstruction of the 1991 ICANN paper (Murre & Kleynenberg) on a general, parallel neurosimulator. Four problems are framed, representation, inter-object dependencies, concurrent process control and machine independence, and answered with a four-level description hierarchy: Problem Oriented INteraction Tools (POINTs), high-level and low-level concurrent process descriptions using Petri nets and dependency graphs, and machine-dependent drivers. An architecture paper; it reports no benchmarks.
 
 
 ## Peer-reviewed papers & international patents (1990–2015)
@@ -54,10 +79,10 @@ Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://s
 ### 5. Remote Collaboration, Decision Support, and On-Demand Medical Image Analysis for Acute Stroke Care
 
 - **Type:** peer-reviewed conference paper
-- **Authors:** Erik J. Smit, Steven E. Kleynenberg, et al.
-- **Venue:** European Conference on Service-Oriented and Cloud Computing (ESOCC 2015), Springer LNCS 9306; DOI https://doi.org/10.1007/978-3-319-24072-5_12
-- **PDF (425 KB):** https://steven.kleynenberg.com/papers/ESOCC_2015_MEDUSA_lncs_9306_remote_collaboration_decision_support_and_on_demand_medical_image_analysis_for_acute_stroke_care.pdf
-- **Abstract:** Architecture and clinical deployment of the MEDUSA cloud platform enabling real-time remote collaboration, automated quantitative CT perfusion/angiography analysis, and decision support in acute ischemic stroke care.
+- **Authors:** Renan Sales Barros, Jordi Borst, Steven Kleynenberg, Céline Badr, Rama-Rao Ganji, Hubrecht de Bliek, Landry-Stéphane Zeng-Eyindanga, Henk van den Brink, Charles Majoie, Henk Marquering, Sílvia Delgado Olabarriaga
+- **Venue:** European Conference on Service-Oriented and Cloud Computing (ESOCC 2015), Springer LNCS 9306; DOI https://doi.org/10.1007/978-3-319-24072-5_15
+- **PDF (425 KB):** https://steven.kleynenberg.com/papers/esocc_2015_medusa_lncs_9306_remote_collaboration_decision_support_and_on_demand_medical_image_analysis_for_acute_stroke_care.pdf
+- **Abstract:** Peer-reviewed ESOCC 2015 paper (Barros, Borst, Kleynenberg et al., Springer LNCS 9306, pp. 214-225) presenting MEDUSA, a cloud-based platform for acute stroke care: fast medical data exchange, on-demand processing of medical image data, automated decision support and remote collaboration between physicians in a secure virtual space, because in acute ischemic stroke time is brain. The paper describes a prototype and an initial evaluation; it does not report clinical deployment or patient outcomes.
 
 ### 6. Method and System for Automated Linguistic Sequence Filtering and Patent Whitespace Search
 
@@ -65,31 +90,31 @@ Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://s
 - **Publication number:** WO 2014/003543 A1; application number PCT/NL2012/050463
 - **Inventors:** Huub Rutten, Steven Ernst Kleynenberg, Elsemiek ten Pas; applicant Sopheon
 - **Date:** 2014-01-03
-- **PDF (1.2 MB):** https://steven.kleynenberg.com/papers/WO2014003543A1_method_and_system_for_automated_linguistic_sequence_filtering_and_patent_whitespace_search_wo_2014_003543_a1_pct_nl2012_050463.pdf
-- **XML (61 KB):** https://steven.kleynenberg.com/papers/WO2014003543A1_method_and_system_for_automated_linguistic_sequence_filtering_and_patent_whitespace_search_wo_2014_003543_a1_pct_nl2012_050463.xml
-- **Abstract:** Method and system for automated natural-language part-of-speech sequence filtering to extract functional technical concepts and identify innovation whitespace across large patent repositories.
+- **PDF (1.2 MB):** https://steven.kleynenberg.com/papers/wo2014003543a1_method_and_system_for_automated_linguistic_sequence_filtering_and_patent_whitespace_search_wo_2014_003543_a1_pct_nl2012_050463.pdf
+- **XML (61 KB):** https://steven.kleynenberg.com/papers/wo2014003543a1_method_and_system_for_automated_linguistic_sequence_filtering_and_patent_whitespace_search_wo_2014_003543_a1_pct_nl2012_050463.xml
+- **Abstract:** International patent publication WO 2014/003543 A1 (PCT/NL2012/050463; inventors Rutten, Kleynenberg & ten Pas, applicant Sopheon), published 3 January 2014 under the title Method and System for Automated Document Retrieval. Instead of loose keywords, part-of-speech tagging extracts word sequences matching predefined patterns, chiefly noun phrases, as a document representation; similarity between documents is the proportion of shared sequences, which supports clustering of patent collections and whitespace analysis. A patent publication, not a peer-reviewed paper, and it reports no precision or recall measurements.
 
 ### 7. Extending the MetaNet Network Environment: Process Control and Machine Independence (Original 1991 Scan)
 
 - **Type:** peer-reviewed conference paper (original scan)
 - **Authors:** Jacob M.J. Murre, Steven E. Kleynenberg
 - **Venue:** Proceedings of the International Conference on Artificial Neural Networks (ICANN-91), pp. 545–550, 1991
-- **PDF (15 MB):** https://steven.kleynenberg.com/papers/ICANN_1991_BSP400_extending_the_metanet_network_environment_process_control_and_machine_independence.pdf
+- **PDF (15 MB):** https://steven.kleynenberg.com/papers/icann_1991_bsp400_extending_the_metanet_network_environment_process_control_and_machine_independence.pdf
 
 ### 8. Integrating the BSP400 neurocomputer with the MetaNet Network Environment (Original 1991 Scan)
 
 - **Type:** peer-reviewed conference paper (original scan)
 - **Authors:** Jacob M.J. Murre, Jan N.H. Heemskerk, Steven E. Kleynenberg, Patrick T.W. Hudson
 - **Venue:** Proceedings of the 1991 IEEE International Joint Conference on Neural Networks (IJCNN '91), Singapore, Vol. 2, pp. 1476–1480; DOI https://doi.org/10.1109/IJCNN.1991.170608
-- **PDF (373 KB):** https://steven.kleynenberg.com/papers/IJCNN_1991_MetaNet_integrating_the_bsp400_neurocomputer_with_the_metanet_network_environment_neural_networks_1991_1991_ieee_international_joint_conference_on.pdf
-- **OCR text (18 KB):** https://steven.kleynenberg.com/papers/IJCNN_1991_MetaNet_integrating_the_bsp400_neurocomputer_with_the_metanet_network_environment_neural_networks_1991_1991_ieee_international_joint_conference_on.txt
+- **PDF (373 KB):** https://steven.kleynenberg.com/papers/ijcnn_1991_metanet_integrating_the_bsp400_neurocomputer_with_the_metanet_network_environment_neural_networks_1991_1991_ieee_international_joint_conference_on.pdf
+- **OCR text (18 KB):** https://steven.kleynenberg.com/papers/ijcnn_1991_metanet_integrating_the_bsp400_neurocomputer_with_the_metanet_network_environment_neural_networks_1991_1991_ieee_international_joint_conference_on.txt
 
 ### 9. The MetaNet Network Environment for the development of modular neural networks (Original 1990 Scan)
 
 - **Type:** peer-reviewed conference paper (original scan)
 - **Authors:** Jacob M.J. Murre, Steven E. Kleynenberg
 - **Venue:** International Neural Network Conference (INNC 90 Paris), Vol. 2, pp. 717–720, Kluwer Academic Publishers; DOI https://doi.org/10.1007/978-94-009-0643-3_59
-- **PDF (635 KB):** https://steven.kleynenberg.com/papers/INNC_1990_MetaNet_the_metanet_network_environment_for_the_development_of_modular_neural_networks.pdf
+- **PDF (635 KB):** https://steven.kleynenberg.com/papers/innc_1990_metanet_the_metanet_network_environment_for_the_development_of_modular_neural_networks.pdf
 
 ## Optional
 

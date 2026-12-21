@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Not found — Steven Kleynenberg</title>
+<script>
+// Lowercase sweep of 2026-12-21: all filenames under /papers/ are lowercase.
+// Anyone arriving with an old mixed-case filename is routed to the new one.
+(function () {
+  var path = window.location.pathname;
+  if (path.indexOf("/papers/") === 0 && /[A-Z]/.test(path)) {
+    window.location.replace(path.toLowerCase() + window.location.search + window.location.hash);
+  }
+})();
+</script>
+</head>
+<body>
+<h1>Not found</h1>
+<p>This page does not exist. The canonical archive is at
+<a href="https://steven.kleynenberg.com/papers/">steven.kleynenberg.com/papers/</a>.</p>
+</body>
+</html>
