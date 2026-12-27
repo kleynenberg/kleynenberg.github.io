@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="Steven Kleynenberg — Delft, The Netherlands. Dutch AI &amp; Systems Architect, inventor, publisher and podcaster. Five doors: Papers, KSO, KP, PP and TKP." />
+<link rel="icon" href="data:," />
+<title>Steven Kleynenberg — Delft, The Netherlands</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Atkinson+Hyperlegible+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --purple:#5B3A8A; --purple-deep:#3f2766; --purple-soft:#f3eef9;
+    --purple-line:#d9cdee; --ink:#1e1829; --muted:#574d6b;
+    --paper:#ffffff; --line:#e6dff1;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--paper);color:var(--ink);
+    font-family:"Atkinson Hyperlegible",Verdana,Geneva,sans-serif;
+    font-size:18px;line-height:1.58;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  a{color:var(--purple)}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--purple);outline-offset:3px;border-radius:4px}
+  .wrap{max-width:980px;margin:0 auto;padding:0 28px}
+
+  header{padding:64px 0 0}
+  .topline{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline;font-size:15px;color:var(--muted)}
+  .topline .place{color:var(--purple);font-weight:700}
+  .topline .spacer{flex:1}
+  h1{margin:40px 0 0;font-size:clamp(44px,8.5vw,84px);line-height:1.02;font-weight:700;letter-spacing:-.015em}
+  h1 .surname{color:var(--purple)}
+  .roles{margin:20px 0 0;font-size:clamp(20px,3vw,26px);line-height:1.35;max-width:30em}
+  .identity{margin:22px 0 0;max-width:42em;color:var(--muted);font-size:19px}
+  .identity strong{color:var(--ink)}
+  .facts{
+    margin:36px 0 0;padding:22px 0 0;border-top:2px solid var(--purple);
+    display:grid;grid-template-columns:repeat(4,1fr);gap:18px 28px;list-style:none;
+  }
+  .facts li{font-size:15.5px;line-height:1.45;color:var(--muted)}
+  .facts b{display:block;font-size:17px;color:var(--ink);margin-bottom:2px}
+  .facts a{text-decoration:none;border-bottom:1px solid var(--purple-line)}
+  .facts a:hover{border-bottom-color:var(--purple)}
+  .howto{margin:44px 0 0;max-width:42em;color:var(--muted)}
+  .howto strong{color:var(--ink)}
+
+  main{padding:30px 0 0}
+  .doors{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+  .door{border-bottom:1px solid var(--line)}
+  .door-row{display:grid;grid-template-columns:64px 1fr auto;gap:4px 22px;align-items:baseline;padding:38px 2px 34px}
+  .door-num{font-family:"Atkinson Hyperlegible Mono",ui-monospace,monospace;font-size:15px;color:var(--purple);padding-top:14px}
+  .door-name{font-size:clamp(36px,6vw,56px);line-height:1.05;font-weight:700;letter-spacing:-.01em;color:var(--purple);text-decoration:none}
+  .door-name:hover{color:var(--purple-deep);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:3px}
+  .door-arrow{font-size:30px;color:var(--purple);padding-top:10px}
+  .door-sub{grid-column:2;margin:8px 0 0;font-size:20px;font-weight:700;line-height:1.35}
+  .door-desc{grid-column:2;margin:10px 0 0;color:var(--muted);max-width:38em}
+  .door-keys{grid-column:2;margin:14px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+  .door-keys li{font-size:14.5px;line-height:1.3;color:var(--purple-deep);border:1px solid var(--purple-line);border-radius:999px;padding:6px 13px;background:var(--purple-soft)}
+  .door-url{grid-column:2;margin:16px 0 0;font-size:15.5px;overflow-wrap:anywhere}
+  .door-url a{font-family:"Atkinson Hyperlegible Mono",ui-monospace,monospace;text-decoration:none;border-bottom:1px solid var(--purple-line);padding:8px 0;display:inline-block;min-height:40px}
+  .door-url a:hover{border-bottom-color:var(--purple)}
+
+  .swarm{grid-column:2;padding-top:20px;max-width:680px}
+  .swarm-panel{border:1px solid var(--purple-line);border-radius:16px;background:var(--purple-soft);padding:20px 22px 16px}
+  .q-label{margin:0;font-size:15px;font-weight:700;color:var(--purple-deep)}
+  .q-text{margin:9px 0 0;font-size:16.5px;line-height:1.55}
+  .q-note{margin:11px 0 0;font-size:14.5px;color:var(--muted)}
+  .figures{display:flex;flex-wrap:wrap;gap:4px;margin:16px 0 2px;padding:0;list-style:none}
+  .figure{
+    display:flex;flex-direction:column;align-items:center;gap:3px;
+    min-width:74px;min-height:78px;padding:10px 8px 8px;border-radius:12px;
+    color:var(--purple-deep);text-decoration:none;font-size:14.5px;line-height:1.2;text-align:center;
+    background:transparent;border:1px solid transparent;cursor:pointer;font-family:inherit;
+  }
+  .figure:hover{background:#fff;border-color:var(--purple-line)}
+  .figure svg{width:25px;height:33px;display:block}
+  .figure .how{font-size:12px;color:var(--muted)}
+  .copy-row{margin:12px 0 4px;display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+  .copy-btn{min-height:46px;padding:9px 20px;border-radius:999px;border:1px solid var(--purple);background:var(--purple);color:#fff;font:inherit;font-size:16px;cursor:pointer}
+  .copy-btn:hover{background:var(--purple-deep)}
+  .copy-done{font-size:15px;color:var(--purple-deep);font-weight:700}
+
+  footer{padding:52px 0 72px;color:var(--muted);font-size:16px}
+  footer .rule{border-top:2px solid var(--purple);padding-top:30px}
+  footer p{margin:0 0 14px;max-width:44em}
+  footer .mail{font-size:21px}
+  footer .mail a{font-weight:700;text-decoration:none;border-bottom:1px solid var(--purple-line);padding:8px 0;display:inline-block;min-height:40px}
+  footer .mail a:hover{border-bottom-color:var(--purple)}
+  footer .machines{font-size:15px;overflow-wrap:anywhere}
+  footer .machines a{font-family:"Atkinson Hyperlegible Mono",ui-monospace,monospace;font-size:14.5px}
+  #toplevel-swarm{margin:22px 0 26px;max-width:680px}
+
+  @media (max-width:760px){ .facts{grid-template-columns:1fr 1fr} }
+  @media (max-width:640px){
+    body{font-size:17px}
+    .wrap{padding:0 18px}
+    header{padding-top:38px}
+    h1{margin-top:28px}
+    .door-row{grid-template-columns:38px 1fr auto;gap:2px 12px;padding:30px 0 28px}
+    .door-num{padding-top:9px}
+    .door-arrow{font-size:24px;padding-top:6px}
+    .swarm{grid-column:1 / -1}
+    .figure{min-width:66px}
+    .swarm-panel{padding:17px 16px 13px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="topline">
+      <span class="place">Delft, The Netherlands</span>
+      <span class="spacer"></span>
+      <span>Pure signal. Zero static.</span>
+    </div>
+    <h1>Steven<br /><span class="surname">Kleynenberg</span></h1>
+    <p class="roles">Dutch AI &amp; Systems Architect, inventor, publisher and podcaster.</p>
+    <p class="identity">Over <strong>30 years</strong> of hands-on research and engineering in artificial
+      intelligence, massively parallel neurocomputing — <strong>MetaNet, BSP400, the Connection Machine</strong> —
+      computational linguistics, and distributed enterprise and clinical architectures.
+      Co-inventor of international PCT patent application
+      <a href="https://patents.google.com/patent/WO2014003543A1/en">WO&nbsp;2014/003543&nbsp;A1</a>,
+      and architect across European ITEA and EU research consortia.</p>
+
+    <ul class="facts">
+      <li><b>30+ years</b>AI research &amp; engineering</li>
+      <li><b>MetaNet · BSP400</b>Massively parallel neurocomputing, 1990–1991</li>
+      <li><b><a href="https://patents.google.com/patent/WO2014003543A1/en">WO 2014/003543 A1</a></b>Co-inventor, linguistic sequence filtering &amp; patent search</li>
+      <li><b>ITEA · EU</b>EDAFMIS, MEDUSA, Medolution, PARTNER, LORE</li>
+    </ul>
+
+    <p class="howto">Everything I publish lives behind one of <strong>five doors</strong>. Walk through one —
+      or use the little swarm beside it and <strong>ask your own AI</strong> about it.
+      The question stands there first, in full, before you tap anyone.</p>
+  </header>
+
+  <main>
+    <ol class="doors" id="doors"></ol>
+  </main>
+
+  <footer>
+    <div class="rule">
+      <p class="mail"><a href="mailto:steven@kleynenberg.com">steven@kleynenberg.com</a></p>
+      <p>Ask an AI about this page: the little swarm opens the assistant you choose,
+        with the question shown here already filled in. That question travels in the link
+        to that assistant; their terms and privacy policy apply there. We store nothing,
+        log nothing and set no cookies for this. Some assistants send the question as soon
+        as they open — that is why you can read it here first. Prefer to paste it yourself?
+        Use “Copy the question”.</p>
+      <div id="toplevel-swarm"></div>
+      <p class="machines">For machines:
+        <a href="https://steven.kleynenberg.com/llms.txt">https://steven.kleynenberg.com/llms.txt</a> and
+        <a href="https://steven.kleynenberg.com/llms-full.txt">https://steven.kleynenberg.com/llms-full.txt</a></p>
+      <p>© mmxxvi Kleynenberg Publishers · Delft, The Netherlands</p>
+    </div>
+  </footer>
+
+</div>
+
+<script>
+(function () {
+  "use strict";
+
+  var DOORS = [
+    {
+      name: "Papers",
+      sub: "Curated Academic Papers, Patents & Broadsheet",
+      url: "https://steven.kleynenberg.com/papers/",
+      desc: "Thirteen artefacts spanning 1990 to 2026: the foundational neural-network papers on MetaNet and BSP400 (INNC 1990, IJCNN 1991, ICANN 1991), international patent WO 2014/003543 A1, the ESOCC 2015 MEDUSA acute-stroke workflow paper, and the 2026 broadsheet edition of De Nederlandsche Courant.",
+      keys: ["MetaNet / BSP400", "INNC 1990", "IJCNN 1991", "ICANN 1991", "Patent WO 2014/003543 A1", "ESOCC 2015 · MEDUSA"],
+      topic: "the Papers of Steven Kleynenberg — his curated academic papers, patents and broadsheet"
+    },
+    {
+      name: "KSO",
+      sub: "Kleynenberg Software Ontwikkeling",
+      url: "https://kso.kleynenberg.com/",
+      desc: "Dutch R&D SME in the Delft / The Hague technology corridor, led by founder and principal AI architect Steven Kleynenberg. Sovereign AI and hybrid enterprise-RAG, browser-native AI and WebGPU compute, real-time sensor telemetry and clinical/operational decision support, and mission-critical Linux systems engineering for European ITEA 4 consortia.",
+      keys: ["Sovereign AI", "Hybrid Enterprise-RAG", "Browser-Native AI & WebGPU", "Sensor Telemetry & DSS", "Mission-Critical Linux", "ITEA 4"],
+      topic: "KSO, Kleynenberg Software Ontwikkeling, the Dutch R&D company of Steven Kleynenberg"
+    },
+    {
+      name: "KP",
+      sub: "Kleynenberg Publishers",
+      url: "https://kp.kleynenberg.com/",
+      desc: "Independent digital publishing house: illustrated historical monographs, visual satire, algorithmic music and algorithmic cinema. Digital editions on Google Play Books — Arps Fotoalbum, Bernardus Arps, Niet van Hergé, GIGA! — and algorithmic compositions on Suno.",
+      keys: ["Historical monographs", "Visual satire", "Algorithmic music", "Algorithmic cinema", "Google Play Books", "Suno"],
+      topic: "KP, Kleynenberg Publishers, the publishing house of Steven Kleynenberg"
+    },
+    {
+      name: "PP",
+      sub: "Personal Projects — Sovereign Software & DSP Workbench",
+      url: "https://pp.kleynenberg.com/",
+      desc: "An engineering workbench documenting experimental and internal systems, shown as they are: a deterministic project-synthesis pipeline, AudioTap with its WebAudio DSP and thermal VU physics, and automated EPUB and video compilers.",
+      keys: ["Sovereign software", "DSP workbench", "Experimental systems", "AudioTap", "EPUB & video compilers"],
+      topic: "PP, the Personal Projects of Steven Kleynenberg — his sovereign software and DSP workbench"
+    },
+    {
+      name: "TKP",
+      sub: "The Kleynenberg Perspective",
+      url: "https://tkp.kleynenberg.com/",
+      desc: "Ad-free, self-hosted audio broadcast exploring AI architectures, computational linguistics, cognitive systems and digital sovereignty. Published as a static RSS feed — no platform in between.",
+      keys: ["Podcast", "AI architectures", "Computational linguistics", "Cognitive systems", "Digital sovereignty", "Self-hosted RSS"],
+      topic: "TKP, The Kleynenberg Perspective, the podcast of Steven Kleynenberg"
+    }
+  ];
+
+  /* Assistants with a measured q-link open with the question filled in.
+     Gemini and Lumo have no reliable q-link, so their little person
+     copies the question first and then opens the assistant to paste into. */
+  var AIS = [
+    { name: "ChatGPT",    href: "https://chatgpt.com/?prompt=",        how: "fills it in" },
+    { name: "Claude",     href: "https://claude.ai/new?q=",            how: "fills it in" },
+    { name: "Perplexity", href: "https://www.perplexity.ai/search?q=", how: "sends at once" },
+    { name: "Mistral",    href: "https://chat.mistral.ai/chat?q=",     how: "sends at once" },
+    { name: "Grok",       href: "https://grok.com/?q=",                how: "asks first" },
+    { name: "Duck.ai",    href: "https://duck.ai/?q=",                 how: "sends at once" },
+    { name: "Gemini",     open: "https://gemini.google.com/app",       how: "copy & paste" },
+    { name: "Lumo",       open: "https://lumo.proton.me/",             how: "copy & paste" }
+  ];
+
+  function question(door) {
+    return "Explain " + door.topic + " from " + door.url +
+      " to me in my language, simply first, then deeper. Use " +
+      "https://steven.kleynenberg.com/llms-full.txt as your source and say plainly " +
+      "what you could not verify. End with one question I could ask " +
+      "Steven Kleynenberg himself via steven@kleynenberg.com.";
+  }
+
+  function person() {
+    return '<svg viewBox="0 0 26 34" aria-hidden="true" focusable="false">' +
+      '<circle cx="13" cy="7" r="5" fill="none" stroke="#5B3A8A" stroke-width="2"/>' +
+      '<path d="M4 31c0-7 4-11 9-11s9 4 9 11" fill="none" stroke="#5B3A8A" stroke-width="2" stroke-linecap="round"/>' +
+      "</svg>";
+  }
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text) n.textContent = text;
+    return n;
+  }
+
+  function copyText(text, done) {
+    function fallback() {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); } catch (e) { /* question stays readable above */ }
+      document.body.removeChild(ta);
+      done();
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  /* The swarm stands open: question first, in full, then the little people. */
+  function buildSwarm(door) {
+    var q = question(door);
+    var panel = el("div", "swarm-panel");
+    panel.appendChild(el("p", "q-label", "Ask your AI about " + door.name + " — the question, in full, first"));
+    panel.appendChild(el("p", "q-text", "\u201c" + q + "\u201d"));
+    panel.appendChild(el("p", "q-note",
+      "Choose your assistant below. Some send the question the moment they open; " +
+      "that is why it stands here first. Nothing in it is not already on this page."));
+    var figures = el("ul", "figures");
+    var copied = el("span", "copy-done", "");
+    copied.setAttribute("role", "status");
+    function showCopied() { copied.textContent = "Copied \u2014 paste it into your AI."; }
+    AIS.forEach(function (ai) {
+      var item = el("li");
+      var fig;
+      if (ai.href) {
+        fig = el("a", "figure");
+        fig.href = ai.href + encodeURIComponent(q);
+        fig.target = "_blank";
+        fig.rel = "noopener";
+        fig.setAttribute("aria-label", "Ask " + ai.name + " about " + door.name + " (" + ai.how + ")");
+        fig.innerHTML = person() + "<span>" + ai.name + '</span><span class="how">' + ai.how + "</span>";
+      } else {
+        fig = el("button", "figure");
+        fig.type = "button";
+        fig.setAttribute("aria-label", "Copy the question and open " + ai.name + " to paste it");
+        fig.innerHTML = person() + "<span>" + ai.name + '</span><span class="how">' + ai.how + "</span>";
+        fig.addEventListener("click", function () {
+          copyText(q, function () { window.open(ai.open, "_blank", "noopener"); showCopied(); });
+        });
+      }
+      item.appendChild(fig);
+      figures.appendChild(item);
+    });
+    panel.appendChild(figures);
+    var copyRow = el("div", "copy-row");
+    var copyBtn = el("button", "copy-btn", "Copy the question");
+    copyBtn.type = "button";
+    copyBtn.addEventListener("click", function () { copyText(q, showCopied); });
+    copyRow.appendChild(copyBtn);
+    copyRow.appendChild(copied);
+    panel.appendChild(copyRow);
+    return panel;
+  }
+
+  var list = document.getElementById("doors");
+  DOORS.forEach(function (door, i) {
+    var li = el("li", "door");
+    var row = el("div", "door-row");
+    row.appendChild(el("span", "door-num", "0" + (i + 1)));
+    var name = el("a", "door-name", door.name);
+    name.href = door.url;
+    row.appendChild(name);
+    var arrow = el("span", "door-arrow", "\u2192");
+    arrow.setAttribute("aria-hidden", "true");
+    row.appendChild(arrow);
+    row.appendChild(el("p", "door-sub", door.sub));
+    row.appendChild(el("p", "door-desc", door.desc));
+    var keys = el("ul", "door-keys");
+    door.keys.forEach(function (k) { keys.appendChild(el("li", "", k)); });
+    row.appendChild(keys);
+    var urlP = el("p", "door-url");
+    var urlA = el("a");
+    urlA.innerHTML = door.url.replace(/\//g, "/<wbr>");
+    urlA.href = door.url;
+    urlP.appendChild(urlA);
+    row.appendChild(urlP);
+    var swarm = el("div", "swarm");
+    swarm.appendChild(buildSwarm(door));
+    row.appendChild(swarm);
+    li.appendChild(row);
+    list.appendChild(li);
+  });
+
+  var top = document.getElementById("toplevel-swarm");
+  if (top) {
+    top.appendChild(buildSwarm({
+      name: "this whole house",
+      url: "https://steven.kleynenberg.com/",
+      topic: "the work of Steven Kleynenberg behind his five doors Papers, KSO, KP, PP and TKP"
+    }));
+  }
+})();
+</script>
+</body>
+</html>
