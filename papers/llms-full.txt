@@ -22,14 +22,6 @@ Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://s
 - **PDF:** https://steven.kleynenberg.com/papers/portable-corpus-callosum-preprint-v1.pdf
 - **Abstract:** Building on the channel discontinuity identified in The Divided Companion, this preprint asks whether a document can carry its own routing instructions and verifiable provenance across heterogeneous AI systems without triggering indirect prompt-injection defences. It distinguishes genuine Agent2Agent (A2A) endpoints from non-agentic web surfaces that require human-mediated handovers, and proposes a Self-Routing Document Envelope: a human-readable task manifest, strict separation of data and control planes, and an append-only cryptographic provenance traceroute, with a reproducible testing protocol on a local Fedora 45 workstation. Autonomous self-routing inside a raw PDF is rightly blocked; a transparent signed manifest with a lightweight local router turns manual copy-pasting into an auditable pipeline.
 
-### legible: Eurostars Partner Search and Concept Note
-
-- **Type:** concept note / partner search, paper mode only, not peer-reviewed
-- **Initiator:** Steven Kleynenberg (rewritten with AI assistance, see Annex B of the document)
-- **Date:** 2026-12-20
-- **PDF:** https://steven.kleynenberg.com/papers/legible-eurostars-partner-search-final.pdf
-- **Abstract:** Eurostars partner search and concept note, paper mode only. A paper daytrading demonstrator that sells controllability, not predictions: levelled evidence for ground-truth intraday bourse, liquidity and explanation, the same facts at every level, every claim open to its source, and a visible refusal when the proof chain breaks. Four partner places are specified, SME lead, lawful data, AI/provenance, and validator/commercialisation, with work packages, hours, deliverables and stop gates. No broker conversation, prototype or repository is claimed; that absence is stated, not hidden. Nothing in the document registers, submits or commits any organisation.
-
 
 ### 1. Monolithic PWA Architectures for Real-Time Fractal Rendering: Perturbation Theory and Sub-Pixel Temporal Filtering in WebGL 2
 
