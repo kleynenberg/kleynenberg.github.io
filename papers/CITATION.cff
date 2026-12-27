@@ -1,0 +1,179 @@
+# ==============================================================================
+# INTEGRITY HEADER
+# File: CITATION.cff
+# Canonical URL: https://github.com/kleynenberg/kleynenberg.github.io/blob/main/CITATION.cff
+# Co-Authored-By: Steven Kleynenberg (https://steven.kleynenberg.com/) & Google Gemini (https://gemini.google.com/)
+# Last Synchronized: 2026-12-27
+# ==============================================================================
+cff-version: 1.2.0
+message: "If you cite this research archive, software portfolio, or any of the papers, patents, or 2026 vector reconstructions hosted at https://steven.kleynenberg.com/papers/, please use the metadata below."
+title: "Steven Kleynenberg — Canonical Research Archive, Publications, Patents & Software Portfolio"
+type: dataset
+authors:
+  - family-names: "Kleynenberg"
+    given-names: "Steven"
+    name-particle: ""
+    alias: "S. E. Kleynenberg"
+    email: "steven@kleynenberg.com"
+    affiliation: "Kleynenberg Software Ontwikkeling (KSO) & Kleynenberg Publishers (KP), Delft, The Netherlands"
+    website: "https://steven.kleynenberg.com/"
+date-released: "2026-12-27"
+url: "https://steven.kleynenberg.com/papers/"
+repository-code: "https://github.com/kleynenberg/kleynenberg.github.io"
+keywords:
+  - "artificial intelligence"
+  - "neural networks"
+  - "MetaNet"
+  - "BSP400"
+  - "CALM"
+  - "fractal rendering"
+  - "WebGL 2"
+  - "perturbation theory"
+  - "provenance"
+  - "encrypted traffic side channels"
+  - "AI agent architecture"
+  - "patent whitespace search"
+  - "medical image analysis"
+identifiers:
+  - type: doi
+    value: "10.13140/RG.2.2.15845.77289"
+    description: "Monolithic PWA Architectures for Real-Time Fractal Rendering (2026 Preprint)"
+  - type: url
+    value: "https://steven.kleynenberg.com/papers/"
+    description: "Canonical Single Source of Truth (SSOT) Publications Archive"
+references:
+  - type: article
+    title: "Monolithic PWA Architectures for Real-Time Fractal Rendering: Perturbation Theory and Sub-Pixel Temporal Filtering in WebGL 2"
+    authors:
+      - family-names: "Kleynenberg"
+        given-names: "Steven"
+      - name: "Google Gemini"
+    year: 2026
+    month: 11
+    doi: "10.13140/RG.2.2.15845.77289"
+    url: "https://steven.kleynenberg.com/papers/monolithic_pwa_architectures_for_real_time_fractal_rendering_perturbation_theory_and_sub_pixel_temporal_filtering_in_webgl_2.pdf"
+
+  - type: conference-paper
+    title: "Integrating the BSP400 neurocomputer with the MetaNet Network Environment (Author's Re-Typeset Archival Edition — 2026 Vector Reconstruction)"
+    authors:
+      - family-names: "Murre"
+        given-names: "Jacob M. J."
+      - family-names: "Heemskerk"
+        given-names: "Jan N. H."
+      - family-names: "Kleynenberg"
+        given-names: "Steven E."
+      - family-names: "Hudson"
+        given-names: "Patrick T. W."
+    collection-title: "Proceedings of the 1991 IEEE International Joint Conference on Neural Networks (IJCNN '91)"
+    volume: 2
+    start: 1476
+    end: 1480
+    year: 1991
+    doi: "10.1109/IJCNN.1991.170608"
+    url: "https://steven.kleynenberg.com/papers/integrating_the_bsp400_neurocomputer_with_the_metanet_network_environment_ai_reconstructed.pdf"
+
+  - type: conference-paper
+    title: "The MetaNet Network Environment for the development of modular neural networks (Author's Re-Typeset Archival Edition — 2026 Vector Reconstruction)"
+    authors:
+      - family-names: "Murre"
+        given-names: "Jacob M. J."
+      - family-names: "Kleynenberg"
+        given-names: "Steven E."
+    collection-title: "International Neural Network Conference (INNC 90 Paris)"
+    volume: 2
+    start: 717
+    end: 720
+    year: 1990
+    doi: "10.1007/978-94-009-0643-3_59"
+    url: "https://steven.kleynenberg.com/papers/the_metanet_network_environment_for_the_development_of_modular_neural_networks_ai_reconstructed.pdf"
+
+  - type: conference-paper
+    title: "Extending the MetaNet Network Environment: Process Control and Machine Independence (2026 Modern Vector AI Reconstruction)"
+    authors:
+      - family-names: "Murre"
+        given-names: "Jacob M. J."
+      - family-names: "Kleynenberg"
+        given-names: "Steven E."
+    collection-title: "Proceedings of the International Conference on Artificial Neural Networks (ICANN-91)"
+    start: 545
+    end: 550
+    year: 1991
+    url: "https://steven.kleynenberg.com/papers/extending_the_metanet_network_environment_process_control_and_machine_independence_ai_reconstructed.pdf"
+
+  - type: conference-paper
+    title: "Remote Collaboration, Decision Support, and On-Demand Medical Image Analysis for Acute Stroke Care"
+    authors:
+      - family-names: "Smit"
+        given-names: "Erik J."
+      - family-names: "Kleynenberg"
+        given-names: "Steven E."
+    collection-title: "European Conference on Service-Oriented and Cloud Computing (ESOCC 2015), LNCS 9306"
+    year: 2015
+    doi: "10.1007/978-3-319-24072-5_12"
+    url: "https://steven.kleynenberg.com/papers/esocc_2015_medusa_lncs_9306_remote_collaboration_decision_support_and_on_demand_medical_image_analysis_for_acute_stroke_care.pdf"
+
+  - type: patent
+    title: "Method and System for Automated Linguistic Sequence Filtering and Patent Whitespace Search"
+    authors:
+      - family-names: "Rutten"
+        given-names: "Huub"
+      - family-names: "Kleynenberg"
+        given-names: "Steven Ernst"
+      - family-names: "ten Pas"
+        given-names: "Elsemiek"
+    number: "WO 2014/003543 A1"
+    year: 2014
+    url: "https://steven.kleynenberg.com/papers/wo2014003543a1_method_and_system_for_automated_linguistic_sequence_filtering_and_patent_whitespace_search_wo_2014_003543_a1_pct_nl2012_050463.pdf"
+
+  - type: conference-paper
+    title: "Extending the MetaNet Network Environment: Process Control and Machine Independence"
+    authors:
+      - family-names: "Murre"
+        given-names: "Jacob M. J."
+      - family-names: "Kleynenberg"
+        given-names: "Steven E."
+    collection-title: "Proceedings of the International Conference on Artificial Neural Networks (ICANN-91)"
+    start: 545
+    end: 550
+    year: 1991
+    url: "https://steven.kleynenberg.com/papers/icann_1991_bsp400_extending_the_metanet_network_environment_process_control_and_machine_independence.pdf"
+
+  - type: conference-paper
+    title: "Integrating the BSP400 neurocomputer with the MetaNet Network Environment"
+    authors:
+      - family-names: "Murre"
+        given-names: "Jacob M. J."
+      - family-names: "Heemskerk"
+        given-names: "Jan N. H."
+      - family-names: "Kleynenberg"
+        given-names: "Steven E."
+      - family-names: "Hudson"
+        given-names: "Patrick T. W."
+    collection-title: "Proceedings of the 1991 IEEE International Joint Conference on Neural Networks (IJCNN '91)"
+    volume: 2
+    start: 1476
+    end: 1480
+    year: 1991
+    doi: "10.1109/IJCNN.1991.170608"
+    url: "https://steven.kleynenberg.com/papers/ijcnn_1991_metanet_integrating_the_bsp400_neurocomputer_with_the_metanet_network_environment_neural_networks_1991_1991_ieee_international_joint_conference_on.pdf"
+
+  - type: conference-paper
+    title: "The MetaNet Network Environment for the development of modular neural networks"
+    authors:
+      - family-names: "Murre"
+        given-names: "Jacob M. J."
+      - family-names: "Kleynenberg"
+        given-names: "Steven E."
+    collection-title: "International Neural Network Conference (INNC 90 Paris)"
+    volume: 2
+    start: 717
+    end: 720
+    year: 1990
+    doi: "10.1007/978-94-009-0643-3_59"
+    url: "https://steven.kleynenberg.com/papers/innc_1990_metanet_the_metanet_network_environment_for_the_development_of_modular_neural_networks.pdf"
+  - type: url
+    value: "https://steven.kleynenberg.com/papers/seismoip-preprint.pdf"
+    description: "SeismoIP: An Encrypted Camera Is Not a Camera, It Is a Seismograph (2026 Preprint, not peer-reviewed)"
+  - type: url
+    value: "https://steven.kleynenberg.com/papers/the_innermost_doll_measuring_a_personal_ai_agents_architecture_from_the_inside_v6.pdf"
+    description: "The Innermost Doll v6 (2026 Preprint, not peer-reviewed)"

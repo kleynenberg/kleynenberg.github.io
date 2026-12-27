@@ -3,7 +3,7 @@
 # File: CITATION.cff
 # Canonical URL: https://github.com/kleynenberg/kleynenberg.github.io/blob/main/CITATION.cff
 # Co-Authored-By: Steven Kleynenberg (https://steven.kleynenberg.com/) & Google Gemini (https://gemini.google.com/)
-# Last Synchronized: 2026-12-17
+# Last Synchronized: 2026-12-27
 # ==============================================================================
 cff-version: 1.2.0
 message: "If you cite this research archive, software portfolio, or any of the papers, patents, or 2026 vector reconstructions hosted at https://steven.kleynenberg.com/papers/, please use the metadata below."
@@ -17,7 +17,7 @@ authors:
     email: "steven@kleynenberg.com"
     affiliation: "Kleynenberg Software Ontwikkeling (KSO) & Kleynenberg Publishers (KP), Delft, The Netherlands"
     website: "https://steven.kleynenberg.com/"
-date-released: "2026-12-17"
+date-released: "2026-12-27"
 url: "https://steven.kleynenberg.com/papers/"
 repository-code: "https://github.com/kleynenberg/kleynenberg.github.io"
 keywords:
@@ -110,7 +110,7 @@ references:
     collection-title: "European Conference on Service-Oriented and Cloud Computing (ESOCC 2015), LNCS 9306"
     year: 2015
     doi: "10.1007/978-3-319-24072-5_12"
-    url: "https://steven.kleynenberg.com/papers/ESOCC_2015_MEDUSA_lncs_9306_remote_collaboration_decision_support_and_on_demand_medical_image_analysis_for_acute_stroke_care.pdf"
+    url: "https://steven.kleynenberg.com/papers/esocc_2015_medusa_lncs_9306_remote_collaboration_decision_support_and_on_demand_medical_image_analysis_for_acute_stroke_care.pdf"
 
   - type: patent
     title: "Method and System for Automated Linguistic Sequence Filtering and Patent Whitespace Search"
@@ -123,7 +123,7 @@ references:
         given-names: "Elsemiek"
     number: "WO 2014/003543 A1"
     year: 2014
-    url: "https://steven.kleynenberg.com/papers/WO2014003543A1_method_and_system_for_automated_linguistic_sequence_filtering_and_patent_whitespace_search_wo_2014_003543_a1_pct_nl2012_050463.pdf"
+    url: "https://steven.kleynenberg.com/papers/wo2014003543a1_method_and_system_for_automated_linguistic_sequence_filtering_and_patent_whitespace_search_wo_2014_003543_a1_pct_nl2012_050463.pdf"
 
   - type: conference-paper
     title: "Extending the MetaNet Network Environment: Process Control and Machine Independence"
@@ -136,7 +136,7 @@ references:
     start: 545
     end: 550
     year: 1991
-    url: "https://steven.kleynenberg.com/papers/ICANN_1991_BSP400_extending_the_metanet_network_environment_process_control_and_machine_independence.pdf"
+    url: "https://steven.kleynenberg.com/papers/icann_1991_bsp400_extending_the_metanet_network_environment_process_control_and_machine_independence.pdf"
 
   - type: conference-paper
     title: "Integrating the BSP400 neurocomputer with the MetaNet Network Environment"
@@ -155,7 +155,7 @@ references:
     end: 1480
     year: 1991
     doi: "10.1109/IJCNN.1991.170608"
-    url: "https://steven.kleynenberg.com/papers/IJCNN_1991_MetaNet_integrating_the_bsp400_neurocomputer_with_the_metanet_network_environment_neural_networks_1991_1991_ieee_international_joint_conference_on.pdf"
+    url: "https://steven.kleynenberg.com/papers/ijcnn_1991_metanet_integrating_the_bsp400_neurocomputer_with_the_metanet_network_environment_neural_networks_1991_1991_ieee_international_joint_conference_on.pdf"
 
   - type: conference-paper
     title: "The MetaNet Network Environment for the development of modular neural networks"
@@ -170,7 +170,7 @@ references:
     end: 720
     year: 1990
     doi: "10.1007/978-94-009-0643-3_59"
-    url: "https://steven.kleynenberg.com/papers/INNC_1990_MetaNet_the_metanet_network_environment_for_the_development_of_modular_neural_networks.pdf"
+    url: "https://steven.kleynenberg.com/papers/innc_1990_metanet_the_metanet_network_environment_for_the_development_of_modular_neural_networks.pdf"
   - type: url
     value: "https://steven.kleynenberg.com/papers/seismoip-preprint.pdf"
     description: "SeismoIP: An Encrypted Camera Is Not a Camera, It Is a Seismograph (2026 Preprint, not peer-reviewed)"

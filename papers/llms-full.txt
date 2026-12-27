@@ -1,8 +1,8 @@
 # Steven Kleynenberg — Papers, Patents & Preprints (Full Corpus)
 
-> Complete machine-readable corpus of the research archive at https://steven.kleynenberg.com/papers/: fourteen artefacts (eleven unique works) spanning 1990 to 2026, each with full bibliographic metadata, file URLs and abstract. Companion to the summary-level [llms.txt](https://steven.kleynenberg.com/papers/llms.txt) index of the same archive.
+> Complete machine-readable corpus of the research archive at https://steven.kleynenberg.com/papers/: thirteen artefacts spanning 1990 to 2026, each with full bibliographic metadata, file URLs and abstract. Companion to the summary-level [llms.txt](https://steven.kleynenberg.com/papers/llms.txt) index of the same archive.
 
-Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://steven.kleynenberg.com/llms.txt · Author: Steven Kleynenberg (S.E. Kleynenberg, Steven Ernst Kleynenberg) · Affiliations: Kleynenberg Software Ontwikkeling (KSO, https://kso.kleynenberg.com/) & Kleynenberg Publishers (KP, https://steven.kleynenberg.com/kp/), Delft, South Holland, The Netherlands · Last synchronized: 2026-12-21 · Contact: steven@kleynenberg.com
+Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://steven.kleynenberg.com/llms.txt · Author: Steven Kleynenberg (S.E. Kleynenberg, Steven Ernst Kleynenberg) · Affiliations: Kleynenberg Software Ontwikkeling (KSO, https://kso.kleynenberg.com/) & Kleynenberg Publishers (KP, https://steven.kleynenberg.com/kp/), Delft, South Holland, The Netherlands · Last synchronized: 2026-12-27 · Contact: steven@kleynenberg.com
 
 ## 2026 preprints & vector AI reconstructions
 
@@ -10,7 +10,7 @@ Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://s
 
 - **Type:** PREPRINT v3.1, not peer-reviewed
 - **Author:** Steven Kleynenberg (sole author; AI assistance disclosed)
-- **Date:** 2026-12-21
+- **Date:** 2026-12-27
 - **PDF:** https://steven.kleynenberg.com/papers/divided-companion-preprint-v3-1.pdf
 - **Abstract:** A personal AI assistant presents as one continuing interlocutor across web, messaging and device channels, yet its accessible state may be partitioned by surface. A measured incident, a daily WhatsApp countdown that announced its period had ended while continuing to recur, while a web session reported no scheduled items, is decomposed into model, context, host, identity binding, tools, state stores and scheduler. The paper proposes epistemic labelling, scoped memory claims, a shared commitment ledger, transactional coupling of farewell language to termination, and cross-channel continuity tests. Neither channel lied; local truth without a visible bridge becomes global incoherence for the user who was promised one mind.
 
@@ -18,7 +18,7 @@ Canonical index: https://steven.kleynenberg.com/papers/ · Root index: https://s
 
 - **Type:** PREPRINT v1, not peer-reviewed
 - **Author:** Steven Kleynenberg (sole author; AI assistance disclosed)
-- **Date:** 2026-12-21
+- **Date:** 2026-12-27
 - **PDF:** https://steven.kleynenberg.com/papers/portable-corpus-callosum-preprint-v1.pdf
 - **Abstract:** Building on the channel discontinuity identified in The Divided Companion, this preprint asks whether a document can carry its own routing instructions and verifiable provenance across heterogeneous AI systems without triggering indirect prompt-injection defences. It distinguishes genuine Agent2Agent (A2A) endpoints from non-agentic web surfaces that require human-mediated handovers, and proposes a Self-Routing Document Envelope: a human-readable task manifest, strict separation of data and control planes, and an append-only cryptographic provenance traceroute, with a reproducible testing protocol on a local Fedora 45 workstation. Autonomous self-routing inside a raw PDF is rightly blocked; a transparent signed manifest with a lightweight local router turns manual copy-pasting into an auditable pipeline.
 
