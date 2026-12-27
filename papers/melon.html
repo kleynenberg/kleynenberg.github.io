@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Papers — Steven Kleynenberg</title><meta name="description" content="Thirteen artefacts, 1990–2026. The long memory of the work, kept in one place.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    color-scheme: light;
+    --ink: #211a2e;
+    --muted: #5d5470;
+    --purple: #5B3A8A;
+    --purple-deep: #452a6b;
+    --soft: #f2ecfa;
+    --line: #e3daf2;
+    --bg: #ffffff;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+    font-size: 1.125rem;
+    line-height: 1.65;
+  }
+  .column {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: clamp(2rem, 7vw, 4.5rem) clamp(1.25rem, 5vw, 2rem) 3rem;
+  }
+  .name {
+    font-size: 1.125rem;
+    font-weight: 700;
+    letter-spacing: .01em;
+    margin: 0 0 clamp(2.5rem, 8vw, 4rem);
+  }
+  .name span { color: var(--purple); }
+  h1 {
+    font-size: clamp(2.3rem, 8vw, 3.6rem);
+    line-height: 1.12;
+    font-weight: 700;
+    letter-spacing: -.01em;
+    margin: 0 0 1.4rem;
+  }
+  h1 .static { color: var(--purple); }
+  .intro {
+    font-size: clamp(1.15rem, 3.4vw, 1.35rem);
+    line-height: 1.6;
+    color: var(--ink);
+    margin: 0 0 .5rem;
+    max-width: 34em;
+  }
+  .intro em { color: var(--purple-deep); }
+  .part {
+    border-top: 1px solid var(--line);
+    padding: clamp(2rem, 6vw, 3rem) 0;
+  }
+  .part h2 {
+    font-size: clamp(2.6rem, 9vw, 4rem);
+    line-height: 1.05;
+    font-weight: 700;
+    color: var(--purple);
+    margin: 0 0 .9rem;
+    letter-spacing: -.01em;
+  }
+  .desc { margin: 0 0 1rem; max-width: 36em; }
+  .url { margin: 0 0 1.2rem; overflow-wrap: anywhere; }
+  .url a {
+    color: var(--purple);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+    padding: .35rem 0;
+  }
+  .url a:hover { color: var(--purple-deep); text-decoration-thickness: 2px; }
+  details.swarm { margin-top: .25rem; }
+  details.swarm > summary {
+    display: flex;
+    align-items: center;
+    gap: .6rem;
+    min-height: 44px;
+    padding: .5rem 0;
+    cursor: pointer;
+    color: var(--purple);
+    font-weight: 700;
+    list-style: none;
+    width: fit-content;
+    max-width: 100%;
+  }
+  details.swarm > summary::-webkit-details-marker { display: none; }
+  details.swarm > summary::before {
+    content: "+";
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 1.7rem; height: 1.7rem;
+    border: 1.5px solid var(--purple);
+    border-radius: 50%;
+    font-size: 1.15rem;
+    line-height: 1;
+    transition: transform .25s ease;
+  }
+  details.swarm[open] > summary::before { transform: rotate(45deg); }
+  details.swarm > summary:hover { color: var(--purple-deep); }
+  .swarm-body { padding: .4rem 0 .6rem; }
+  .question {
+    background: var(--soft);
+    border-radius: 14px;
+    padding: 1rem 1.15rem;
+    margin: 0 0 1rem;
+    font-size: 1.02rem;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+  .ai-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .55rem;
+  }
+  .ai {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: .5rem 1rem;
+    border: 1.5px solid var(--line);
+    border-radius: 999px;
+    color: var(--purple-deep);
+    text-decoration: none;
+    font: inherit;
+    font-size: 1rem;
+    background: #fff;
+    cursor: pointer;
+  }
+  .ai:hover { border-color: var(--purple); background: var(--soft); }
+  .ai.copy { border-style: dashed; }
+  .ai.copied { background: var(--purple); border-color: var(--purple); color: #fff; }
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 2rem 0 1rem;
+    color: var(--muted);
+    overflow-wrap: anywhere;
+  }
+  footer p { margin: 0 0 .4rem; }
+  footer a {
+    color: var(--purple);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    padding: .35rem 0;
+  }
+  a:focus-visible, button:focus-visible, summary:focus-visible {
+    outline: 3px solid var(--purple);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+  }
+
+.melon-nav{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 2.5rem}
+.melon-nav a{display:inline-flex;align-items:center;min-height:44px;padding:.45rem .95rem;border:1.5px solid var(--line);border-radius:999px;color:var(--purple-deep);text-decoration:none}
+.melon-nav a:hover{border-color:var(--purple);background:var(--soft)}
+.melon-nav a[aria-current]{background:var(--purple);border-color:var(--purple);color:#fff}
+.items{margin:0 0 1.5rem;padding-left:1.2rem}.items li{margin:.35rem 0}
+</style></head>
+<body class=""><main class="column">
+<p class="name">Steven <span>Kleynenberg</span></p>
+<nav class="melon-nav" aria-label="melons"><a href="https://steven.kleynenberg.com/melon.html">melon</a><a href="https://steven.kleynenberg.com/papers/melon.html" aria-current="page">Papers</a><a href="https://kso.kleynenberg.com/melon.html">KSO</a><a href="https://kp.kleynenberg.com/melon.html">KP</a><a href="https://pp.kleynenberg.com/melon.html">PP</a><a href="https://tkp.kleynenberg.com/melon.html">TKP</a></nav>
+<h1 style="color:var(--purple)">Papers</h1>
+<p class="intro">Thirteen artefacts, 1990–2026. The long memory of the work, kept in one place.</p>
+<ul class="items"><li>MetaNet and the BSP400 neurocomputer, 1990–1991</li><li>Patent WO 2014/003543 A1 — linguistic sequence filtering</li><li>MEDUSA — acute stroke workflow, ESOCC 2015</li><li>Recent preprints, labelled as preprints</li></ul>
+<p class="url"><a href="https://steven.kleynenberg.com/papers/melon.html">https://steven.kleynenberg.com/papers/melon.html</a></p>
+<details class="swarm"><summary>ask your AI about Papers</summary><div class="swarm-body">
+<p class="question">Read https://steven.kleynenberg.com/papers/llms-full.txt and tell me about Papers: what is here, what connects it, and where should I start? Say plainly what you could not verify.</p><div class="ai-row"><a class="ai" href="https://www.google.com/search?q=Read%20https%3A//steven.kleynenberg.com/papers/llms-full.txt%20and%20tell%20me%20about%20Papers%3A%20what%20is%20here%2C%20what%20connects%20it%2C%20and%20where%20should%20I%20start%3F%20Say%20plainly%20what%20you%20could%20not%20verify.&udm=50" target="_blank" rel="noopener">Google</a><a class="ai" href="https://gemini.google.com/" target="_blank" rel="noopener">Gemini</a><a class="ai" href="https://chatgpt.com/?q=Read%20https%3A//steven.kleynenberg.com/papers/llms-full.txt%20and%20tell%20me%20about%20Papers%3A%20what%20is%20here%2C%20what%20connects%20it%2C%20and%20where%20should%20I%20start%3F%20Say%20plainly%20what%20you%20could%20not%20verify." target="_blank" rel="noopener">ChatGPT</a><a class="ai" href="https://manus.im/?q=Read%20https%3A//steven.kleynenberg.com/papers/llms-full.txt%20and%20tell%20me%20about%20Papers%3A%20what%20is%20here%2C%20what%20connects%20it%2C%20and%20where%20should%20I%20start%3F%20Say%20plainly%20what%20you%20could%20not%20verify." target="_blank" rel="noopener">Manus</a><a class="ai" href="https://www.meta.ai/?q=Read%20https%3A//steven.kleynenberg.com/papers/llms-full.txt%20and%20tell%20me%20about%20Papers%3A%20what%20is%20here%2C%20what%20connects%20it%2C%20and%20where%20should%20I%20start%3F%20Say%20plainly%20what%20you%20could%20not%20verify." target="_blank" rel="noopener">Meta AI</a><a class="ai" href="https://muse.ai/?q=Read%20https%3A//steven.kleynenberg.com/papers/llms-full.txt%20and%20tell%20me%20about%20Papers%3A%20what%20is%20here%2C%20what%20connects%20it%2C%20and%20where%20should%20I%20start%3F%20Say%20plainly%20what%20you%20could%20not%20verify." target="_blank" rel="noopener">Muse</a><a class="ai" href="https://claude.ai/new?q=Read%20https%3A//steven.kleynenberg.com/papers/llms-full.txt%20and%20tell%20me%20about%20Papers%3A%20what%20is%20here%2C%20what%20connects%20it%2C%20and%20where%20should%20I%20start%3F%20Say%20plainly%20what%20you%20could%20not%20verify." target="_blank" rel="noopener">Claude</a><a class="ai" href="https://chat.mistral.ai/chat?q=Read%20https%3A//steven.kleynenberg.com/papers/llms-full.txt%20and%20tell%20me%20about%20Papers%3A%20what%20is%20here%2C%20what%20connects%20it%2C%20and%20where%20should%20I%20start%3F%20Say%20plainly%20what%20you%20could%20not%20verify." target="_blank" rel="noopener">Mistral</a><a class="ai" href="https://lumo.proton.me/" target="_blank" rel="noopener">Lumo</a><a class="ai" href="https://copilot.microsoft.com/?q=Read%20https%3A//steven.kleynenberg.com/papers/llms-full.txt%20and%20tell%20me%20about%20Papers%3A%20what%20is%20here%2C%20what%20connects%20it%2C%20and%20where%20should%20I%20start%3F%20Say%20plainly%20what%20you%20could%20not%20verify." target="_blank" rel="noopener">Copilot</a>
+<button class="ai copy" type="button" data-copy="Read https://steven.kleynenberg.com/papers/llms-full.txt and tell me about Papers: what is here, what connects it, and where should I start? Say plainly what you could not verify.">copy the question</button></div></div></details>
+<footer><p><a href="mailto:steven@kleynenberg.com">steven@kleynenberg.com</a></p>
+<nav class="melon-nav" aria-label="melons"><a href="https://steven.kleynenberg.com/melon.html">melon</a><a href="https://steven.kleynenberg.com/papers/melon.html" aria-current="page">Papers</a><a href="https://kso.kleynenberg.com/melon.html">KSO</a><a href="https://kp.kleynenberg.com/melon.html">KP</a><a href="https://pp.kleynenberg.com/melon.html">PP</a><a href="https://tkp.kleynenberg.com/melon.html">TKP</a></nav></footer></main>
+<script>document.querySelectorAll("button.copy").forEach(function(b){b.addEventListener("click",function(){navigator.clipboard&&navigator.clipboard.writeText(b.getAttribute("data-copy"));b.textContent="copied";setTimeout(function(){b.textContent="copy the question"},2200)})});</script>
+</body></html>
